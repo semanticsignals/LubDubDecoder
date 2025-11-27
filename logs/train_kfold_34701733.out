@@ -1,0 +1,2123 @@
+DEVICE: cuda
+
+Processing identifier: yuxing
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction
+
+Processing DATASET...
+
+Processing yuxing spk_bone_conduction...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for yuxing_spk_bone_conduction: 199 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/40], Loss: 0.4781
+Fold 1, Epoch [2/40], Loss: 0.2160
+Fold 1, Epoch [3/40], Loss: 0.1782
+Fold 1, Epoch [4/40], Loss: 0.1565
+Fold 1, Epoch [5/40], Loss: 0.1465
+Fold 1, Epoch [6/40], Loss: 0.1375
+Fold 1, Epoch [7/40], Loss: 0.1354
+Fold 1, Epoch [8/40], Loss: 0.1287
+Fold 1, Epoch [9/40], Loss: 0.1286
+Fold 1, Epoch [10/40], Loss: 0.1226
+Fold 1, Epoch [11/40], Loss: 0.1189
+Fold 1, Epoch [12/40], Loss: 0.1180
+Fold 1, Epoch [13/40], Loss: 0.1160
+Fold 1, Epoch [14/40], Loss: 0.1150
+Fold 1, Epoch [15/40], Loss: 0.1100
+Average Similarity Score: 0.9649, Median Similarity Score: 0.9712
+Average Spectral Overlap Index (SOI): 0.8957, Median SOI: 0.9128
+Average Cosine Similarity: 0.9648, Median Cosine Similarity: 0.9710
+Evaluation Loss: 0.0935
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.8607 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch15.pth
+Fold 1, Epoch [16/40], Loss: 0.1071
+Fold 1, Epoch [17/40], Loss: 0.1036
+Fold 1, Epoch [18/40], Loss: 0.1051
+Fold 1, Epoch [19/40], Loss: 0.1053
+Fold 1, Epoch [20/40], Loss: 0.0991
+Average Similarity Score: 0.9640, Median Similarity Score: 0.9722
+Average Spectral Overlap Index (SOI): 0.9677, Median SOI: 1.0000
+Average Cosine Similarity: 0.9639, Median Cosine Similarity: 0.9720
+Evaluation Loss: 0.0975
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with sim+soi = 1.9317 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch20.pth
+Fold 1, Epoch [21/40], Loss: 0.0993
+Fold 1, Epoch [22/40], Loss: 0.0996
+Fold 1, Epoch [23/40], Loss: 0.0985
+Fold 1, Epoch [24/40], Loss: 0.0952
+Fold 1, Epoch [25/40], Loss: 0.0921
+Average Similarity Score: 0.9575, Median Similarity Score: 0.9672
+Average Spectral Overlap Index (SOI): 0.8432, Median SOI: 0.8430
+Average Cosine Similarity: 0.9573, Median Cosine Similarity: 0.9667
+Evaluation Loss: 0.1093
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Current (fold 1, epoch 25) sim+soi = 1.8007 <= best 1.9317 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_25_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_25_1.npy
+Fold 1, Epoch [26/40], Loss: 0.0960
+Fold 1, Epoch [27/40], Loss: 0.0904
+Fold 1, Epoch [28/40], Loss: 0.0847
+Fold 1, Epoch [29/40], Loss: 0.0889
+Fold 1, Epoch [30/40], Loss: 0.0870
+Average Similarity Score: 0.9616, Median Similarity Score: 0.9682
+Average Spectral Overlap Index (SOI): 0.9669, Median SOI: 1.0000
+Average Cosine Similarity: 0.9615, Median Cosine Similarity: 0.9681
+Evaluation Loss: 0.1019
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Current (fold 1, epoch 30) sim+soi = 1.9284 <= best 1.9317 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_30_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_30_1.npy
+Fold 1, Epoch [31/40], Loss: 0.0827
+Fold 1, Epoch [32/40], Loss: 0.0844
+Fold 1, Epoch [33/40], Loss: 0.0782
+Fold 1, Epoch [34/40], Loss: 0.0783
+Fold 1, Epoch [35/40], Loss: 0.0801
+Average Similarity Score: 0.9588, Median Similarity Score: 0.9627
+Average Spectral Overlap Index (SOI): 0.9829, Median SOI: 1.0000
+Average Cosine Similarity: 0.9587, Median Cosine Similarity: 0.9626
+Evaluation Loss: 0.1078
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+New best (fold 1, epoch 35) with sim+soi = 1.9417 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_20_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch35.pth
+Fold 1, Epoch [36/40], Loss: 0.0834
+Fold 1, Epoch [37/40], Loss: 0.0834
+Fold 1, Epoch [38/40], Loss: 0.0731
+Fold 1, Epoch [39/40], Loss: 0.0734
+Fold 1, Epoch [40/40], Loss: 0.0733
+Average Similarity Score: 0.9538, Median Similarity Score: 0.9648
+Average Spectral Overlap Index (SOI): 0.9787, Median SOI: 1.0000
+Average Cosine Similarity: 0.9538, Median Cosine Similarity: 0.9648
+Evaluation Loss: 0.1135
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Current (fold 1, epoch 40) sim+soi = 1.9325 <= best 1.9417 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_40_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_40_1.npy
+
+Starting Fold 2/5
+Fold 2, Epoch [1/40], Loss: 0.4585
+Fold 2, Epoch [2/40], Loss: 0.2013
+Fold 2, Epoch [3/40], Loss: 0.1675
+Fold 2, Epoch [4/40], Loss: 0.1498
+Fold 2, Epoch [5/40], Loss: 0.1373
+Fold 2, Epoch [6/40], Loss: 0.1283
+Fold 2, Epoch [7/40], Loss: 0.1216
+Fold 2, Epoch [8/40], Loss: 0.1205
+Fold 2, Epoch [9/40], Loss: 0.1171
+Fold 2, Epoch [10/40], Loss: 0.1158
+Fold 2, Epoch [11/40], Loss: 0.1116
+Fold 2, Epoch [12/40], Loss: 0.1082
+Fold 2, Epoch [13/40], Loss: 0.1059
+Fold 2, Epoch [14/40], Loss: 0.1042
+Fold 2, Epoch [15/40], Loss: 0.1075
+Average Similarity Score: 0.9540, Median Similarity Score: 0.9707
+Average Spectral Overlap Index (SOI): 0.9403, Median SOI: 0.9781
+Average Cosine Similarity: 0.9539, Median Cosine Similarity: 0.9706
+Evaluation Loss: 0.1150
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.8943 <= best 1.9417 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/40], Loss: 0.1046
+Fold 2, Epoch [17/40], Loss: 0.1033
+Fold 2, Epoch [18/40], Loss: 0.1024
+Fold 2, Epoch [19/40], Loss: 0.0963
+Fold 2, Epoch [20/40], Loss: 0.1008
+Average Similarity Score: 0.9471, Median Similarity Score: 0.9664
+Average Spectral Overlap Index (SOI): 0.9618, Median SOI: 1.0000
+Average Cosine Similarity: 0.9470, Median Cosine Similarity: 0.9658
+Evaluation Loss: 0.1285
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Current (fold 2, epoch 20) sim+soi = 1.9089 <= best 1.9417 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_20_2.npy
+Fold 2, Epoch [21/40], Loss: 0.0949
+Fold 2, Epoch [22/40], Loss: 0.0932
+Fold 2, Epoch [23/40], Loss: 0.0889
+Fold 2, Epoch [24/40], Loss: 0.0923
+Fold 2, Epoch [25/40], Loss: 0.0976
+Average Similarity Score: 0.9481, Median Similarity Score: 0.9708
+Average Spectral Overlap Index (SOI): 0.9878, Median SOI: 1.0000
+Average Cosine Similarity: 0.9480, Median Cosine Similarity: 0.9705
+Evaluation Loss: 0.1335
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Current (fold 2, epoch 25) sim+soi = 1.9360 <= best 1.9417 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Fold 2, Epoch [26/40], Loss: 0.0907
+Fold 2, Epoch [27/40], Loss: 0.0828
+Fold 2, Epoch [28/40], Loss: 0.0851
+Fold 2, Epoch [29/40], Loss: 0.0807
+Fold 2, Epoch [30/40], Loss: 0.0899
+Average Similarity Score: 0.9526, Median Similarity Score: 0.9712
+Average Spectral Overlap Index (SOI): 0.9894, Median SOI: 1.0000
+Average Cosine Similarity: 0.9525, Median Cosine Similarity: 0.9710
+Evaluation Loss: 0.1251
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+New best (fold 2, epoch 30) with sim+soi = 1.9419 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_35_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_35_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_35_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_1_35_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_1_35_2.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold1_epoch35.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold2_epoch30.pth
+Fold 2, Epoch [31/40], Loss: 0.0846
+Fold 2, Epoch [32/40], Loss: 0.0805
+Fold 2, Epoch [33/40], Loss: 0.0788
+Fold 2, Epoch [34/40], Loss: 0.0738
+Fold 2, Epoch [35/40], Loss: 0.0683
+Average Similarity Score: 0.9480, Median Similarity Score: 0.9637
+Average Spectral Overlap Index (SOI): 0.9472, Median SOI: 0.9702
+Average Cosine Similarity: 0.9479, Median Cosine Similarity: 0.9636
+Evaluation Loss: 0.1238
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Current (fold 2, epoch 35) sim+soi = 1.8952 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Fold 2, Epoch [36/40], Loss: 0.0748
+Fold 2, Epoch [37/40], Loss: 0.0693
+Fold 2, Epoch [38/40], Loss: 0.0741
+Fold 2, Epoch [39/40], Loss: 0.0653
+Fold 2, Epoch [40/40], Loss: 0.0654
+Average Similarity Score: 0.9450, Median Similarity Score: 0.9669
+Average Spectral Overlap Index (SOI): 0.9214, Median SOI: 0.9306
+Average Cosine Similarity: 0.9449, Median Cosine Similarity: 0.9668
+Evaluation Loss: 0.1357
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Current (fold 2, epoch 40) sim+soi = 1.8664 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_40_1.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/40], Loss: 0.5545
+Fold 3, Epoch [2/40], Loss: 0.2674
+Fold 3, Epoch [3/40], Loss: 0.2033
+Fold 3, Epoch [4/40], Loss: 0.1732
+Fold 3, Epoch [5/40], Loss: 0.1551
+Fold 3, Epoch [6/40], Loss: 0.1474
+Fold 3, Epoch [7/40], Loss: 0.1357
+Fold 3, Epoch [8/40], Loss: 0.1334
+Fold 3, Epoch [9/40], Loss: 0.1259
+Fold 3, Epoch [10/40], Loss: 0.1175
+Fold 3, Epoch [11/40], Loss: 0.1155
+Fold 3, Epoch [12/40], Loss: 0.1156
+Fold 3, Epoch [13/40], Loss: 0.1094
+Fold 3, Epoch [14/40], Loss: 0.1052
+Fold 3, Epoch [15/40], Loss: 0.1113
+Average Similarity Score: 0.9507, Median Similarity Score: 0.9665
+Average Spectral Overlap Index (SOI): 0.9111, Median SOI: 0.9441
+Average Cosine Similarity: 0.9500, Median Cosine Similarity: 0.9657
+Evaluation Loss: 0.1131
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.8618 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_15_0.npy
+Fold 3, Epoch [16/40], Loss: 0.1023
+Fold 3, Epoch [17/40], Loss: 0.1010
+Fold 3, Epoch [18/40], Loss: 0.0996
+Fold 3, Epoch [19/40], Loss: 0.0991
+Fold 3, Epoch [20/40], Loss: 0.0960
+Average Similarity Score: 0.9507, Median Similarity Score: 0.9734
+Average Spectral Overlap Index (SOI): 0.9422, Median SOI: 0.9612
+Average Cosine Similarity: 0.9505, Median Cosine Similarity: 0.9729
+Evaluation Loss: 0.1089
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.8929 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_20_1.npy
+Fold 3, Epoch [21/40], Loss: 0.0957
+Fold 3, Epoch [22/40], Loss: 0.0978
+Fold 3, Epoch [23/40], Loss: 0.0970
+Fold 3, Epoch [24/40], Loss: 0.0904
+Fold 3, Epoch [25/40], Loss: 0.0896
+Average Similarity Score: 0.9489, Median Similarity Score: 0.9726
+Average Spectral Overlap Index (SOI): 0.9346, Median SOI: 0.9561
+Average Cosine Similarity: 0.9487, Median Cosine Similarity: 0.9725
+Evaluation Loss: 0.1083
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Current (fold 3, epoch 25) sim+soi = 1.8835 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_25_2.npy
+Fold 3, Epoch [26/40], Loss: 0.0900
+Fold 3, Epoch [27/40], Loss: 0.0887
+Fold 3, Epoch [28/40], Loss: 0.0878
+Fold 3, Epoch [29/40], Loss: 0.0874
+Fold 3, Epoch [30/40], Loss: 0.0819
+Average Similarity Score: 0.9446, Median Similarity Score: 0.9670
+Average Spectral Overlap Index (SOI): 0.9682, Median SOI: 1.0000
+Average Cosine Similarity: 0.9444, Median Cosine Similarity: 0.9665
+Evaluation Loss: 0.1166
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Current (fold 3, epoch 30) sim+soi = 1.9128 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_30_2.npy
+Fold 3, Epoch [31/40], Loss: 0.0809
+Fold 3, Epoch [32/40], Loss: 0.0793
+Fold 3, Epoch [33/40], Loss: 0.0835
+Fold 3, Epoch [34/40], Loss: 0.0775
+Fold 3, Epoch [35/40], Loss: 0.0708
+Average Similarity Score: 0.9495, Median Similarity Score: 0.9710
+Average Spectral Overlap Index (SOI): 0.9391, Median SOI: 0.9753
+Average Cosine Similarity: 0.9493, Median Cosine Similarity: 0.9709
+Evaluation Loss: 0.1126
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Current (fold 3, epoch 35) sim+soi = 1.8886 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_35_2.npy
+Fold 3, Epoch [36/40], Loss: 0.0726
+Fold 3, Epoch [37/40], Loss: 0.0688
+Fold 3, Epoch [38/40], Loss: 0.0673
+Fold 3, Epoch [39/40], Loss: 0.0694
+Fold 3, Epoch [40/40], Loss: 0.0677
+Average Similarity Score: 0.9470, Median Similarity Score: 0.9700
+Average Spectral Overlap Index (SOI): 0.9195, Median SOI: 0.9427
+Average Cosine Similarity: 0.9469, Median Cosine Similarity: 0.9698
+Evaluation Loss: 0.1212
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Current (fold 3, epoch 40) sim+soi = 1.8666 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_3_40_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/40], Loss: 0.4157
+Fold 4, Epoch [2/40], Loss: 0.1806
+Fold 4, Epoch [3/40], Loss: 0.1563
+Fold 4, Epoch [4/40], Loss: 0.1370
+Fold 4, Epoch [5/40], Loss: 0.1299
+Fold 4, Epoch [6/40], Loss: 0.1266
+Fold 4, Epoch [7/40], Loss: 0.1197
+Fold 4, Epoch [8/40], Loss: 0.1188
+Fold 4, Epoch [9/40], Loss: 0.1177
+Fold 4, Epoch [10/40], Loss: 0.1119
+Fold 4, Epoch [11/40], Loss: 0.1102
+Fold 4, Epoch [12/40], Loss: 0.1098
+Fold 4, Epoch [13/40], Loss: 0.1075
+Fold 4, Epoch [14/40], Loss: 0.1024
+Fold 4, Epoch [15/40], Loss: 0.1050
+Average Similarity Score: 0.9551, Median Similarity Score: 0.9692
+Average Spectral Overlap Index (SOI): 0.9448, Median SOI: 0.9822
+Average Cosine Similarity: 0.9550, Median Cosine Similarity: 0.9691
+Evaluation Loss: 0.1189
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.8999 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_15_1.npy
+Fold 4, Epoch [16/40], Loss: 0.0952
+Fold 4, Epoch [17/40], Loss: 0.0950
+Fold 4, Epoch [18/40], Loss: 0.0938
+Fold 4, Epoch [19/40], Loss: 0.0961
+Fold 4, Epoch [20/40], Loss: 0.0918
+Average Similarity Score: 0.9558, Median Similarity Score: 0.9724
+Average Spectral Overlap Index (SOI): 0.9320, Median SOI: 0.9628
+Average Cosine Similarity: 0.9555, Median Cosine Similarity: 0.9723
+Evaluation Loss: 0.1116
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.8877 <= best 1.9419 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_20_1.npy
+Fold 4, Epoch [21/40], Loss: 0.0918
+Fold 4, Epoch [22/40], Loss: 0.0889
+Fold 4, Epoch [23/40], Loss: 0.0884
+Fold 4, Epoch [24/40], Loss: 0.0897
+Fold 4, Epoch [25/40], Loss: 0.0893
+Average Similarity Score: 0.9472, Median Similarity Score: 0.9624
+Average Spectral Overlap Index (SOI): 0.9999, Median SOI: 1.0000
+Average Cosine Similarity: 0.9470, Median Cosine Similarity: 0.9622
+Evaluation Loss: 0.1550
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+New best (fold 4, epoch 25) with sim+soi = 1.9472 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_30_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_30_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_2_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_2_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_2_30_2.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold2_epoch30.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_bone_conduction_fold4_epoch25.pth
+Fold 4, Epoch [26/40], Loss: 0.0902
+Fold 4, Epoch [27/40], Loss: 0.0875
+Fold 4, Epoch [28/40], Loss: 0.0822
+Fold 4, Epoch [29/40], Loss: 0.0814
+Fold 4, Epoch [30/40], Loss: 0.0783
+Average Similarity Score: 0.9568, Median Similarity Score: 0.9687
+Average Spectral Overlap Index (SOI): 0.9671, Median SOI: 1.0000
+Average Cosine Similarity: 0.9565, Median Cosine Similarity: 0.9682
+Evaluation Loss: 0.1317
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Current (fold 4, epoch 30) sim+soi = 1.9239 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_30_0.npy
+Fold 4, Epoch [31/40], Loss: 0.0801
+Fold 4, Epoch [32/40], Loss: 0.0782
+Fold 4, Epoch [33/40], Loss: 0.0767
+Fold 4, Epoch [34/40], Loss: 0.0713
+Fold 4, Epoch [35/40], Loss: 0.0709
+Average Similarity Score: 0.9530, Median Similarity Score: 0.9659
+Average Spectral Overlap Index (SOI): 0.9474, Median SOI: 1.0000
+Average Cosine Similarity: 0.9528, Median Cosine Similarity: 0.9659
+Evaluation Loss: 0.1356
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Current (fold 4, epoch 35) sim+soi = 1.9005 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_35_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_35_2.npy
+Fold 4, Epoch [36/40], Loss: 0.0715
+Fold 4, Epoch [37/40], Loss: 0.0673
+Fold 4, Epoch [38/40], Loss: 0.0645
+Fold 4, Epoch [39/40], Loss: 0.0644
+Fold 4, Epoch [40/40], Loss: 0.0629
+Average Similarity Score: 0.9505, Median Similarity Score: 0.9676
+Average Spectral Overlap Index (SOI): 0.9287, Median SOI: 0.9607
+Average Cosine Similarity: 0.9503, Median Cosine Similarity: 0.9673
+Evaluation Loss: 0.1240
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Current (fold 4, epoch 40) sim+soi = 1.8792 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_4_40_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_4_40_0.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/40], Loss: 0.4149
+Fold 5, Epoch [2/40], Loss: 0.1780
+Fold 5, Epoch [3/40], Loss: 0.1511
+Fold 5, Epoch [4/40], Loss: 0.1389
+Fold 5, Epoch [5/40], Loss: 0.1343
+Fold 5, Epoch [6/40], Loss: 0.1273
+Fold 5, Epoch [7/40], Loss: 0.1272
+Fold 5, Epoch [8/40], Loss: 0.1247
+Fold 5, Epoch [9/40], Loss: 0.1205
+Fold 5, Epoch [10/40], Loss: 0.1156
+Fold 5, Epoch [11/40], Loss: 0.1124
+Fold 5, Epoch [12/40], Loss: 0.1093
+Fold 5, Epoch [13/40], Loss: 0.1071
+Fold 5, Epoch [14/40], Loss: 0.1039
+Fold 5, Epoch [15/40], Loss: 0.1044
+Average Similarity Score: 0.9573, Median Similarity Score: 0.9664
+Average Spectral Overlap Index (SOI): 0.9200, Median SOI: 0.9267
+Average Cosine Similarity: 0.9572, Median Cosine Similarity: 0.9664
+Evaluation Loss: 0.1115
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.8774 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/40], Loss: 0.1050
+Fold 5, Epoch [17/40], Loss: 0.1045
+Fold 5, Epoch [18/40], Loss: 0.1020
+Fold 5, Epoch [19/40], Loss: 0.0983
+Fold 5, Epoch [20/40], Loss: 0.1000
+Average Similarity Score: 0.9582, Median Similarity Score: 0.9701
+Average Spectral Overlap Index (SOI): 0.9772, Median SOI: 1.0000
+Average Cosine Similarity: 0.9582, Median Cosine Similarity: 0.9701
+Evaluation Loss: 0.1066
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.9354 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_20_2.npy
+Fold 5, Epoch [21/40], Loss: 0.0981
+Fold 5, Epoch [22/40], Loss: 0.0945
+Fold 5, Epoch [23/40], Loss: 0.0900
+Fold 5, Epoch [24/40], Loss: 0.0908
+Fold 5, Epoch [25/40], Loss: 0.0931
+Average Similarity Score: 0.9547, Median Similarity Score: 0.9689
+Average Spectral Overlap Index (SOI): 0.9138, Median SOI: 0.9382
+Average Cosine Similarity: 0.9546, Median Cosine Similarity: 0.9688
+Evaluation Loss: 0.1009
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Current (fold 5, epoch 25) sim+soi = 1.8685 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_25_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_25_1.npy
+Fold 5, Epoch [26/40], Loss: 0.0922
+Fold 5, Epoch [27/40], Loss: 0.0905
+Fold 5, Epoch [28/40], Loss: 0.0852
+Fold 5, Epoch [29/40], Loss: 0.0895
+Fold 5, Epoch [30/40], Loss: 0.0899
+Average Similarity Score: 0.9556, Median Similarity Score: 0.9708
+Average Spectral Overlap Index (SOI): 0.9736, Median SOI: 1.0000
+Average Cosine Similarity: 0.9555, Median Cosine Similarity: 0.9708
+Evaluation Loss: 0.1061
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Current (fold 5, epoch 30) sim+soi = 1.9292 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_30_0.npy
+Fold 5, Epoch [31/40], Loss: 0.0841
+Fold 5, Epoch [32/40], Loss: 0.0790
+Fold 5, Epoch [33/40], Loss: 0.0745
+Fold 5, Epoch [34/40], Loss: 0.0793
+Fold 5, Epoch [35/40], Loss: 0.0738
+Average Similarity Score: 0.9563, Median Similarity Score: 0.9710
+Average Spectral Overlap Index (SOI): 0.9715, Median SOI: 1.0000
+Average Cosine Similarity: 0.9562, Median Cosine Similarity: 0.9709
+Evaluation Loss: 0.1058
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Current (fold 5, epoch 35) sim+soi = 1.9278 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_35_2.npy
+Fold 5, Epoch [36/40], Loss: 0.0687
+Fold 5, Epoch [37/40], Loss: 0.0693
+Fold 5, Epoch [38/40], Loss: 0.0693
+Fold 5, Epoch [39/40], Loss: 0.0641
+Fold 5, Epoch [40/40], Loss: 0.0629
+Average Similarity Score: 0.9522, Median Similarity Score: 0.9713
+Average Spectral Overlap Index (SOI): 0.9598, Median SOI: 0.9932
+Average Cosine Similarity: 0.9521, Median Cosine Similarity: 0.9705
+Evaluation Loss: 0.1185
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Current (fold 5, epoch 40) sim+soi = 1.9120 <= best 1.9472 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/input_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/groundtruth_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/prediction_5_40_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/yuxing_number.csv 
+
+Fold 1: Med Sim = 0.9721999764442444, Avg Sim = 0.9639999866485596 ; Avg SOI = 0.9677000045776367, Med SOI = 1.0 ; Avg COS = 0.9639000296592712, Med COS = 0.972000002861023
+Fold 2: Med Sim = 0.9664000272750854, Avg Sim = 0.9470999836921692 ; Avg SOI = 0.9617999792098999, Med SOI = 1.0 ; Avg COS = 0.9470000267028809, Med COS = 0.9657999873161316
+Fold 3: Med Sim = 0.9670000076293945, Avg Sim = 0.944599986076355 ; Avg SOI = 0.9682000279426575, Med SOI = 1.0 ; Avg COS = 0.9444000124931335, Med COS = 0.9664999842643738
+Fold 4: Med Sim = 0.9624000191688538, Avg Sim = 0.9472000002861023 ; Avg SOI = 0.9998999834060669, Med SOI = 1.0 ; Avg COS = 0.9470000267028809, Med COS = 0.9621999859809875
+Fold 5: Med Sim = 0.9700999855995178, Avg Sim = 0.9581999778747559 ; Avg SOI = 0.9771999716758728, Med SOI = 1.0 ; Avg COS = 0.9581999778747559, Med COS = 0.9700999855995178
+gcg spk_bone_conduction yuxing
+Average of Avg Similarity Score across all folds: 0.9522 ± 0.0084
+Average of Med Similarity Score across all folds: 0.9676 ± 0.0037
+Average of Avg SOI across all folds: 0.9750 ± 0.0150
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9521 ± 0.0085
+Average of Med COS across all folds: 0.9673 ± 0.0038
+
+Total time used: 2.0 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_yuxing_spk_bone_conduction/yuxing_summary.txt
+
+Processing identifier: jiangyifei
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction
+
+Processing DATASET...
+
+Processing jiangyifei spk_bone_conduction...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for jiangyifei_spk_bone_conduction: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/40], Loss: 0.4242
+Fold 1, Epoch [2/40], Loss: 0.1726
+Fold 1, Epoch [3/40], Loss: 0.1278
+Fold 1, Epoch [4/40], Loss: 0.1080
+Fold 1, Epoch [5/40], Loss: 0.0955
+Fold 1, Epoch [6/40], Loss: 0.0872
+Fold 1, Epoch [7/40], Loss: 0.0811
+Fold 1, Epoch [8/40], Loss: 0.0797
+Fold 1, Epoch [9/40], Loss: 0.0734
+Fold 1, Epoch [10/40], Loss: 0.0721
+Fold 1, Epoch [11/40], Loss: 0.0703
+Fold 1, Epoch [12/40], Loss: 0.0653
+Fold 1, Epoch [13/40], Loss: 0.0638
+Fold 1, Epoch [14/40], Loss: 0.0613
+Fold 1, Epoch [15/40], Loss: 0.0583
+Average Similarity Score: 0.9786, Median Similarity Score: 0.9832
+Average Spectral Overlap Index (SOI): 0.9924, Median SOI: 1.0000
+Average Cosine Similarity: 0.9786, Median Cosine Similarity: 0.9832
+Evaluation Loss: 0.0744
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.9710 -> keeping files and removing previous ones
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold1_epoch15.pth
+Fold 1, Epoch [16/40], Loss: 0.0607
+Fold 1, Epoch [17/40], Loss: 0.0574
+Fold 1, Epoch [18/40], Loss: 0.0558
+Fold 1, Epoch [19/40], Loss: 0.0531
+Fold 1, Epoch [20/40], Loss: 0.0538
+Average Similarity Score: 0.9787, Median Similarity Score: 0.9837
+Average Spectral Overlap Index (SOI): 0.9881, Median SOI: 1.0000
+Average Cosine Similarity: 0.9782, Median Cosine Similarity: 0.9832
+Evaluation Loss: 0.0729
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Current (fold 1, epoch 20) sim+soi = 1.9669 <= best 1.9710 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Fold 1, Epoch [21/40], Loss: 0.0522
+Fold 1, Epoch [22/40], Loss: 0.0497
+Fold 1, Epoch [23/40], Loss: 0.0479
+Fold 1, Epoch [24/40], Loss: 0.0466
+Fold 1, Epoch [25/40], Loss: 0.0444
+Average Similarity Score: 0.9794, Median Similarity Score: 0.9837
+Average Spectral Overlap Index (SOI): 0.9721, Median SOI: 1.0000
+Average Cosine Similarity: 0.9794, Median Cosine Similarity: 0.9837
+Evaluation Loss: 0.0667
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Current (fold 1, epoch 25) sim+soi = 1.9515 <= best 1.9710 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_25_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_25_1.npy
+Fold 1, Epoch [26/40], Loss: 0.0451
+Fold 1, Epoch [27/40], Loss: 0.0434
+Fold 1, Epoch [28/40], Loss: 0.0421
+Fold 1, Epoch [29/40], Loss: 0.0423
+Fold 1, Epoch [30/40], Loss: 0.0395
+Average Similarity Score: 0.9814, Median Similarity Score: 0.9848
+Average Spectral Overlap Index (SOI): 0.9681, Median SOI: 1.0000
+Average Cosine Similarity: 0.9814, Median Cosine Similarity: 0.9847
+Evaluation Loss: 0.0615
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Current (fold 1, epoch 30) sim+soi = 1.9496 <= best 1.9710 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_30_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_30_1.npy
+Fold 1, Epoch [31/40], Loss: 0.0381
+Fold 1, Epoch [32/40], Loss: 0.0371
+Fold 1, Epoch [33/40], Loss: 0.0398
+Fold 1, Epoch [34/40], Loss: 0.0403
+Fold 1, Epoch [35/40], Loss: 0.0357
+Average Similarity Score: 0.9798, Median Similarity Score: 0.9820
+Average Spectral Overlap Index (SOI): 0.9821, Median SOI: 1.0000
+Average Cosine Similarity: 0.9798, Median Cosine Similarity: 0.9820
+Evaluation Loss: 0.0615
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Current (fold 1, epoch 35) sim+soi = 1.9620 <= best 1.9710 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_35_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Fold 1, Epoch [36/40], Loss: 0.0353
+Fold 1, Epoch [37/40], Loss: 0.0328
+Fold 1, Epoch [38/40], Loss: 0.0327
+Fold 1, Epoch [39/40], Loss: 0.0316
+Fold 1, Epoch [40/40], Loss: 0.0307
+Average Similarity Score: 0.9819, Median Similarity Score: 0.9846
+Average Spectral Overlap Index (SOI): 0.9769, Median SOI: 1.0000
+Average Cosine Similarity: 0.9818, Median Cosine Similarity: 0.9844
+Evaluation Loss: 0.0601
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Current (fold 1, epoch 40) sim+soi = 1.9587 <= best 1.9710 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_40_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_40_1.npy
+
+Starting Fold 2/5
+Fold 2, Epoch [1/40], Loss: 0.3112
+Fold 2, Epoch [2/40], Loss: 0.1214
+Fold 2, Epoch [3/40], Loss: 0.0976
+Fold 2, Epoch [4/40], Loss: 0.0885
+Fold 2, Epoch [5/40], Loss: 0.0848
+Fold 2, Epoch [6/40], Loss: 0.0791
+Fold 2, Epoch [7/40], Loss: 0.0761
+Fold 2, Epoch [8/40], Loss: 0.0731
+Fold 2, Epoch [9/40], Loss: 0.0696
+Fold 2, Epoch [10/40], Loss: 0.0680
+Fold 2, Epoch [11/40], Loss: 0.0661
+Fold 2, Epoch [12/40], Loss: 0.0621
+Fold 2, Epoch [13/40], Loss: 0.0614
+Fold 2, Epoch [14/40], Loss: 0.0609
+Fold 2, Epoch [15/40], Loss: 0.0588
+Average Similarity Score: 0.9807, Median Similarity Score: 0.9867
+Average Spectral Overlap Index (SOI): 0.9905, Median SOI: 1.0000
+Average Cosine Similarity: 0.9805, Median Cosine Similarity: 0.9865
+Evaluation Loss: 0.0706
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+New best (fold 2, epoch 15) with sim+soi = 1.9712 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch15.pth
+Fold 2, Epoch [16/40], Loss: 0.0558
+Fold 2, Epoch [17/40], Loss: 0.0559
+Fold 2, Epoch [18/40], Loss: 0.0542
+Fold 2, Epoch [19/40], Loss: 0.0509
+Fold 2, Epoch [20/40], Loss: 0.0537
+Average Similarity Score: 0.9763, Median Similarity Score: 0.9828
+Average Spectral Overlap Index (SOI): 0.9960, Median SOI: 1.0000
+Average Cosine Similarity: 0.9760, Median Cosine Similarity: 0.9824
+Evaluation Loss: 0.0783
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+New best (fold 2, epoch 20) with sim+soi = 1.9723 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_15_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch20.pth
+Fold 2, Epoch [21/40], Loss: 0.0513
+Fold 2, Epoch [22/40], Loss: 0.0499
+Fold 2, Epoch [23/40], Loss: 0.0491
+Fold 2, Epoch [24/40], Loss: 0.0460
+Fold 2, Epoch [25/40], Loss: 0.0441
+Average Similarity Score: 0.9803, Median Similarity Score: 0.9848
+Average Spectral Overlap Index (SOI): 0.9712, Median SOI: 1.0000
+Average Cosine Similarity: 0.9803, Median Cosine Similarity: 0.9847
+Evaluation Loss: 0.0602
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Current (fold 2, epoch 25) sim+soi = 1.9515 <= best 1.9723 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Fold 2, Epoch [26/40], Loss: 0.0448
+Fold 2, Epoch [27/40], Loss: 0.0444
+Fold 2, Epoch [28/40], Loss: 0.0426
+Fold 2, Epoch [29/40], Loss: 0.0419
+Fold 2, Epoch [30/40], Loss: 0.0424
+Average Similarity Score: 0.9796, Median Similarity Score: 0.9849
+Average Spectral Overlap Index (SOI): 0.9886, Median SOI: 1.0000
+Average Cosine Similarity: 0.9795, Median Cosine Similarity: 0.9849
+Evaluation Loss: 0.0602
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+Current (fold 2, epoch 30) sim+soi = 1.9682 <= best 1.9723 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+Fold 2, Epoch [31/40], Loss: 0.0403
+Fold 2, Epoch [32/40], Loss: 0.0360
+Fold 2, Epoch [33/40], Loss: 0.0353
+Fold 2, Epoch [34/40], Loss: 0.0353
+Fold 2, Epoch [35/40], Loss: 0.0342
+Average Similarity Score: 0.9850, Median Similarity Score: 0.9892
+Average Spectral Overlap Index (SOI): 0.9868, Median SOI: 1.0000
+Average Cosine Similarity: 0.9849, Median Cosine Similarity: 0.9892
+Evaluation Loss: 0.0520
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Current (fold 2, epoch 35) sim+soi = 1.9718 <= best 1.9723 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Fold 2, Epoch [36/40], Loss: 0.0343
+Fold 2, Epoch [37/40], Loss: 0.0317
+Fold 2, Epoch [38/40], Loss: 0.0309
+Fold 2, Epoch [39/40], Loss: 0.0312
+Fold 2, Epoch [40/40], Loss: 0.0302
+Average Similarity Score: 0.9852, Median Similarity Score: 0.9900
+Average Spectral Overlap Index (SOI): 0.9956, Median SOI: 1.0000
+Average Cosine Similarity: 0.9851, Median Cosine Similarity: 0.9899
+Evaluation Loss: 0.0550
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+New best (fold 2, epoch 40) with sim+soi = 1.9808 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_20_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_20_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch40.pth
+
+Starting Fold 3/5
+Fold 3, Epoch [1/40], Loss: 0.3377
+Fold 3, Epoch [2/40], Loss: 0.1251
+Fold 3, Epoch [3/40], Loss: 0.1018
+Fold 3, Epoch [4/40], Loss: 0.0909
+Fold 3, Epoch [5/40], Loss: 0.0839
+Fold 3, Epoch [6/40], Loss: 0.0792
+Fold 3, Epoch [7/40], Loss: 0.0758
+Fold 3, Epoch [8/40], Loss: 0.0745
+Fold 3, Epoch [9/40], Loss: 0.0710
+Fold 3, Epoch [10/40], Loss: 0.0681
+Fold 3, Epoch [11/40], Loss: 0.0665
+Fold 3, Epoch [12/40], Loss: 0.0654
+Fold 3, Epoch [13/40], Loss: 0.0619
+Fold 3, Epoch [14/40], Loss: 0.0596
+Fold 3, Epoch [15/40], Loss: 0.0571
+Average Similarity Score: 0.9833, Median Similarity Score: 0.9854
+Average Spectral Overlap Index (SOI): 0.9845, Median SOI: 1.0000
+Average Cosine Similarity: 0.9833, Median Cosine Similarity: 0.9853
+Evaluation Loss: 0.0620
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.9679 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_15_0.npy
+Fold 3, Epoch [16/40], Loss: 0.0556
+Fold 3, Epoch [17/40], Loss: 0.0548
+Fold 3, Epoch [18/40], Loss: 0.0532
+Fold 3, Epoch [19/40], Loss: 0.0524
+Fold 3, Epoch [20/40], Loss: 0.0515
+Average Similarity Score: 0.9796, Median Similarity Score: 0.9833
+Average Spectral Overlap Index (SOI): 0.9915, Median SOI: 1.0000
+Average Cosine Similarity: 0.9795, Median Cosine Similarity: 0.9832
+Evaluation Loss: 0.0652
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.9711 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_20_1.npy
+Fold 3, Epoch [21/40], Loss: 0.0512
+Fold 3, Epoch [22/40], Loss: 0.0505
+Fold 3, Epoch [23/40], Loss: 0.0472
+Fold 3, Epoch [24/40], Loss: 0.0472
+Fold 3, Epoch [25/40], Loss: 0.0437
+Average Similarity Score: 0.9774, Median Similarity Score: 0.9818
+Average Spectral Overlap Index (SOI): 0.9903, Median SOI: 1.0000
+Average Cosine Similarity: 0.9774, Median Cosine Similarity: 0.9817
+Evaluation Loss: 0.0667
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Current (fold 3, epoch 25) sim+soi = 1.9678 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_25_2.npy
+Fold 3, Epoch [26/40], Loss: 0.0428
+Fold 3, Epoch [27/40], Loss: 0.0417
+Fold 3, Epoch [28/40], Loss: 0.0411
+Fold 3, Epoch [29/40], Loss: 0.0398
+Fold 3, Epoch [30/40], Loss: 0.0402
+Average Similarity Score: 0.9842, Median Similarity Score: 0.9870
+Average Spectral Overlap Index (SOI): 0.9937, Median SOI: 1.0000
+Average Cosine Similarity: 0.9840, Median Cosine Similarity: 0.9867
+Evaluation Loss: 0.0637
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Current (fold 3, epoch 30) sim+soi = 1.9780 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_30_2.npy
+Fold 3, Epoch [31/40], Loss: 0.0379
+Fold 3, Epoch [32/40], Loss: 0.0369
+Fold 3, Epoch [33/40], Loss: 0.0363
+Fold 3, Epoch [34/40], Loss: 0.0339
+Fold 3, Epoch [35/40], Loss: 0.0335
+Average Similarity Score: 0.9792, Median Similarity Score: 0.9829
+Average Spectral Overlap Index (SOI): 0.9936, Median SOI: 1.0000
+Average Cosine Similarity: 0.9791, Median Cosine Similarity: 0.9828
+Evaluation Loss: 0.0706
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Current (fold 3, epoch 35) sim+soi = 1.9727 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_35_2.npy
+Fold 3, Epoch [36/40], Loss: 0.0319
+Fold 3, Epoch [37/40], Loss: 0.0320
+Fold 3, Epoch [38/40], Loss: 0.0320
+Fold 3, Epoch [39/40], Loss: 0.0314
+Fold 3, Epoch [40/40], Loss: 0.0297
+Average Similarity Score: 0.9845, Median Similarity Score: 0.9870
+Average Spectral Overlap Index (SOI): 0.9808, Median SOI: 1.0000
+Average Cosine Similarity: 0.9845, Median Cosine Similarity: 0.9869
+Evaluation Loss: 0.0613
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Current (fold 3, epoch 40) sim+soi = 1.9653 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_3_40_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/40], Loss: 0.3135
+Fold 4, Epoch [2/40], Loss: 0.1152
+Fold 4, Epoch [3/40], Loss: 0.0988
+Fold 4, Epoch [4/40], Loss: 0.0918
+Fold 4, Epoch [5/40], Loss: 0.0864
+Fold 4, Epoch [6/40], Loss: 0.0802
+Fold 4, Epoch [7/40], Loss: 0.0767
+Fold 4, Epoch [8/40], Loss: 0.0723
+Fold 4, Epoch [9/40], Loss: 0.0706
+Fold 4, Epoch [10/40], Loss: 0.0682
+Fold 4, Epoch [11/40], Loss: 0.0656
+Fold 4, Epoch [12/40], Loss: 0.0653
+Fold 4, Epoch [13/40], Loss: 0.0617
+Fold 4, Epoch [14/40], Loss: 0.0627
+Fold 4, Epoch [15/40], Loss: 0.0585
+Average Similarity Score: 0.9788, Median Similarity Score: 0.9820
+Average Spectral Overlap Index (SOI): 0.9863, Median SOI: 1.0000
+Average Cosine Similarity: 0.9787, Median Cosine Similarity: 0.9818
+Evaluation Loss: 0.0632
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.9651 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_15_1.npy
+Fold 4, Epoch [16/40], Loss: 0.0552
+Fold 4, Epoch [17/40], Loss: 0.0540
+Fold 4, Epoch [18/40], Loss: 0.0541
+Fold 4, Epoch [19/40], Loss: 0.0515
+Fold 4, Epoch [20/40], Loss: 0.0504
+Average Similarity Score: 0.9781, Median Similarity Score: 0.9815
+Average Spectral Overlap Index (SOI): 0.9899, Median SOI: 1.0000
+Average Cosine Similarity: 0.9779, Median Cosine Similarity: 0.9812
+Evaluation Loss: 0.0620
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.9680 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_20_1.npy
+Fold 4, Epoch [21/40], Loss: 0.0506
+Fold 4, Epoch [22/40], Loss: 0.0491
+Fold 4, Epoch [23/40], Loss: 0.0486
+Fold 4, Epoch [24/40], Loss: 0.0473
+Fold 4, Epoch [25/40], Loss: 0.0451
+Average Similarity Score: 0.9761, Median Similarity Score: 0.9798
+Average Spectral Overlap Index (SOI): 0.9899, Median SOI: 1.0000
+Average Cosine Similarity: 0.9760, Median Cosine Similarity: 0.9797
+Evaluation Loss: 0.0659
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Current (fold 4, epoch 25) sim+soi = 1.9660 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_25_2.npy
+Fold 4, Epoch [26/40], Loss: 0.0475
+Fold 4, Epoch [27/40], Loss: 0.0447
+Fold 4, Epoch [28/40], Loss: 0.0420
+Fold 4, Epoch [29/40], Loss: 0.0409
+Fold 4, Epoch [30/40], Loss: 0.0390
+Average Similarity Score: 0.9818, Median Similarity Score: 0.9843
+Average Spectral Overlap Index (SOI): 0.9814, Median SOI: 1.0000
+Average Cosine Similarity: 0.9817, Median Cosine Similarity: 0.9842
+Evaluation Loss: 0.0581
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Current (fold 4, epoch 30) sim+soi = 1.9632 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_30_0.npy
+Fold 4, Epoch [31/40], Loss: 0.0387
+Fold 4, Epoch [32/40], Loss: 0.0370
+Fold 4, Epoch [33/40], Loss: 0.0361
+Fold 4, Epoch [34/40], Loss: 0.0348
+Fold 4, Epoch [35/40], Loss: 0.0345
+Average Similarity Score: 0.9765, Median Similarity Score: 0.9790
+Average Spectral Overlap Index (SOI): 0.9912, Median SOI: 1.0000
+Average Cosine Similarity: 0.9763, Median Cosine Similarity: 0.9787
+Evaluation Loss: 0.0728
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Current (fold 4, epoch 35) sim+soi = 1.9678 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_35_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_35_2.npy
+Fold 4, Epoch [36/40], Loss: 0.0329
+Fold 4, Epoch [37/40], Loss: 0.0331
+Fold 4, Epoch [38/40], Loss: 0.0318
+Fold 4, Epoch [39/40], Loss: 0.0315
+Fold 4, Epoch [40/40], Loss: 0.0310
+Average Similarity Score: 0.9880, Median Similarity Score: 0.9895
+Average Spectral Overlap Index (SOI): 0.9884, Median SOI: 1.0000
+Average Cosine Similarity: 0.9880, Median Cosine Similarity: 0.9895
+Evaluation Loss: 0.0430
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Current (fold 4, epoch 40) sim+soi = 1.9764 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_4_40_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_4_40_0.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/40], Loss: 0.3291
+Fold 5, Epoch [2/40], Loss: 0.1286
+Fold 5, Epoch [3/40], Loss: 0.1039
+Fold 5, Epoch [4/40], Loss: 0.0914
+Fold 5, Epoch [5/40], Loss: 0.0847
+Fold 5, Epoch [6/40], Loss: 0.0796
+Fold 5, Epoch [7/40], Loss: 0.0751
+Fold 5, Epoch [8/40], Loss: 0.0718
+Fold 5, Epoch [9/40], Loss: 0.0705
+Fold 5, Epoch [10/40], Loss: 0.0666
+Fold 5, Epoch [11/40], Loss: 0.0643
+Fold 5, Epoch [12/40], Loss: 0.0633
+Fold 5, Epoch [13/40], Loss: 0.0596
+Fold 5, Epoch [14/40], Loss: 0.0568
+Fold 5, Epoch [15/40], Loss: 0.0561
+Average Similarity Score: 0.9799, Median Similarity Score: 0.9846
+Average Spectral Overlap Index (SOI): 0.9951, Median SOI: 1.0000
+Average Cosine Similarity: 0.9796, Median Cosine Similarity: 0.9842
+Evaluation Loss: 0.0750
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.9750 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/40], Loss: 0.0562
+Fold 5, Epoch [17/40], Loss: 0.0532
+Fold 5, Epoch [18/40], Loss: 0.0530
+Fold 5, Epoch [19/40], Loss: 0.0511
+Fold 5, Epoch [20/40], Loss: 0.0474
+Average Similarity Score: 0.9798, Median Similarity Score: 0.9847
+Average Spectral Overlap Index (SOI): 0.9991, Median SOI: 1.0000
+Average Cosine Similarity: 0.9794, Median Cosine Similarity: 0.9842
+Evaluation Loss: 0.0724
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.9789 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_20_2.npy
+Fold 5, Epoch [21/40], Loss: 0.0457
+Fold 5, Epoch [22/40], Loss: 0.0470
+Fold 5, Epoch [23/40], Loss: 0.0441
+Fold 5, Epoch [24/40], Loss: 0.0429
+Fold 5, Epoch [25/40], Loss: 0.0430
+Average Similarity Score: 0.9791, Median Similarity Score: 0.9838
+Average Spectral Overlap Index (SOI): 0.9996, Median SOI: 1.0000
+Average Cosine Similarity: 0.9788, Median Cosine Similarity: 0.9834
+Evaluation Loss: 0.0690
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Current (fold 5, epoch 25) sim+soi = 1.9787 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_25_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_25_1.npy
+Fold 5, Epoch [26/40], Loss: 0.0439
+Fold 5, Epoch [27/40], Loss: 0.0408
+Fold 5, Epoch [28/40], Loss: 0.0388
+Fold 5, Epoch [29/40], Loss: 0.0384
+Fold 5, Epoch [30/40], Loss: 0.0355
+Average Similarity Score: 0.9806, Median Similarity Score: 0.9825
+Average Spectral Overlap Index (SOI): 0.9901, Median SOI: 1.0000
+Average Cosine Similarity: 0.9805, Median Cosine Similarity: 0.9824
+Evaluation Loss: 0.0653
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Current (fold 5, epoch 30) sim+soi = 1.9706 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_30_0.npy
+Fold 5, Epoch [31/40], Loss: 0.0362
+Fold 5, Epoch [32/40], Loss: 0.0349
+Fold 5, Epoch [33/40], Loss: 0.0334
+Fold 5, Epoch [34/40], Loss: 0.0333
+Fold 5, Epoch [35/40], Loss: 0.0319
+Average Similarity Score: 0.9817, Median Similarity Score: 0.9849
+Average Spectral Overlap Index (SOI): 0.9973, Median SOI: 1.0000
+Average Cosine Similarity: 0.9816, Median Cosine Similarity: 0.9848
+Evaluation Loss: 0.0643
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Current (fold 5, epoch 35) sim+soi = 1.9790 <= best 1.9808 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_5_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_5_35_2.npy
+Fold 5, Epoch [36/40], Loss: 0.0306
+Fold 5, Epoch [37/40], Loss: 0.0306
+Fold 5, Epoch [38/40], Loss: 0.0295
+Fold 5, Epoch [39/40], Loss: 0.0295
+Fold 5, Epoch [40/40], Loss: 0.0303
+Average Similarity Score: 0.9877, Median Similarity Score: 0.9892
+Average Spectral Overlap Index (SOI): 0.9981, Median SOI: 1.0000
+Average Cosine Similarity: 0.9874, Median Cosine Similarity: 0.9891
+Evaluation Loss: 0.0535
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+New best (fold 5, epoch 40) with sim+soi = 1.9857 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_40_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_40_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_40_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/groundtruth_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/input_2_40_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/prediction_2_40_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold2_epoch40.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_bone_conduction_fold5_epoch40.pth
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/jiangyifei_number.csv 
+
+Fold 1: Med Sim = 0.9832000136375427, Avg Sim = 0.978600025177002 ; Avg SOI = 0.9923999905586243, Med SOI = 1.0 ; Avg COS = 0.978600025177002, Med COS = 0.9832000136375427
+Fold 2: Med Sim = 0.9866999983787537, Avg Sim = 0.9807000160217285 ; Avg SOI = 0.9904999732971191, Med SOI = 1.0 ; Avg COS = 0.9804999828338623, Med COS = 0.9865000247955322
+Fold 3: Med Sim = 0.9854000210762024, Avg Sim = 0.983299970626831 ; Avg SOI = 0.984499990940094, Med SOI = 1.0 ; Avg COS = 0.983299970626831, Med COS = 0.9853000044822693
+Fold 4: Med Sim = 0.9819999933242798, Avg Sim = 0.9787999987602234 ; Avg SOI = 0.986299991607666, Med SOI = 1.0 ; Avg COS = 0.9786999821662903, Med COS = 0.9818000197410583
+Fold 5: Med Sim = 0.9846000075340271, Avg Sim = 0.9799000024795532 ; Avg SOI = 0.9951000213623047, Med SOI = 1.0 ; Avg COS = 0.9796000123023987, Med COS = 0.9842000007629395
+gcg spk_bone_conduction jiangyifei
+Average of Avg Similarity Score across all folds: 0.9803 ± 0.0019
+Average of Med Similarity Score across all folds: 0.9844 ± 0.0018
+Average of Avg SOI across all folds: 0.9898 ± 0.0043
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9801 ± 0.0019
+Average of Med COS across all folds: 0.9842 ± 0.0018
+
+Total time used: 3.9 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_jiangyifei_spk_bone_conduction/jiangyifei_summary.txt
+
+Processing identifier: xiwen
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction
+
+Processing DATASET...
+
+Processing xiwen spk_bone_conduction...
+Configuration parameters loaded.
+In-ear has 2 channels, taking RIGHT channel.
+Processed segment for xiwen_spk_bone_conduction: 199 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/40], Loss: 0.7341
+Fold 1, Epoch [2/40], Loss: 0.4282
+Fold 1, Epoch [3/40], Loss: 0.3684
+Fold 1, Epoch [4/40], Loss: 0.3426
+Fold 1, Epoch [5/40], Loss: 0.3140
+Fold 1, Epoch [6/40], Loss: 0.2954
+Fold 1, Epoch [7/40], Loss: 0.2844
+Fold 1, Epoch [8/40], Loss: 0.2662
+Fold 1, Epoch [9/40], Loss: 0.2622
+Fold 1, Epoch [10/40], Loss: 0.2319
+Fold 1, Epoch [11/40], Loss: 0.2153
+Fold 1, Epoch [12/40], Loss: 0.1961
+Fold 1, Epoch [13/40], Loss: 0.1848
+Fold 1, Epoch [14/40], Loss: 0.1741
+Fold 1, Epoch [15/40], Loss: 0.1734
+Average Similarity Score: 0.9384, Median Similarity Score: 0.9622
+Average Spectral Overlap Index (SOI): 0.9616, Median SOI: 1.0000
+Average Cosine Similarity: 0.9375, Median Cosine Similarity: 0.9616
+Evaluation Loss: 0.2735
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.9000 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch15.pth
+Fold 1, Epoch [16/40], Loss: 0.1633
+Fold 1, Epoch [17/40], Loss: 0.1573
+Fold 1, Epoch [18/40], Loss: 0.1516
+Fold 1, Epoch [19/40], Loss: 0.1368
+Fold 1, Epoch [20/40], Loss: 0.1347
+Average Similarity Score: 0.9500, Median Similarity Score: 0.9633
+Average Spectral Overlap Index (SOI): 0.9690, Median SOI: 1.0000
+Average Cosine Similarity: 0.9498, Median Cosine Similarity: 0.9627
+Evaluation Loss: 0.2387
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with sim+soi = 1.9190 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch20.pth
+Fold 1, Epoch [21/40], Loss: 0.1371
+Fold 1, Epoch [22/40], Loss: 0.1220
+Fold 1, Epoch [23/40], Loss: 0.1201
+Fold 1, Epoch [24/40], Loss: 0.1090
+Fold 1, Epoch [25/40], Loss: 0.1123
+Average Similarity Score: 0.9301, Median Similarity Score: 0.9434
+Average Spectral Overlap Index (SOI): 0.9847, Median SOI: 1.0000
+Average Cosine Similarity: 0.9296, Median Cosine Similarity: 0.9428
+Evaluation Loss: 0.3184
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Current (fold 1, epoch 25) sim+soi = 1.9149 <= best 1.9190 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_25_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_25_1.npy
+Fold 1, Epoch [26/40], Loss: 0.1131
+Fold 1, Epoch [27/40], Loss: 0.1011
+Fold 1, Epoch [28/40], Loss: 0.1052
+Fold 1, Epoch [29/40], Loss: 0.0884
+Fold 1, Epoch [30/40], Loss: 0.0888
+Average Similarity Score: 0.9525, Median Similarity Score: 0.9698
+Average Spectral Overlap Index (SOI): 0.9706, Median SOI: 1.0000
+Average Cosine Similarity: 0.9524, Median Cosine Similarity: 0.9696
+Evaluation Loss: 0.2497
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+New best (fold 1, epoch 30) with sim+soi = 1.9231 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_20_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_20_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch30.pth
+Fold 1, Epoch [31/40], Loss: 0.0854
+Fold 1, Epoch [32/40], Loss: 0.0852
+Fold 1, Epoch [33/40], Loss: 0.0789
+Fold 1, Epoch [34/40], Loss: 0.0854
+Fold 1, Epoch [35/40], Loss: 0.0833
+Average Similarity Score: 0.9423, Median Similarity Score: 0.9561
+Average Spectral Overlap Index (SOI): 0.9702, Median SOI: 1.0000
+Average Cosine Similarity: 0.9421, Median Cosine Similarity: 0.9560
+Evaluation Loss: 0.2792
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Current (fold 1, epoch 35) sim+soi = 1.9125 <= best 1.9231 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_35_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_35_batch_0.png
+Fold 1, Epoch [36/40], Loss: 0.0794
+Fold 1, Epoch [37/40], Loss: 0.0705
+Fold 1, Epoch [38/40], Loss: 0.0715
+Fold 1, Epoch [39/40], Loss: 0.0623
+Fold 1, Epoch [40/40], Loss: 0.0615
+Average Similarity Score: 0.9444, Median Similarity Score: 0.9575
+Average Spectral Overlap Index (SOI): 0.9643, Median SOI: 1.0000
+Average Cosine Similarity: 0.9442, Median Cosine Similarity: 0.9573
+Evaluation Loss: 0.2709
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Current (fold 1, epoch 40) sim+soi = 1.9086 <= best 1.9231 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_40_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_40_1.npy
+
+Starting Fold 2/5
+Fold 2, Epoch [1/40], Loss: 0.6711
+Fold 2, Epoch [2/40], Loss: 0.3924
+Fold 2, Epoch [3/40], Loss: 0.3453
+Fold 2, Epoch [4/40], Loss: 0.3237
+Fold 2, Epoch [5/40], Loss: 0.3107
+Fold 2, Epoch [6/40], Loss: 0.2908
+Fold 2, Epoch [7/40], Loss: 0.2845
+Fold 2, Epoch [8/40], Loss: 0.2804
+Fold 2, Epoch [9/40], Loss: 0.2560
+Fold 2, Epoch [10/40], Loss: 0.2495
+Fold 2, Epoch [11/40], Loss: 0.2277
+Fold 2, Epoch [12/40], Loss: 0.2208
+Fold 2, Epoch [13/40], Loss: 0.2030
+Fold 2, Epoch [14/40], Loss: 0.1734
+Fold 2, Epoch [15/40], Loss: 0.1768
+Average Similarity Score: 0.9528, Median Similarity Score: 0.9672
+Average Spectral Overlap Index (SOI): 0.9911, Median SOI: 1.0000
+Average Cosine Similarity: 0.9526, Median Cosine Similarity: 0.9671
+Evaluation Loss: 0.2093
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+New best (fold 2, epoch 15) with sim+soi = 1.9438 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_30_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_30_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_1_epoch_30_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_1_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_1_30_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_1_30_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold1_epoch30.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold2_epoch15.pth
+Fold 2, Epoch [16/40], Loss: 0.1662
+Fold 2, Epoch [17/40], Loss: 0.1513
+Fold 2, Epoch [18/40], Loss: 0.1758
+Fold 2, Epoch [19/40], Loss: 0.1879
+Fold 2, Epoch [20/40], Loss: 0.1520
+Average Similarity Score: 0.9519, Median Similarity Score: 0.9667
+Average Spectral Overlap Index (SOI): 0.9772, Median SOI: 1.0000
+Average Cosine Similarity: 0.9518, Median Cosine Similarity: 0.9667
+Evaluation Loss: 0.2077
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Current (fold 2, epoch 20) sim+soi = 1.9291 <= best 1.9438 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_20_2.npy
+Fold 2, Epoch [21/40], Loss: 0.1411
+Fold 2, Epoch [22/40], Loss: 0.1375
+Fold 2, Epoch [23/40], Loss: 0.1265
+Fold 2, Epoch [24/40], Loss: 0.1219
+Fold 2, Epoch [25/40], Loss: 0.1229
+Average Similarity Score: 0.9506, Median Similarity Score: 0.9677
+Average Spectral Overlap Index (SOI): 0.9814, Median SOI: 1.0000
+Average Cosine Similarity: 0.9503, Median Cosine Similarity: 0.9674
+Evaluation Loss: 0.1994
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Current (fold 2, epoch 25) sim+soi = 1.9321 <= best 1.9438 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_25_batch_0.png
+Fold 2, Epoch [26/40], Loss: 0.1238
+Fold 2, Epoch [27/40], Loss: 0.1071
+Fold 2, Epoch [28/40], Loss: 0.1065
+Fold 2, Epoch [29/40], Loss: 0.1175
+Fold 2, Epoch [30/40], Loss: 0.0946
+Average Similarity Score: 0.9481, Median Similarity Score: 0.9680
+Average Spectral Overlap Index (SOI): 0.9986, Median SOI: 1.0000
+Average Cosine Similarity: 0.9479, Median Cosine Similarity: 0.9676
+Evaluation Loss: 0.2378
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_30_batch_0.png
+New best (fold 2, epoch 30) with sim+soi = 1.9467 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_15_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold2_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_bone_conduction_fold2_epoch30.pth
+Fold 2, Epoch [31/40], Loss: 0.0941
+Fold 2, Epoch [32/40], Loss: 0.0887
+Fold 2, Epoch [33/40], Loss: 0.0866
+Fold 2, Epoch [34/40], Loss: 0.0873
+Fold 2, Epoch [35/40], Loss: 0.0775
+Average Similarity Score: 0.9514, Median Similarity Score: 0.9679
+Average Spectral Overlap Index (SOI): 0.9905, Median SOI: 1.0000
+Average Cosine Similarity: 0.9511, Median Cosine Similarity: 0.9679
+Evaluation Loss: 0.2358
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Current (fold 2, epoch 35) sim+soi = 1.9419 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_35_batch_0.png
+Fold 2, Epoch [36/40], Loss: 0.0776
+Fold 2, Epoch [37/40], Loss: 0.0749
+Fold 2, Epoch [38/40], Loss: 0.0701
+Fold 2, Epoch [39/40], Loss: 0.0720
+Fold 2, Epoch [40/40], Loss: 0.0711
+Average Similarity Score: 0.9517, Median Similarity Score: 0.9694
+Average Spectral Overlap Index (SOI): 0.9834, Median SOI: 1.0000
+Average Cosine Similarity: 0.9512, Median Cosine Similarity: 0.9693
+Evaluation Loss: 0.2144
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Current (fold 2, epoch 40) sim+soi = 1.9351 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_2_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_2_40_1.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/40], Loss: 0.7339
+Fold 3, Epoch [2/40], Loss: 0.4488
+Fold 3, Epoch [3/40], Loss: 0.3790
+Fold 3, Epoch [4/40], Loss: 0.3333
+Fold 3, Epoch [5/40], Loss: 0.3198
+Fold 3, Epoch [6/40], Loss: 0.3061
+Fold 3, Epoch [7/40], Loss: 0.2777
+Fold 3, Epoch [8/40], Loss: 0.2615
+Fold 3, Epoch [9/40], Loss: 0.2427
+Fold 3, Epoch [10/40], Loss: 0.2304
+Fold 3, Epoch [11/40], Loss: 0.2067
+Fold 3, Epoch [12/40], Loss: 0.1906
+Fold 3, Epoch [13/40], Loss: 0.1806
+Fold 3, Epoch [14/40], Loss: 0.2055
+Fold 3, Epoch [15/40], Loss: 0.1868
+Average Similarity Score: 0.9461, Median Similarity Score: 0.9621
+Average Spectral Overlap Index (SOI): 0.9768, Median SOI: 1.0000
+Average Cosine Similarity: 0.9454, Median Cosine Similarity: 0.9612
+Evaluation Loss: 0.2474
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.9229 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_15_0.npy
+Fold 3, Epoch [16/40], Loss: 0.1757
+Fold 3, Epoch [17/40], Loss: 0.1458
+Fold 3, Epoch [18/40], Loss: 0.1371
+Fold 3, Epoch [19/40], Loss: 0.1286
+Fold 3, Epoch [20/40], Loss: 0.1332
+Average Similarity Score: 0.9364, Median Similarity Score: 0.9599
+Average Spectral Overlap Index (SOI): 0.9721, Median SOI: 1.0000
+Average Cosine Similarity: 0.9360, Median Cosine Similarity: 0.9596
+Evaluation Loss: 0.2693
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.9085 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_20_1.npy
+Fold 3, Epoch [21/40], Loss: 0.1192
+Fold 3, Epoch [22/40], Loss: 0.1092
+Fold 3, Epoch [23/40], Loss: 0.1080
+Fold 3, Epoch [24/40], Loss: 0.1078
+Fold 3, Epoch [25/40], Loss: 0.1026
+Average Similarity Score: 0.9417, Median Similarity Score: 0.9629
+Average Spectral Overlap Index (SOI): 0.9791, Median SOI: 1.0000
+Average Cosine Similarity: 0.9414, Median Cosine Similarity: 0.9624
+Evaluation Loss: 0.2645
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Current (fold 3, epoch 25) sim+soi = 1.9208 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_25_2.npy
+Fold 3, Epoch [26/40], Loss: 0.0930
+Fold 3, Epoch [27/40], Loss: 0.0922
+Fold 3, Epoch [28/40], Loss: 0.0883
+Fold 3, Epoch [29/40], Loss: 0.0956
+Fold 3, Epoch [30/40], Loss: 0.0908
+Average Similarity Score: 0.9278, Median Similarity Score: 0.9551
+Average Spectral Overlap Index (SOI): 0.9743, Median SOI: 1.0000
+Average Cosine Similarity: 0.9274, Median Cosine Similarity: 0.9546
+Evaluation Loss: 0.3314
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Current (fold 3, epoch 30) sim+soi = 1.9022 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_30_2.npy
+Fold 3, Epoch [31/40], Loss: 0.1051
+Fold 3, Epoch [32/40], Loss: 0.0991
+Fold 3, Epoch [33/40], Loss: 0.0826
+Fold 3, Epoch [34/40], Loss: 0.0756
+Fold 3, Epoch [35/40], Loss: 0.0705
+Average Similarity Score: 0.9385, Median Similarity Score: 0.9600
+Average Spectral Overlap Index (SOI): 0.9760, Median SOI: 1.0000
+Average Cosine Similarity: 0.9381, Median Cosine Similarity: 0.9597
+Evaluation Loss: 0.2937
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Current (fold 3, epoch 35) sim+soi = 1.9145 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_35_2.npy
+Fold 3, Epoch [36/40], Loss: 0.0674
+Fold 3, Epoch [37/40], Loss: 0.0686
+Fold 3, Epoch [38/40], Loss: 0.0689
+Fold 3, Epoch [39/40], Loss: 0.0687
+Fold 3, Epoch [40/40], Loss: 0.0656
+Average Similarity Score: 0.9264, Median Similarity Score: 0.9568
+Average Spectral Overlap Index (SOI): 0.9848, Median SOI: 1.0000
+Average Cosine Similarity: 0.9260, Median Cosine Similarity: 0.9562
+Evaluation Loss: 0.3531
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Current (fold 3, epoch 40) sim+soi = 1.9112 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_3_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_3_40_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/40], Loss: 0.6437
+Fold 4, Epoch [2/40], Loss: 0.3788
+Fold 4, Epoch [3/40], Loss: 0.3337
+Fold 4, Epoch [4/40], Loss: 0.3210
+Fold 4, Epoch [5/40], Loss: 0.2950
+Fold 4, Epoch [6/40], Loss: 0.2825
+Fold 4, Epoch [7/40], Loss: 0.2685
+Fold 4, Epoch [8/40], Loss: 0.2744
+Fold 4, Epoch [9/40], Loss: 0.2438
+Fold 4, Epoch [10/40], Loss: 0.2390
+Fold 4, Epoch [11/40], Loss: 0.2390
+Fold 4, Epoch [12/40], Loss: 0.2097
+Fold 4, Epoch [13/40], Loss: 0.1843
+Fold 4, Epoch [14/40], Loss: 0.1869
+Fold 4, Epoch [15/40], Loss: 0.1721
+Average Similarity Score: 0.9568, Median Similarity Score: 0.9655
+Average Spectral Overlap Index (SOI): 0.9538, Median SOI: 1.0000
+Average Cosine Similarity: 0.9564, Median Cosine Similarity: 0.9648
+Evaluation Loss: 0.1978
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.9106 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_15_1.npy
+Fold 4, Epoch [16/40], Loss: 0.1742
+Fold 4, Epoch [17/40], Loss: 0.1806
+Fold 4, Epoch [18/40], Loss: 0.1620
+Fold 4, Epoch [19/40], Loss: 0.1583
+Fold 4, Epoch [20/40], Loss: 0.1481
+Average Similarity Score: 0.9479, Median Similarity Score: 0.9653
+Average Spectral Overlap Index (SOI): 0.9387, Median SOI: 1.0000
+Average Cosine Similarity: 0.9468, Median Cosine Similarity: 0.9642
+Evaluation Loss: 0.2237
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.8866 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_20_1.npy
+Fold 4, Epoch [21/40], Loss: 0.1369
+Fold 4, Epoch [22/40], Loss: 0.1325
+Fold 4, Epoch [23/40], Loss: 0.1292
+Fold 4, Epoch [24/40], Loss: 0.1228
+Fold 4, Epoch [25/40], Loss: 0.1078
+Average Similarity Score: 0.9555, Median Similarity Score: 0.9658
+Average Spectral Overlap Index (SOI): 0.9602, Median SOI: 1.0000
+Average Cosine Similarity: 0.9553, Median Cosine Similarity: 0.9655
+Evaluation Loss: 0.2130
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Current (fold 4, epoch 25) sim+soi = 1.9157 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_25_2.npy
+Fold 4, Epoch [26/40], Loss: 0.1093
+Fold 4, Epoch [27/40], Loss: 0.1071
+Fold 4, Epoch [28/40], Loss: 0.1048
+Fold 4, Epoch [29/40], Loss: 0.0981
+Fold 4, Epoch [30/40], Loss: 0.0919
+Average Similarity Score: 0.9508, Median Similarity Score: 0.9688
+Average Spectral Overlap Index (SOI): 0.9397, Median SOI: 1.0000
+Average Cosine Similarity: 0.9505, Median Cosine Similarity: 0.9688
+Evaluation Loss: 0.2264
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Current (fold 4, epoch 30) sim+soi = 1.8905 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_30_0.npy
+Fold 4, Epoch [31/40], Loss: 0.0913
+Fold 4, Epoch [32/40], Loss: 0.0953
+Fold 4, Epoch [33/40], Loss: 0.0863
+Fold 4, Epoch [34/40], Loss: 0.0854
+Fold 4, Epoch [35/40], Loss: 0.0781
+Average Similarity Score: 0.9482, Median Similarity Score: 0.9627
+Average Spectral Overlap Index (SOI): 0.9666, Median SOI: 1.0000
+Average Cosine Similarity: 0.9479, Median Cosine Similarity: 0.9624
+Evaluation Loss: 0.2536
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Current (fold 4, epoch 35) sim+soi = 1.9148 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_35_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_35_2.npy
+Fold 4, Epoch [36/40], Loss: 0.0745
+Fold 4, Epoch [37/40], Loss: 0.0744
+Fold 4, Epoch [38/40], Loss: 0.0695
+Fold 4, Epoch [39/40], Loss: 0.0681
+Fold 4, Epoch [40/40], Loss: 0.0673
+Average Similarity Score: 0.9545, Median Similarity Score: 0.9707
+Average Spectral Overlap Index (SOI): 0.9606, Median SOI: 1.0000
+Average Cosine Similarity: 0.9542, Median Cosine Similarity: 0.9706
+Evaluation Loss: 0.2183
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Current (fold 4, epoch 40) sim+soi = 1.9151 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_4_40_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_4_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_4_40_0.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/40], Loss: 0.6783
+Fold 5, Epoch [2/40], Loss: 0.3911
+Fold 5, Epoch [3/40], Loss: 0.3412
+Fold 5, Epoch [4/40], Loss: 0.3233
+Fold 5, Epoch [5/40], Loss: 0.3025
+Fold 5, Epoch [6/40], Loss: 0.2995
+Fold 5, Epoch [7/40], Loss: 0.2722
+Fold 5, Epoch [8/40], Loss: 0.2518
+Fold 5, Epoch [9/40], Loss: 0.2323
+Fold 5, Epoch [10/40], Loss: 0.2175
+Fold 5, Epoch [11/40], Loss: 0.2041
+Fold 5, Epoch [12/40], Loss: 0.1966
+Fold 5, Epoch [13/40], Loss: 0.1969
+Fold 5, Epoch [14/40], Loss: 0.1895
+Fold 5, Epoch [15/40], Loss: 0.1699
+Average Similarity Score: 0.9432, Median Similarity Score: 0.9557
+Average Spectral Overlap Index (SOI): 0.9720, Median SOI: 1.0000
+Average Cosine Similarity: 0.9425, Median Cosine Similarity: 0.9554
+Evaluation Loss: 0.2642
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.9152 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/40], Loss: 0.1747
+Fold 5, Epoch [17/40], Loss: 0.1549
+Fold 5, Epoch [18/40], Loss: 0.1406
+Fold 5, Epoch [19/40], Loss: 0.1494
+Fold 5, Epoch [20/40], Loss: 0.1524
+Average Similarity Score: 0.9418, Median Similarity Score: 0.9586
+Average Spectral Overlap Index (SOI): 0.9927, Median SOI: 1.0000
+Average Cosine Similarity: 0.9416, Median Cosine Similarity: 0.9586
+Evaluation Loss: 0.2917
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.9346 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_20_2.npy
+Fold 5, Epoch [21/40], Loss: 0.1351
+Fold 5, Epoch [22/40], Loss: 0.1389
+Fold 5, Epoch [23/40], Loss: 0.1345
+Fold 5, Epoch [24/40], Loss: 0.1240
+Fold 5, Epoch [25/40], Loss: 0.1202
+Average Similarity Score: 0.9428, Median Similarity Score: 0.9623
+Average Spectral Overlap Index (SOI): 0.9542, Median SOI: 1.0000
+Average Cosine Similarity: 0.9421, Median Cosine Similarity: 0.9620
+Evaluation Loss: 0.2704
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Current (fold 5, epoch 25) sim+soi = 1.8970 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_25_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_25_1.npy
+Fold 5, Epoch [26/40], Loss: 0.1119
+Fold 5, Epoch [27/40], Loss: 0.1037
+Fold 5, Epoch [28/40], Loss: 0.1027
+Fold 5, Epoch [29/40], Loss: 0.0938
+Fold 5, Epoch [30/40], Loss: 0.0903
+Average Similarity Score: 0.9451, Median Similarity Score: 0.9603
+Average Spectral Overlap Index (SOI): 0.9836, Median SOI: 1.0000
+Average Cosine Similarity: 0.9447, Median Cosine Similarity: 0.9602
+Evaluation Loss: 0.2500
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Current (fold 5, epoch 30) sim+soi = 1.9287 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_30_0.npy
+Fold 5, Epoch [31/40], Loss: 0.0877
+Fold 5, Epoch [32/40], Loss: 0.0821
+Fold 5, Epoch [33/40], Loss: 0.0758
+Fold 5, Epoch [34/40], Loss: 0.0792
+Fold 5, Epoch [35/40], Loss: 0.0773
+Average Similarity Score: 0.9507, Median Similarity Score: 0.9640
+Average Spectral Overlap Index (SOI): 0.9853, Median SOI: 1.0000
+Average Cosine Similarity: 0.9504, Median Cosine Similarity: 0.9637
+Evaluation Loss: 0.2618
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Current (fold 5, epoch 35) sim+soi = 1.9359 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_35_2.npy
+Fold 5, Epoch [36/40], Loss: 0.0748
+Fold 5, Epoch [37/40], Loss: 0.0708
+Fold 5, Epoch [38/40], Loss: 0.0691
+Fold 5, Epoch [39/40], Loss: 0.0633
+Fold 5, Epoch [40/40], Loss: 0.0617
+Average Similarity Score: 0.9493, Median Similarity Score: 0.9587
+Average Spectral Overlap Index (SOI): 0.9915, Median SOI: 1.0000
+Average Cosine Similarity: 0.9491, Median Cosine Similarity: 0.9580
+Evaluation Loss: 0.2680
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Current (fold 5, epoch 40) sim+soi = 1.9408 <= best 1.9467 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/comparison_5_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/input_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/groundtruth_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/prediction_5_40_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/xiwen_number.csv 
+
+Fold 1: Med Sim = 0.9621999859809875, Avg Sim = 0.9383999705314636 ; Avg SOI = 0.9616000056266785, Med SOI = 1.0 ; Avg COS = 0.9375, Med COS = 0.9616000056266785
+Fold 2: Med Sim = 0.967199981212616, Avg Sim = 0.9527999758720398 ; Avg SOI = 0.991100013256073, Med SOI = 1.0 ; Avg COS = 0.9526000022888184, Med COS = 0.9671000242233276
+Fold 3: Med Sim = 0.9621000289916992, Avg Sim = 0.9460999965667725 ; Avg SOI = 0.9768000245094299, Med SOI = 1.0 ; Avg COS = 0.9453999996185303, Med COS = 0.9611999988555908
+Fold 4: Med Sim = 0.965499997138977, Avg Sim = 0.9567999839782715 ; Avg SOI = 0.9538000226020813, Med SOI = 1.0 ; Avg COS = 0.9563999772071838, Med COS = 0.9648000001907349
+Fold 5: Med Sim = 0.9556999802589417, Avg Sim = 0.9431999921798706 ; Avg SOI = 0.972000002861023, Med SOI = 1.0 ; Avg COS = 0.9424999952316284, Med COS = 0.9553999900817871
+gcg spk_bone_conduction xiwen
+Average of Avg Similarity Score across all folds: 0.9475 ± 0.0074
+Average of Med Similarity Score across all folds: 0.9625 ± 0.0044
+Average of Avg SOI across all folds: 0.9711 ± 0.0143
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9469 ± 0.0076
+Average of Med COS across all folds: 0.9620 ± 0.0044
+
+Total time used: 5.87 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/spk_bone_conduction/gcg_xiwen_spk_bone_conduction/xiwen_summary.txt

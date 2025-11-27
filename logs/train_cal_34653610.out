@@ -1,0 +1,911 @@
+DEVICE: cuda
+
+Processing identifier: jiangyifei
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones
+
+Processing DATASET...
+
+Processing jiangyifei spk_headphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for jiangyifei_spk_headphones: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.6096
+Fold 1, Epoch [2/20], Loss: 0.3306
+Fold 1, Epoch [3/20], Loss: 0.2854
+Fold 1, Epoch [4/20], Loss: 0.2655
+Fold 1, Epoch [5/20], Loss: 0.2525
+Fold 1, Epoch [6/20], Loss: 0.2481
+Fold 1, Epoch [7/20], Loss: 0.2401
+Fold 1, Epoch [8/20], Loss: 0.2310
+Fold 1, Epoch [9/20], Loss: 0.2233
+Fold 1, Epoch [10/20], Loss: 0.2171
+Fold 1, Epoch [11/20], Loss: 0.2151
+Fold 1, Epoch [12/20], Loss: 0.2117
+Fold 1, Epoch [13/20], Loss: 0.2000
+Fold 1, Epoch [14/20], Loss: 0.1918
+Fold 1, Epoch [15/20], Loss: 0.2172
+Average Similarity Score: 0.9488, Median Similarity Score: 0.9564
+Average Spectral Overlap Index (SOI): 0.9297, Median SOI: 1.0000
+Average Cosine Similarity: 0.9487, Median Cosine Similarity: 0.9564
+Evaluation Loss: 0.2909
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.8785 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_30_batch_0.png
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_headphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.1937
+Fold 1, Epoch [17/20], Loss: 0.1819
+Fold 1, Epoch [18/20], Loss: 0.1777
+Fold 1, Epoch [19/20], Loss: 0.1816
+Fold 1, Epoch [20/20], Loss: 0.1728
+Average Similarity Score: 0.9377, Median Similarity Score: 0.9386
+Average Spectral Overlap Index (SOI): 0.9573, Median SOI: 1.0000
+Average Cosine Similarity: 0.9377, Median Cosine Similarity: 0.9385
+Evaluation Loss: 0.2763
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with sim+soi = 1.8950 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_headphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_headphones_fold1_epoch20.pth
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.6560
+Fold 2, Epoch [2/20], Loss: 0.3646
+Fold 2, Epoch [3/20], Loss: 0.3111
+Fold 2, Epoch [4/20], Loss: 0.2896
+Fold 2, Epoch [5/20], Loss: 0.2776
+Fold 2, Epoch [6/20], Loss: 0.2698
+Fold 2, Epoch [7/20], Loss: 0.2627
+Fold 2, Epoch [8/20], Loss: 0.2575
+Fold 2, Epoch [9/20], Loss: 0.2535
+Fold 2, Epoch [10/20], Loss: 0.2366
+Fold 2, Epoch [11/20], Loss: 0.2365
+Fold 2, Epoch [12/20], Loss: 0.2349
+Fold 2, Epoch [13/20], Loss: 0.2233
+Fold 2, Epoch [14/20], Loss: 0.2214
+Fold 2, Epoch [15/20], Loss: 0.2119
+Average Similarity Score: 0.9502, Median Similarity Score: 0.9539
+Average Spectral Overlap Index (SOI): 0.9297, Median SOI: 1.0000
+Average Cosine Similarity: 0.9502, Median Cosine Similarity: 0.9539
+Evaluation Loss: 0.2299
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.8799 <= best 1.8950 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/20], Loss: 0.2007
+Fold 2, Epoch [17/20], Loss: 0.1982
+Fold 2, Epoch [18/20], Loss: 0.1925
+Fold 2, Epoch [19/20], Loss: 0.1911
+Fold 2, Epoch [20/20], Loss: 0.1744
+Average Similarity Score: 0.9497, Median Similarity Score: 0.9565
+Average Spectral Overlap Index (SOI): 0.9536, Median SOI: 1.0000
+Average Cosine Similarity: 0.9497, Median Cosine Similarity: 0.9566
+Evaluation Loss: 0.2485
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_2_epoch_20_batch_0.png
+New best (fold 2, epoch 20) with sim+soi = 1.9034 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_1_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_1_20_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_1_epoch_20_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_headphones_fold1_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_headphones_fold2_epoch20.pth
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.6550
+Fold 3, Epoch [2/20], Loss: 0.3588
+Fold 3, Epoch [3/20], Loss: 0.2998
+Fold 3, Epoch [4/20], Loss: 0.2819
+Fold 3, Epoch [5/20], Loss: 0.2692
+Fold 3, Epoch [6/20], Loss: 0.2567
+Fold 3, Epoch [7/20], Loss: 0.2464
+Fold 3, Epoch [8/20], Loss: 0.2378
+Fold 3, Epoch [9/20], Loss: 0.2351
+Fold 3, Epoch [10/20], Loss: 0.2327
+Fold 3, Epoch [11/20], Loss: 0.2286
+Fold 3, Epoch [12/20], Loss: 0.2193
+Fold 3, Epoch [13/20], Loss: 0.2208
+Fold 3, Epoch [14/20], Loss: 0.2095
+Fold 3, Epoch [15/20], Loss: 0.2077
+Average Similarity Score: 0.9487, Median Similarity Score: 0.9570
+Average Spectral Overlap Index (SOI): 0.9162, Median SOI: 1.0000
+Average Cosine Similarity: 0.9486, Median Cosine Similarity: 0.9570
+Evaluation Loss: 0.2430
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.8649 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_15_0.npy
+Fold 3, Epoch [16/20], Loss: 0.1954
+Fold 3, Epoch [17/20], Loss: 0.1942
+Fold 3, Epoch [18/20], Loss: 0.1952
+Fold 3, Epoch [19/20], Loss: 0.1861
+Fold 3, Epoch [20/20], Loss: 0.1984
+Average Similarity Score: 0.9465, Median Similarity Score: 0.9514
+Average Spectral Overlap Index (SOI): 0.9547, Median SOI: 1.0000
+Average Cosine Similarity: 0.9464, Median Cosine Similarity: 0.9515
+Evaluation Loss: 0.2478
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.9012 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_3_20_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.5839
+Fold 4, Epoch [2/20], Loss: 0.3190
+Fold 4, Epoch [3/20], Loss: 0.2808
+Fold 4, Epoch [4/20], Loss: 0.2638
+Fold 4, Epoch [5/20], Loss: 0.2522
+Fold 4, Epoch [6/20], Loss: 0.2466
+Fold 4, Epoch [7/20], Loss: 0.2360
+Fold 4, Epoch [8/20], Loss: 0.2325
+Fold 4, Epoch [9/20], Loss: 0.2249
+Fold 4, Epoch [10/20], Loss: 0.2184
+Fold 4, Epoch [11/20], Loss: 0.2194
+Fold 4, Epoch [12/20], Loss: 0.2205
+Fold 4, Epoch [13/20], Loss: 0.2126
+Fold 4, Epoch [14/20], Loss: 0.2048
+Fold 4, Epoch [15/20], Loss: 0.1961
+Average Similarity Score: 0.9468, Median Similarity Score: 0.9530
+Average Spectral Overlap Index (SOI): 0.9064, Median SOI: 1.0000
+Average Cosine Similarity: 0.9466, Median Cosine Similarity: 0.9523
+Evaluation Loss: 0.3015
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.8532 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_15_1.npy
+Fold 4, Epoch [16/20], Loss: 0.1919
+Fold 4, Epoch [17/20], Loss: 0.1813
+Fold 4, Epoch [18/20], Loss: 0.1755
+Fold 4, Epoch [19/20], Loss: 0.1722
+Fold 4, Epoch [20/20], Loss: 0.1706
+Average Similarity Score: 0.9462, Median Similarity Score: 0.9532
+Average Spectral Overlap Index (SOI): 0.9216, Median SOI: 1.0000
+Average Cosine Similarity: 0.9461, Median Cosine Similarity: 0.9532
+Evaluation Loss: 0.2813
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.8678 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.6486
+Fold 5, Epoch [2/20], Loss: 0.3308
+Fold 5, Epoch [3/20], Loss: 0.2840
+Fold 5, Epoch [4/20], Loss: 0.2612
+Fold 5, Epoch [5/20], Loss: 0.2511
+Fold 5, Epoch [6/20], Loss: 0.2410
+Fold 5, Epoch [7/20], Loss: 0.2395
+Fold 5, Epoch [8/20], Loss: 0.2323
+Fold 5, Epoch [9/20], Loss: 0.2154
+Fold 5, Epoch [10/20], Loss: 0.2111
+Fold 5, Epoch [11/20], Loss: 0.2146
+Fold 5, Epoch [12/20], Loss: 0.2168
+Fold 5, Epoch [13/20], Loss: 0.2016
+Fold 5, Epoch [14/20], Loss: 0.1898
+Fold 5, Epoch [15/20], Loss: 0.1866
+Average Similarity Score: 0.9369, Median Similarity Score: 0.9483
+Average Spectral Overlap Index (SOI): 0.9055, Median SOI: 0.9810
+Average Cosine Similarity: 0.9368, Median Cosine Similarity: 0.9482
+Evaluation Loss: 0.2793
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.8424 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/20], Loss: 0.1909
+Fold 5, Epoch [17/20], Loss: 0.1792
+Fold 5, Epoch [18/20], Loss: 0.1714
+Fold 5, Epoch [19/20], Loss: 0.1668
+Fold 5, Epoch [20/20], Loss: 0.1725
+Average Similarity Score: 0.9336, Median Similarity Score: 0.9454
+Average Spectral Overlap Index (SOI): 0.9103, Median SOI: 1.0000
+Average Cosine Similarity: 0.9334, Median Cosine Similarity: 0.9449
+Evaluation Loss: 0.3233
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.8440 <= best 1.9034 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/jiangyifei_number.csv 
+
+Fold 1: Med Sim = 0.9563999772071838, Avg Sim = 0.9488000273704529 ; Avg SOI = 0.9297000169754028, Med SOI = 1.0 ; Avg COS = 0.9487000107765198, Med COS = 0.9563999772071838
+Fold 2: Med Sim = 0.9538999795913696, Avg Sim = 0.9502000212669373 ; Avg SOI = 0.9297000169754028, Med SOI = 1.0 ; Avg COS = 0.9502000212669373, Med COS = 0.9538999795913696
+Fold 3: Med Sim = 0.9570000171661377, Avg Sim = 0.9487000107765198 ; Avg SOI = 0.9161999821662903, Med SOI = 1.0 ; Avg COS = 0.9485999941825867, Med COS = 0.9570000171661377
+Fold 4: Med Sim = 0.953000009059906, Avg Sim = 0.9467999935150146 ; Avg SOI = 0.9064000248908997, Med SOI = 1.0 ; Avg COS = 0.9466000199317932, Med COS = 0.9523000121116638
+Fold 5: Med Sim = 0.9453999996185303, Avg Sim = 0.9336000084877014 ; Avg SOI = 0.9103000164031982, Med SOI = 1.0 ; Avg COS = 0.9333999752998352, Med COS = 0.9448999762535095
+scg spk_headphones jiangyifei
+Average of Avg Similarity Score across all folds: 0.9456 ± 0.0068
+Average of Med Similarity Score across all folds: 0.9531 ± 0.0046
+Average of Avg SOI across all folds: 0.9185 ± 0.0108
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9455 ± 0.0069
+Average of Med COS across all folds: 0.9529 ± 0.0049
+
+Total time used: 1.16 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_jiangyifei_spk_headphones/jiangyifei_summary.txt
+
+Processing identifier: xiwen
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones
+
+Processing DATASET...
+
+Processing xiwen spk_headphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for xiwen_spk_headphones: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.5095
+Fold 1, Epoch [2/20], Loss: 0.2085
+Fold 1, Epoch [3/20], Loss: 0.1728
+Fold 1, Epoch [4/20], Loss: 0.1544
+Fold 1, Epoch [5/20], Loss: 0.1422
+Fold 1, Epoch [6/20], Loss: 0.1344
+Fold 1, Epoch [7/20], Loss: 0.1301
+Fold 1, Epoch [8/20], Loss: 0.1213
+Fold 1, Epoch [9/20], Loss: 0.1207
+Fold 1, Epoch [10/20], Loss: 0.1161
+Fold 1, Epoch [11/20], Loss: 0.1119
+Fold 1, Epoch [12/20], Loss: 0.1090
+Fold 1, Epoch [13/20], Loss: 0.1089
+Fold 1, Epoch [14/20], Loss: 0.1032
+Fold 1, Epoch [15/20], Loss: 0.1040
+Average Similarity Score: 0.9362, Median Similarity Score: 0.9830
+Average Spectral Overlap Index (SOI): 0.9566, Median SOI: 1.0000
+Average Cosine Similarity: 0.9360, Median Cosine Similarity: 0.9829
+Evaluation Loss: 0.2106
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.8929 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_15_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_35_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_20_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_30_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_40_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_25_batch_0.png
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_30_batch_0.png
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.0990
+Fold 1, Epoch [17/20], Loss: 0.0929
+Fold 1, Epoch [18/20], Loss: 0.0904
+Fold 1, Epoch [19/20], Loss: 0.0905
+Fold 1, Epoch [20/20], Loss: 0.0920
+Average Similarity Score: 0.9380, Median Similarity Score: 0.9803
+Average Spectral Overlap Index (SOI): 0.9222, Median SOI: 1.0000
+Average Cosine Similarity: 0.9378, Median Cosine Similarity: 0.9802
+Evaluation Loss: 0.1917
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_20_batch_0.png
+Current (fold 1, epoch 20) sim+soi = 1.8602 <= best 1.8929 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_20_batch_0.png
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.4894
+Fold 2, Epoch [2/20], Loss: 0.2176
+Fold 2, Epoch [3/20], Loss: 0.1790
+Fold 2, Epoch [4/20], Loss: 0.1589
+Fold 2, Epoch [5/20], Loss: 0.1463
+Fold 2, Epoch [6/20], Loss: 0.1305
+Fold 2, Epoch [7/20], Loss: 0.1303
+Fold 2, Epoch [8/20], Loss: 0.1198
+Fold 2, Epoch [9/20], Loss: 0.1130
+Fold 2, Epoch [10/20], Loss: 0.1124
+Fold 2, Epoch [11/20], Loss: 0.1003
+Fold 2, Epoch [12/20], Loss: 0.1028
+Fold 2, Epoch [13/20], Loss: 0.0963
+Fold 2, Epoch [14/20], Loss: 0.0953
+Fold 2, Epoch [15/20], Loss: 0.0915
+Average Similarity Score: 0.9276, Median Similarity Score: 0.9789
+Average Spectral Overlap Index (SOI): 0.9358, Median SOI: 1.0000
+Average Cosine Similarity: 0.9272, Median Cosine Similarity: 0.9790
+Evaluation Loss: 0.2081
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.8634 <= best 1.8929 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/20], Loss: 0.0806
+Fold 2, Epoch [17/20], Loss: 0.0833
+Fold 2, Epoch [18/20], Loss: 0.0795
+Fold 2, Epoch [19/20], Loss: 0.0723
+Fold 2, Epoch [20/20], Loss: 0.0690
+Average Similarity Score: 0.9223, Median Similarity Score: 0.9747
+Average Spectral Overlap Index (SOI): 0.9712, Median SOI: 1.0000
+Average Cosine Similarity: 0.9215, Median Cosine Similarity: 0.9746
+Evaluation Loss: 0.1982
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_20_batch_0.png
+New best (fold 2, epoch 20) with sim+soi = 1.8935 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold2_epoch20.pth
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.4935
+Fold 3, Epoch [2/20], Loss: 0.2343
+Fold 3, Epoch [3/20], Loss: 0.1944
+Fold 3, Epoch [4/20], Loss: 0.1737
+Fold 3, Epoch [5/20], Loss: 0.1606
+Fold 3, Epoch [6/20], Loss: 0.1471
+Fold 3, Epoch [7/20], Loss: 0.1392
+Fold 3, Epoch [8/20], Loss: 0.1366
+Fold 3, Epoch [9/20], Loss: 0.1243
+Fold 3, Epoch [10/20], Loss: 0.1190
+Fold 3, Epoch [11/20], Loss: 0.1117
+Fold 3, Epoch [12/20], Loss: 0.1074
+Fold 3, Epoch [13/20], Loss: 0.1106
+Fold 3, Epoch [14/20], Loss: 0.1062
+Fold 3, Epoch [15/20], Loss: 0.0969
+Average Similarity Score: 0.9270, Median Similarity Score: 0.9816
+Average Spectral Overlap Index (SOI): 0.9592, Median SOI: 1.0000
+Average Cosine Similarity: 0.9267, Median Cosine Similarity: 0.9816
+Evaluation Loss: 0.2188
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.8861 <= best 1.8935 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_15_0.npy
+Fold 3, Epoch [16/20], Loss: 0.0846
+Fold 3, Epoch [17/20], Loss: 0.0882
+Fold 3, Epoch [18/20], Loss: 0.0819
+Fold 3, Epoch [19/20], Loss: 0.0741
+Fold 3, Epoch [20/20], Loss: 0.0705
+Average Similarity Score: 0.9285, Median Similarity Score: 0.9831
+Average Spectral Overlap Index (SOI): 0.9695, Median SOI: 1.0000
+Average Cosine Similarity: 0.9283, Median Cosine Similarity: 0.9831
+Evaluation Loss: 0.1830
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_20_batch_0.png
+New best (fold 3, epoch 20) with sim+soi = 1.8980 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_20_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_2_epoch_20_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_2_20_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold2_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold3_epoch20.pth
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.5315
+Fold 4, Epoch [2/20], Loss: 0.2514
+Fold 4, Epoch [3/20], Loss: 0.2047
+Fold 4, Epoch [4/20], Loss: 0.1818
+Fold 4, Epoch [5/20], Loss: 0.1705
+Fold 4, Epoch [6/20], Loss: 0.1569
+Fold 4, Epoch [7/20], Loss: 0.1519
+Fold 4, Epoch [8/20], Loss: 0.1456
+Fold 4, Epoch [9/20], Loss: 0.1359
+Fold 4, Epoch [10/20], Loss: 0.1351
+Fold 4, Epoch [11/20], Loss: 0.1343
+Fold 4, Epoch [12/20], Loss: 0.1294
+Fold 4, Epoch [13/20], Loss: 0.1174
+Fold 4, Epoch [14/20], Loss: 0.1166
+Fold 4, Epoch [15/20], Loss: 0.1112
+Average Similarity Score: 0.9790, Median Similarity Score: 0.9822
+Average Spectral Overlap Index (SOI): 0.9843, Median SOI: 1.0000
+Average Cosine Similarity: 0.9790, Median Cosine Similarity: 0.9822
+Evaluation Loss: 0.0807
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_15_batch_0.png
+New best (fold 4, epoch 15) with sim+soi = 1.9632 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_3_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_3_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_20_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_3_epoch_20_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_3_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_3_20_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold3_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_headphones_fold4_epoch15.pth
+Fold 4, Epoch [16/20], Loss: 0.1119
+Fold 4, Epoch [17/20], Loss: 0.1170
+Fold 4, Epoch [18/20], Loss: 0.1095
+Fold 4, Epoch [19/20], Loss: 0.1068
+Fold 4, Epoch [20/20], Loss: 0.0908
+Average Similarity Score: 0.9760, Median Similarity Score: 0.9855
+Average Spectral Overlap Index (SOI): 0.9658, Median SOI: 1.0000
+Average Cosine Similarity: 0.9759, Median Cosine Similarity: 0.9854
+Evaluation Loss: 0.0775
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.9417 <= best 1.9632 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.4845
+Fold 5, Epoch [2/20], Loss: 0.2213
+Fold 5, Epoch [3/20], Loss: 0.1930
+Fold 5, Epoch [4/20], Loss: 0.1704
+Fold 5, Epoch [5/20], Loss: 0.1545
+Fold 5, Epoch [6/20], Loss: 0.1488
+Fold 5, Epoch [7/20], Loss: 0.1395
+Fold 5, Epoch [8/20], Loss: 0.1397
+Fold 5, Epoch [9/20], Loss: 0.1266
+Fold 5, Epoch [10/20], Loss: 0.1209
+Fold 5, Epoch [11/20], Loss: 0.1234
+Fold 5, Epoch [12/20], Loss: 0.1175
+Fold 5, Epoch [13/20], Loss: 0.1114
+Fold 5, Epoch [14/20], Loss: 0.1055
+Fold 5, Epoch [15/20], Loss: 0.0985
+Average Similarity Score: 0.9647, Median Similarity Score: 0.9794
+Average Spectral Overlap Index (SOI): 0.9371, Median SOI: 0.9726
+Average Cosine Similarity: 0.9646, Median Cosine Similarity: 0.9793
+Evaluation Loss: 0.1028
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.9018 <= best 1.9632 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/20], Loss: 0.0980
+Fold 5, Epoch [17/20], Loss: 0.1082
+Fold 5, Epoch [18/20], Loss: 0.0790
+Fold 5, Epoch [19/20], Loss: 0.0821
+Fold 5, Epoch [20/20], Loss: 0.0971
+Average Similarity Score: 0.9678, Median Similarity Score: 0.9838
+Average Spectral Overlap Index (SOI): 0.9882, Median SOI: 1.0000
+Average Cosine Similarity: 0.9677, Median Cosine Similarity: 0.9838
+Evaluation Loss: 0.1284
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.9560 <= best 1.9632 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/xiwen_number.csv 
+
+Fold 1: Med Sim = 0.9829999804496765, Avg Sim = 0.9362000226974487 ; Avg SOI = 0.95660001039505, Med SOI = 1.0 ; Avg COS = 0.9359999895095825, Med COS = 0.9829000234603882
+Fold 2: Med Sim = 0.9789000153541565, Avg Sim = 0.9276000261306763 ; Avg SOI = 0.9358000159263611, Med SOI = 1.0 ; Avg COS = 0.9272000193595886, Med COS = 0.9789999723434448
+Fold 3: Med Sim = 0.9815999865531921, Avg Sim = 0.9269999861717224 ; Avg SOI = 0.9592000246047974, Med SOI = 1.0 ; Avg COS = 0.9266999959945679, Med COS = 0.9815999865531921
+Fold 4: Med Sim = 0.982200026512146, Avg Sim = 0.9789999723434448 ; Avg SOI = 0.9843000173568726, Med SOI = 1.0 ; Avg COS = 0.9789999723434448, Med COS = 0.982200026512146
+Fold 5: Med Sim = 0.9837999939918518, Avg Sim = 0.9678000211715698 ; Avg SOI = 0.9882000088691711, Med SOI = 1.0 ; Avg COS = 0.9677000045776367, Med COS = 0.9837999939918518
+scg spk_headphones xiwen
+Average of Avg Similarity Score across all folds: 0.9475 ± 0.0242
+Average of Med Similarity Score across all folds: 0.9819 ± 0.0019
+Average of Avg SOI across all folds: 0.9648 ± 0.0216
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9473 ± 0.0244
+Average of Med COS across all folds: 0.9819 ± 0.0018
+
+Total time used: 2.01 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_xiwen_spk_headphones/xiwen_summary.txt
+
+Processing identifier: yuxing
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones
+
+Processing DATASET...
+
+Processing yuxing spk_headphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for yuxing_spk_headphones: 199 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.3791
+Fold 1, Epoch [2/20], Loss: 0.1342
+Fold 1, Epoch [3/20], Loss: 0.1092
+Fold 1, Epoch [4/20], Loss: 0.0954
+Fold 1, Epoch [5/20], Loss: 0.0851
+Fold 1, Epoch [6/20], Loss: 0.0790
+Fold 1, Epoch [7/20], Loss: 0.0733
+Fold 1, Epoch [8/20], Loss: 0.0711
+Fold 1, Epoch [9/20], Loss: 0.0691
+Fold 1, Epoch [10/20], Loss: 0.0651
+Fold 1, Epoch [11/20], Loss: 0.0634
+Fold 1, Epoch [12/20], Loss: 0.0601
+Fold 1, Epoch [13/20], Loss: 0.0591
+Fold 1, Epoch [14/20], Loss: 0.0573
+Fold 1, Epoch [15/20], Loss: 0.0565
+Average Similarity Score: 0.9834, Median Similarity Score: 0.9837
+Average Spectral Overlap Index (SOI): 0.9996, Median SOI: 1.0000
+Average Cosine Similarity: 0.9834, Median Cosine Similarity: 0.9837
+Evaluation Loss: 0.0695
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.9830 -> keeping files and removing previous ones
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_headphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.0556
+Fold 1, Epoch [17/20], Loss: 0.0532
+Fold 1, Epoch [18/20], Loss: 0.0542
+Fold 1, Epoch [19/20], Loss: 0.0551
+Fold 1, Epoch [20/20], Loss: 0.0525
+Average Similarity Score: 0.9836, Median Similarity Score: 0.9861
+Average Spectral Overlap Index (SOI): 0.9827, Median SOI: 1.0000
+Average Cosine Similarity: 0.9835, Median Cosine Similarity: 0.9861
+Evaluation Loss: 0.0568
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_1_epoch_20_batch_0.png
+Current (fold 1, epoch 20) sim+soi = 1.9663 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_1_epoch_20_batch_0.png
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.3672
+Fold 2, Epoch [2/20], Loss: 0.1256
+Fold 2, Epoch [3/20], Loss: 0.1016
+Fold 2, Epoch [4/20], Loss: 0.0902
+Fold 2, Epoch [5/20], Loss: 0.0805
+Fold 2, Epoch [6/20], Loss: 0.0768
+Fold 2, Epoch [7/20], Loss: 0.0710
+Fold 2, Epoch [8/20], Loss: 0.0675
+Fold 2, Epoch [9/20], Loss: 0.0647
+Fold 2, Epoch [10/20], Loss: 0.0645
+Fold 2, Epoch [11/20], Loss: 0.0604
+Fold 2, Epoch [12/20], Loss: 0.0562
+Fold 2, Epoch [13/20], Loss: 0.0558
+Fold 2, Epoch [14/20], Loss: 0.0538
+Fold 2, Epoch [15/20], Loss: 0.0538
+Average Similarity Score: 0.9799, Median Similarity Score: 0.9805
+Average Spectral Overlap Index (SOI): 0.9928, Median SOI: 1.0000
+Average Cosine Similarity: 0.9798, Median Cosine Similarity: 0.9805
+Evaluation Loss: 0.0691
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.9726 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/20], Loss: 0.0513
+Fold 2, Epoch [17/20], Loss: 0.0505
+Fold 2, Epoch [18/20], Loss: 0.0481
+Fold 2, Epoch [19/20], Loss: 0.0480
+Fold 2, Epoch [20/20], Loss: 0.0478
+Average Similarity Score: 0.9814, Median Similarity Score: 0.9836
+Average Spectral Overlap Index (SOI): 0.9953, Median SOI: 1.0000
+Average Cosine Similarity: 0.9813, Median Cosine Similarity: 0.9836
+Evaluation Loss: 0.0682
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_2_epoch_20_batch_0.png
+Current (fold 2, epoch 20) sim+soi = 1.9767 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_2_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_2_20_2.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.3714
+Fold 3, Epoch [2/20], Loss: 0.1239
+Fold 3, Epoch [3/20], Loss: 0.1045
+Fold 3, Epoch [4/20], Loss: 0.0908
+Fold 3, Epoch [5/20], Loss: 0.0836
+Fold 3, Epoch [6/20], Loss: 0.0772
+Fold 3, Epoch [7/20], Loss: 0.0719
+Fold 3, Epoch [8/20], Loss: 0.0695
+Fold 3, Epoch [9/20], Loss: 0.0677
+Fold 3, Epoch [10/20], Loss: 0.0639
+Fold 3, Epoch [11/20], Loss: 0.0641
+Fold 3, Epoch [12/20], Loss: 0.0593
+Fold 3, Epoch [13/20], Loss: 0.0573
+Fold 3, Epoch [14/20], Loss: 0.0559
+Fold 3, Epoch [15/20], Loss: 0.0559
+Average Similarity Score: 0.9848, Median Similarity Score: 0.9861
+Average Spectral Overlap Index (SOI): 0.9877, Median SOI: 1.0000
+Average Cosine Similarity: 0.9847, Median Cosine Similarity: 0.9861
+Evaluation Loss: 0.0600
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.9725 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_15_0.npy
+Fold 3, Epoch [16/20], Loss: 0.0545
+Fold 3, Epoch [17/20], Loss: 0.0521
+Fold 3, Epoch [18/20], Loss: 0.0505
+Fold 3, Epoch [19/20], Loss: 0.0494
+Fold 3, Epoch [20/20], Loss: 0.0499
+Average Similarity Score: 0.9845, Median Similarity Score: 0.9865
+Average Spectral Overlap Index (SOI): 0.9870, Median SOI: 1.0000
+Average Cosine Similarity: 0.9845, Median Cosine Similarity: 0.9864
+Evaluation Loss: 0.0613
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.9715 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_3_20_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.5605
+Fold 4, Epoch [2/20], Loss: 0.2167
+Fold 4, Epoch [3/20], Loss: 0.1545
+Fold 4, Epoch [4/20], Loss: 0.1283
+Fold 4, Epoch [5/20], Loss: 0.1124
+Fold 4, Epoch [6/20], Loss: 0.0995
+Fold 4, Epoch [7/20], Loss: 0.0935
+Fold 4, Epoch [8/20], Loss: 0.0863
+Fold 4, Epoch [9/20], Loss: 0.0794
+Fold 4, Epoch [10/20], Loss: 0.0740
+Fold 4, Epoch [11/20], Loss: 0.0704
+Fold 4, Epoch [12/20], Loss: 0.0672
+Fold 4, Epoch [13/20], Loss: 0.0656
+Fold 4, Epoch [14/20], Loss: 0.0618
+Fold 4, Epoch [15/20], Loss: 0.0594
+Average Similarity Score: 0.9835, Median Similarity Score: 0.9836
+Average Spectral Overlap Index (SOI): 0.9905, Median SOI: 1.0000
+Average Cosine Similarity: 0.9823, Median Cosine Similarity: 0.9821
+Evaluation Loss: 0.0698
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.9740 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_15_1.npy
+Fold 4, Epoch [16/20], Loss: 0.0576
+Fold 4, Epoch [17/20], Loss: 0.0567
+Fold 4, Epoch [18/20], Loss: 0.0540
+Fold 4, Epoch [19/20], Loss: 0.0531
+Fold 4, Epoch [20/20], Loss: 0.0515
+Average Similarity Score: 0.9846, Median Similarity Score: 0.9850
+Average Spectral Overlap Index (SOI): 0.9914, Median SOI: 1.0000
+Average Cosine Similarity: 0.9844, Median Cosine Similarity: 0.9848
+Evaluation Loss: 0.0603
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.9759 <= best 1.9830 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.3879
+Fold 5, Epoch [2/20], Loss: 0.1382
+Fold 5, Epoch [3/20], Loss: 0.1065
+Fold 5, Epoch [4/20], Loss: 0.0941
+Fold 5, Epoch [5/20], Loss: 0.0864
+Fold 5, Epoch [6/20], Loss: 0.0843
+Fold 5, Epoch [7/20], Loss: 0.0794
+Fold 5, Epoch [8/20], Loss: 0.0734
+Fold 5, Epoch [9/20], Loss: 0.0696
+Fold 5, Epoch [10/20], Loss: 0.0683
+Fold 5, Epoch [11/20], Loss: 0.0639
+Fold 5, Epoch [12/20], Loss: 0.0610
+Fold 5, Epoch [13/20], Loss: 0.0595
+Fold 5, Epoch [14/20], Loss: 0.0585
+Fold 5, Epoch [15/20], Loss: 0.0579
+Average Similarity Score: 0.9844, Median Similarity Score: 0.9871
+Average Spectral Overlap Index (SOI): 1.0000, Median SOI: 1.0000
+Average Cosine Similarity: 0.9843, Median Cosine Similarity: 0.9871
+Evaluation Loss: 0.0678
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_5_epoch_15_batch_0.png
+New best (fold 5, epoch 15) with sim+soi = 1.9844 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_headphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_headphones_fold5_epoch15.pth
+Fold 5, Epoch [16/20], Loss: 0.0556
+Fold 5, Epoch [17/20], Loss: 0.0560
+Fold 5, Epoch [18/20], Loss: 0.0544
+Fold 5, Epoch [19/20], Loss: 0.0525
+Fold 5, Epoch [20/20], Loss: 0.0509
+Average Similarity Score: 0.9841, Median Similarity Score: 0.9871
+Average Spectral Overlap Index (SOI): 0.9998, Median SOI: 1.0000
+Average Cosine Similarity: 0.9841, Median Cosine Similarity: 0.9870
+Evaluation Loss: 0.0619
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.9839 <= best 1.9844 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/yuxing_number.csv 
+
+Fold 1: Med Sim = 0.9836999773979187, Avg Sim = 0.9833999872207642 ; Avg SOI = 0.9995999932289124, Med SOI = 1.0 ; Avg COS = 0.9833999872207642, Med COS = 0.9836999773979187
+Fold 2: Med Sim = 0.9804999828338623, Avg Sim = 0.9799000024795532 ; Avg SOI = 0.9927999973297119, Med SOI = 1.0 ; Avg COS = 0.9797999858856201, Med COS = 0.9804999828338623
+Fold 3: Med Sim = 0.9861000180244446, Avg Sim = 0.9847999811172485 ; Avg SOI = 0.9876999855041504, Med SOI = 1.0 ; Avg COS = 0.9847000241279602, Med COS = 0.9861000180244446
+Fold 4: Med Sim = 0.9836000204086304, Avg Sim = 0.9835000038146973 ; Avg SOI = 0.9904999732971191, Med SOI = 1.0 ; Avg COS = 0.9822999835014343, Med COS = 0.9821000099182129
+Fold 5: Med Sim = 0.9871000051498413, Avg Sim = 0.9843999743461609 ; Avg SOI = 1.0, Med SOI = 1.0 ; Avg COS = 0.9843000173568726, Med COS = 0.9871000051498413
+scg spk_headphones yuxing
+Average of Avg Similarity Score across all folds: 0.9832 ± 0.0019
+Average of Med Similarity Score across all folds: 0.9842 ± 0.0026
+Average of Avg SOI across all folds: 0.9941 ± 0.0055
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.9829 ± 0.0020
+Average of Med COS across all folds: 0.9839 ± 0.0027
+
+Total time used: 2.75 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_headphones/scg_yuxing_spk_headphones/yuxing_summary.txt

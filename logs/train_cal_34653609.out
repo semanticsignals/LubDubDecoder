@@ -1,0 +1,878 @@
+DEVICE: cuda
+
+Processing identifier: jiangyifei
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones
+
+Processing DATASET...
+
+Processing jiangyifei spk_earphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for jiangyifei_spk_earphones: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.5638
+Fold 1, Epoch [2/20], Loss: 0.4086
+Fold 1, Epoch [3/20], Loss: 0.3533
+Fold 1, Epoch [4/20], Loss: 0.3319
+Fold 1, Epoch [5/20], Loss: 0.3042
+Fold 1, Epoch [6/20], Loss: 0.2953
+Fold 1, Epoch [7/20], Loss: 0.2746
+Fold 1, Epoch [8/20], Loss: 0.2622
+Fold 1, Epoch [9/20], Loss: 0.2575
+Fold 1, Epoch [10/20], Loss: 0.2350
+Fold 1, Epoch [11/20], Loss: 0.2540
+Fold 1, Epoch [12/20], Loss: 0.2367
+Fold 1, Epoch [13/20], Loss: 0.2305
+Fold 1, Epoch [14/20], Loss: 0.1997
+Fold 1, Epoch [15/20], Loss: 0.1998
+Average Similarity Score: 0.8334, Median Similarity Score: 0.9390
+Average Spectral Overlap Index (SOI): 0.9564, Median SOI: 1.0000
+Average Cosine Similarity: 0.8336, Median Cosine Similarity: 0.9390
+Evaluation Loss: 0.3821
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.7898 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_35_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_35_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_35_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_35_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_35_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_35_2.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_1_epoch_35_batch_0.png
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_earphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.1913
+Fold 1, Epoch [17/20], Loss: 0.1881
+Fold 1, Epoch [18/20], Loss: 0.1999
+Fold 1, Epoch [19/20], Loss: 0.1738
+Fold 1, Epoch [20/20], Loss: 0.1604
+Average Similarity Score: 0.8176, Median Similarity Score: 0.9602
+Average Spectral Overlap Index (SOI): 0.9584, Median SOI: 1.0000
+Average Cosine Similarity: 0.8177, Median Cosine Similarity: 0.9603
+Evaluation Loss: 0.4226
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_1_epoch_20_batch_0.png
+Current (fold 1, epoch 20) sim+soi = 1.7760 <= best 1.7898 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_1_epoch_20_batch_0.png
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.6411
+Fold 2, Epoch [2/20], Loss: 0.4417
+Fold 2, Epoch [3/20], Loss: 0.3894
+Fold 2, Epoch [4/20], Loss: 0.3644
+Fold 2, Epoch [5/20], Loss: 0.3292
+Fold 2, Epoch [6/20], Loss: 0.3204
+Fold 2, Epoch [7/20], Loss: 0.3005
+Fold 2, Epoch [8/20], Loss: 0.3001
+Fold 2, Epoch [9/20], Loss: 0.2793
+Fold 2, Epoch [10/20], Loss: 0.2731
+Fold 2, Epoch [11/20], Loss: 0.2565
+Fold 2, Epoch [12/20], Loss: 0.2551
+Fold 2, Epoch [13/20], Loss: 0.2437
+Fold 2, Epoch [14/20], Loss: 0.2222
+Fold 2, Epoch [15/20], Loss: 0.2102
+Average Similarity Score: 0.8783, Median Similarity Score: 0.9298
+Average Spectral Overlap Index (SOI): 0.8965, Median SOI: 0.9573
+Average Cosine Similarity: 0.8775, Median Cosine Similarity: 0.9293
+Evaluation Loss: 0.2764
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.7747 <= best 1.7898 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/20], Loss: 0.2183
+Fold 2, Epoch [17/20], Loss: 0.2258
+Fold 2, Epoch [18/20], Loss: 0.1986
+Fold 2, Epoch [19/20], Loss: 0.1838
+Fold 2, Epoch [20/20], Loss: 0.1869
+Average Similarity Score: 0.8556, Median Similarity Score: 0.9416
+Average Spectral Overlap Index (SOI): 0.9557, Median SOI: 1.0000
+Average Cosine Similarity: 0.8557, Median Cosine Similarity: 0.9416
+Evaluation Loss: 0.3066
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_2_epoch_20_batch_0.png
+New best (fold 2, epoch 20) with sim+soi = 1.8113 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_earphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_earphones_fold2_epoch20.pth
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.5789
+Fold 3, Epoch [2/20], Loss: 0.4094
+Fold 3, Epoch [3/20], Loss: 0.3687
+Fold 3, Epoch [4/20], Loss: 0.3491
+Fold 3, Epoch [5/20], Loss: 0.3226
+Fold 3, Epoch [6/20], Loss: 0.3200
+Fold 3, Epoch [7/20], Loss: 0.3023
+Fold 3, Epoch [8/20], Loss: 0.2874
+Fold 3, Epoch [9/20], Loss: 0.2771
+Fold 3, Epoch [10/20], Loss: 0.2678
+Fold 3, Epoch [11/20], Loss: 0.2731
+Fold 3, Epoch [12/20], Loss: 0.2601
+Fold 3, Epoch [13/20], Loss: 0.2361
+Fold 3, Epoch [14/20], Loss: 0.2089
+Fold 3, Epoch [15/20], Loss: 0.2418
+Average Similarity Score: 0.9011, Median Similarity Score: 0.9269
+Average Spectral Overlap Index (SOI): 0.9433, Median SOI: 1.0000
+Average Cosine Similarity: 0.9010, Median Cosine Similarity: 0.9267
+Evaluation Loss: 0.2278
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_3_epoch_15_batch_0.png
+New best (fold 3, epoch 15) with sim+soi = 1.8444 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_20_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_2_epoch_20_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_2_20_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_earphones_fold2_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/jiangyifei/within_jiangyifei_spk_earphones_fold3_epoch15.pth
+Fold 3, Epoch [16/20], Loss: 0.2407
+Fold 3, Epoch [17/20], Loss: 0.2187
+Fold 3, Epoch [18/20], Loss: 0.2257
+Fold 3, Epoch [19/20], Loss: 0.2001
+Fold 3, Epoch [20/20], Loss: 0.1859
+Average Similarity Score: 0.8858, Median Similarity Score: 0.9357
+Average Spectral Overlap Index (SOI): 0.8126, Median SOI: 0.8305
+Average Cosine Similarity: 0.8858, Median Cosine Similarity: 0.9357
+Evaluation Loss: 0.2203
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.6984 <= best 1.8444 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_3_20_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.5608
+Fold 4, Epoch [2/20], Loss: 0.4052
+Fold 4, Epoch [3/20], Loss: 0.3784
+Fold 4, Epoch [4/20], Loss: 0.3462
+Fold 4, Epoch [5/20], Loss: 0.3261
+Fold 4, Epoch [6/20], Loss: 0.3089
+Fold 4, Epoch [7/20], Loss: 0.3013
+Fold 4, Epoch [8/20], Loss: 0.3014
+Fold 4, Epoch [9/20], Loss: 0.2952
+Fold 4, Epoch [10/20], Loss: 0.2624
+Fold 4, Epoch [11/20], Loss: 0.2537
+Fold 4, Epoch [12/20], Loss: 0.2479
+Fold 4, Epoch [13/20], Loss: 0.2437
+Fold 4, Epoch [14/20], Loss: 0.2081
+Fold 4, Epoch [15/20], Loss: 0.2126
+Average Similarity Score: 0.8594, Median Similarity Score: 0.9466
+Average Spectral Overlap Index (SOI): 0.8721, Median SOI: 0.9424
+Average Cosine Similarity: 0.8589, Median Cosine Similarity: 0.9460
+Evaluation Loss: 0.2964
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.7316 <= best 1.8444 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_15_1.npy
+Fold 4, Epoch [16/20], Loss: 0.1960
+Fold 4, Epoch [17/20], Loss: 0.2050
+Fold 4, Epoch [18/20], Loss: 0.1888
+Fold 4, Epoch [19/20], Loss: 0.1776
+Fold 4, Epoch [20/20], Loss: 0.1586
+Average Similarity Score: 0.8725, Median Similarity Score: 0.9395
+Average Spectral Overlap Index (SOI): 0.9255, Median SOI: 1.0000
+Average Cosine Similarity: 0.8726, Median Cosine Similarity: 0.9393
+Evaluation Loss: 0.3110
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.7980 <= best 1.8444 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.5535
+Fold 5, Epoch [2/20], Loss: 0.3978
+Fold 5, Epoch [3/20], Loss: 0.3505
+Fold 5, Epoch [4/20], Loss: 0.3335
+Fold 5, Epoch [5/20], Loss: 0.3091
+Fold 5, Epoch [6/20], Loss: 0.2954
+Fold 5, Epoch [7/20], Loss: 0.2792
+Fold 5, Epoch [8/20], Loss: 0.2730
+Fold 5, Epoch [9/20], Loss: 0.2599
+Fold 5, Epoch [10/20], Loss: 0.2542
+Fold 5, Epoch [11/20], Loss: 0.2446
+Fold 5, Epoch [12/20], Loss: 0.2346
+Fold 5, Epoch [13/20], Loss: 0.2170
+Fold 5, Epoch [14/20], Loss: 0.2094
+Fold 5, Epoch [15/20], Loss: 0.2262
+Average Similarity Score: 0.8354, Median Similarity Score: 0.9346
+Average Spectral Overlap Index (SOI): 0.9456, Median SOI: 1.0000
+Average Cosine Similarity: 0.8355, Median Cosine Similarity: 0.9346
+Evaluation Loss: 0.3524
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.7810 <= best 1.8444 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/20], Loss: 0.2233
+Fold 5, Epoch [17/20], Loss: 0.2091
+Fold 5, Epoch [18/20], Loss: 0.1823
+Fold 5, Epoch [19/20], Loss: 0.1910
+Fold 5, Epoch [20/20], Loss: 0.1979
+Average Similarity Score: 0.8404, Median Similarity Score: 0.9342
+Average Spectral Overlap Index (SOI): 0.8954, Median SOI: 0.9462
+Average Cosine Similarity: 0.8406, Median Cosine Similarity: 0.9343
+Evaluation Loss: 0.3866
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.7358 <= best 1.8444 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/jiangyifei_number.csv 
+
+Fold 1: Med Sim = 0.9390000104904175, Avg Sim = 0.8334000110626221 ; Avg SOI = 0.9563999772071838, Med SOI = 1.0 ; Avg COS = 0.8335999846458435, Med COS = 0.9390000104904175
+Fold 2: Med Sim = 0.9416000247001648, Avg Sim = 0.8555999994277954 ; Avg SOI = 0.9556999802589417, Med SOI = 1.0 ; Avg COS = 0.8557000160217285, Med COS = 0.9416000247001648
+Fold 3: Med Sim = 0.9269000291824341, Avg Sim = 0.9010999798774719 ; Avg SOI = 0.9433000087738037, Med SOI = 1.0 ; Avg COS = 0.9010000228881836, Med COS = 0.9266999959945679
+Fold 4: Med Sim = 0.9394999742507935, Avg Sim = 0.8725000023841858 ; Avg SOI = 0.9254999756813049, Med SOI = 1.0 ; Avg COS = 0.8726000189781189, Med COS = 0.939300000667572
+Fold 5: Med Sim = 0.9345999956130981, Avg Sim = 0.8353999853134155 ; Avg SOI = 0.9455999732017517, Med SOI = 1.0 ; Avg COS = 0.8355000019073486, Med COS = 0.9345999956130981
+scg spk_earphones jiangyifei
+Average of Avg Similarity Score across all folds: 0.8596 ± 0.0282
+Average of Med Similarity Score across all folds: 0.9363 ± 0.0058
+Average of Avg SOI across all folds: 0.9453 ± 0.0125
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.8597 ± 0.0281
+Average of Med COS across all folds: 0.9362 ± 0.0059
+
+Total time used: 0.7 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_jiangyifei_spk_earphones/jiangyifei_summary.txt
+
+Processing identifier: xiwen
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones
+
+Processing DATASET...
+
+Processing xiwen spk_earphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for xiwen_spk_earphones: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.5322
+Fold 1, Epoch [2/20], Loss: 0.2930
+Fold 1, Epoch [3/20], Loss: 0.2681
+Fold 1, Epoch [4/20], Loss: 0.2452
+Fold 1, Epoch [5/20], Loss: 0.2420
+Fold 1, Epoch [6/20], Loss: 0.2302
+Fold 1, Epoch [7/20], Loss: 0.2076
+Fold 1, Epoch [8/20], Loss: 0.1983
+Fold 1, Epoch [9/20], Loss: 0.1838
+Fold 1, Epoch [10/20], Loss: 0.1747
+Fold 1, Epoch [11/20], Loss: 0.1530
+Fold 1, Epoch [12/20], Loss: 0.1511
+Fold 1, Epoch [13/20], Loss: 0.1606
+Fold 1, Epoch [14/20], Loss: 0.1660
+Fold 1, Epoch [15/20], Loss: 0.1450
+Average Similarity Score: 0.9318, Median Similarity Score: 0.9677
+Average Spectral Overlap Index (SOI): 0.8809, Median SOI: 0.8782
+Average Cosine Similarity: 0.9319, Median Cosine Similarity: 0.9678
+Evaluation Loss: 0.1823
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.8127 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_30_2.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_4_epoch_30_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_30_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_30_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_30_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_30_0.npy
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_earphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.1431
+Fold 1, Epoch [17/20], Loss: 0.1275
+Fold 1, Epoch [18/20], Loss: 0.1192
+Fold 1, Epoch [19/20], Loss: 0.1123
+Fold 1, Epoch [20/20], Loss: 0.1111
+Average Similarity Score: 0.9151, Median Similarity Score: 0.9688
+Average Spectral Overlap Index (SOI): 0.9334, Median SOI: 1.0000
+Average Cosine Similarity: 0.9151, Median Cosine Similarity: 0.9687
+Evaluation Loss: 0.2377
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with sim+soi = 1.8485 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_earphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_earphones_fold1_epoch20.pth
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.5637
+Fold 2, Epoch [2/20], Loss: 0.3321
+Fold 2, Epoch [3/20], Loss: 0.2889
+Fold 2, Epoch [4/20], Loss: 0.2720
+Fold 2, Epoch [5/20], Loss: 0.2547
+Fold 2, Epoch [6/20], Loss: 0.2460
+Fold 2, Epoch [7/20], Loss: 0.2332
+Fold 2, Epoch [8/20], Loss: 0.2128
+Fold 2, Epoch [9/20], Loss: 0.1961
+Fold 2, Epoch [10/20], Loss: 0.1912
+Fold 2, Epoch [11/20], Loss: 0.1774
+Fold 2, Epoch [12/20], Loss: 0.1606
+Fold 2, Epoch [13/20], Loss: 0.1564
+Fold 2, Epoch [14/20], Loss: 0.1534
+Fold 2, Epoch [15/20], Loss: 0.1296
+Average Similarity Score: 0.9198, Median Similarity Score: 0.9666
+Average Spectral Overlap Index (SOI): 0.9577, Median SOI: 1.0000
+Average Cosine Similarity: 0.9197, Median Cosine Similarity: 0.9666
+Evaluation Loss: 0.2073
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_2_epoch_15_batch_0.png
+New best (fold 2, epoch 15) with sim+soi = 1.8775 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_1_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_1_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_1_20_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_1_epoch_20_batch_0.png
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_earphones_fold1_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/xiwen/within_xiwen_spk_earphones_fold2_epoch15.pth
+Fold 2, Epoch [16/20], Loss: 0.1213
+Fold 2, Epoch [17/20], Loss: 0.1124
+Fold 2, Epoch [18/20], Loss: 0.1260
+Fold 2, Epoch [19/20], Loss: 0.1089
+Fold 2, Epoch [20/20], Loss: 0.0959
+Average Similarity Score: 0.9198, Median Similarity Score: 0.9781
+Average Spectral Overlap Index (SOI): 0.8944, Median SOI: 0.9071
+Average Cosine Similarity: 0.9200, Median Cosine Similarity: 0.9782
+Evaluation Loss: 0.2050
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_2_epoch_20_batch_0.png
+Current (fold 2, epoch 20) sim+soi = 1.8143 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_2_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_2_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_2_20_2.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.7122
+Fold 3, Epoch [2/20], Loss: 0.4291
+Fold 3, Epoch [3/20], Loss: 0.3611
+Fold 3, Epoch [4/20], Loss: 0.3214
+Fold 3, Epoch [5/20], Loss: 0.2940
+Fold 3, Epoch [6/20], Loss: 0.2797
+Fold 3, Epoch [7/20], Loss: 0.2593
+Fold 3, Epoch [8/20], Loss: 0.2423
+Fold 3, Epoch [9/20], Loss: 0.2251
+Fold 3, Epoch [10/20], Loss: 0.2115
+Fold 3, Epoch [11/20], Loss: 0.1931
+Fold 3, Epoch [12/20], Loss: 0.1772
+Fold 3, Epoch [13/20], Loss: 0.1558
+Fold 3, Epoch [14/20], Loss: 0.1523
+Fold 3, Epoch [15/20], Loss: 0.1524
+Average Similarity Score: 0.9014, Median Similarity Score: 0.9640
+Average Spectral Overlap Index (SOI): 0.9560, Median SOI: 1.0000
+Average Cosine Similarity: 0.8981, Median Cosine Similarity: 0.9614
+Evaluation Loss: 0.2542
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.8574 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_15_0.npy
+Fold 3, Epoch [16/20], Loss: 0.1420
+Fold 3, Epoch [17/20], Loss: 0.1366
+Fold 3, Epoch [18/20], Loss: 0.1299
+Fold 3, Epoch [19/20], Loss: 0.1160
+Fold 3, Epoch [20/20], Loss: 0.1054
+Average Similarity Score: 0.8908, Median Similarity Score: 0.9786
+Average Spectral Overlap Index (SOI): 0.9088, Median SOI: 0.9464
+Average Cosine Similarity: 0.8883, Median Cosine Similarity: 0.9768
+Evaluation Loss: 0.2525
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.7996 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_3_20_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.5734
+Fold 4, Epoch [2/20], Loss: 0.3112
+Fold 4, Epoch [3/20], Loss: 0.2670
+Fold 4, Epoch [4/20], Loss: 0.2484
+Fold 4, Epoch [5/20], Loss: 0.2348
+Fold 4, Epoch [6/20], Loss: 0.2219
+Fold 4, Epoch [7/20], Loss: 0.2093
+Fold 4, Epoch [8/20], Loss: 0.2079
+Fold 4, Epoch [9/20], Loss: 0.2018
+Fold 4, Epoch [10/20], Loss: 0.1952
+Fold 4, Epoch [11/20], Loss: 0.1773
+Fold 4, Epoch [12/20], Loss: 0.1693
+Fold 4, Epoch [13/20], Loss: 0.1688
+Fold 4, Epoch [14/20], Loss: 0.1555
+Fold 4, Epoch [15/20], Loss: 0.1509
+Average Similarity Score: 0.8572, Median Similarity Score: 0.9739
+Average Spectral Overlap Index (SOI): 0.8632, Median SOI: 0.9717
+Average Cosine Similarity: 0.8570, Median Cosine Similarity: 0.9738
+Evaluation Loss: 0.3208
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.7205 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_15_1.npy
+Fold 4, Epoch [16/20], Loss: 0.1541
+Fold 4, Epoch [17/20], Loss: 0.1310
+Fold 4, Epoch [18/20], Loss: 0.1198
+Fold 4, Epoch [19/20], Loss: 0.1536
+Fold 4, Epoch [20/20], Loss: 0.1200
+Average Similarity Score: 0.8416, Median Similarity Score: 0.9626
+Average Spectral Overlap Index (SOI): 0.8930, Median SOI: 1.0000
+Average Cosine Similarity: 0.8423, Median Cosine Similarity: 0.9620
+Evaluation Loss: 0.2997
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.7346 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.5228
+Fold 5, Epoch [2/20], Loss: 0.2946
+Fold 5, Epoch [3/20], Loss: 0.2586
+Fold 5, Epoch [4/20], Loss: 0.2386
+Fold 5, Epoch [5/20], Loss: 0.2399
+Fold 5, Epoch [6/20], Loss: 0.2190
+Fold 5, Epoch [7/20], Loss: 0.2073
+Fold 5, Epoch [8/20], Loss: 0.1976
+Fold 5, Epoch [9/20], Loss: 0.1830
+Fold 5, Epoch [10/20], Loss: 0.1643
+Fold 5, Epoch [11/20], Loss: 0.1726
+Fold 5, Epoch [12/20], Loss: 0.1519
+Fold 5, Epoch [13/20], Loss: 0.1382
+Fold 5, Epoch [14/20], Loss: 0.1387
+Fold 5, Epoch [15/20], Loss: 0.1471
+Average Similarity Score: 0.9154, Median Similarity Score: 0.9757
+Average Spectral Overlap Index (SOI): 0.9469, Median SOI: 1.0000
+Average Cosine Similarity: 0.9151, Median Cosine Similarity: 0.9751
+Evaluation Loss: 0.2670
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.8623 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/20], Loss: 0.1416
+Fold 5, Epoch [17/20], Loss: 0.1278
+Fold 5, Epoch [18/20], Loss: 0.1284
+Fold 5, Epoch [19/20], Loss: 0.1032
+Fold 5, Epoch [20/20], Loss: 0.0955
+Average Similarity Score: 0.8966, Median Similarity Score: 0.9739
+Average Spectral Overlap Index (SOI): 0.8850, Median SOI: 0.9212
+Average Cosine Similarity: 0.8964, Median Cosine Similarity: 0.9740
+Evaluation Loss: 0.2557
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.7817 <= best 1.8775 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/xiwen_number.csv 
+
+Fold 1: Med Sim = 0.9688000082969666, Avg Sim = 0.9150999784469604 ; Avg SOI = 0.9333999752998352, Med SOI = 1.0 ; Avg COS = 0.9150999784469604, Med COS = 0.9686999917030334
+Fold 2: Med Sim = 0.9666000008583069, Avg Sim = 0.9197999835014343 ; Avg SOI = 0.9577000141143799, Med SOI = 1.0 ; Avg COS = 0.919700026512146, Med COS = 0.9666000008583069
+Fold 3: Med Sim = 0.9639999866485596, Avg Sim = 0.9014000296592712 ; Avg SOI = 0.9559999704360962, Med SOI = 1.0 ; Avg COS = 0.8981000185012817, Med COS = 0.9613999724388123
+Fold 4: Med Sim = 0.9625999927520752, Avg Sim = 0.8416000008583069 ; Avg SOI = 0.8930000066757202, Med SOI = 1.0 ; Avg COS = 0.8422999978065491, Med COS = 0.9620000123977661
+Fold 5: Med Sim = 0.9757000207901001, Avg Sim = 0.9154000282287598 ; Avg SOI = 0.9469000101089478, Med SOI = 1.0 ; Avg COS = 0.9150999784469604, Med COS = 0.9750999808311462
+scg spk_earphones xiwen
+Average of Avg Similarity Score across all folds: 0.8987 ± 0.0326
+Average of Med Similarity Score across all folds: 0.9675 ± 0.0051
+Average of Avg SOI across all folds: 0.9374 ± 0.0266
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.8981 ± 0.0322
+Average of Med COS across all folds: 0.9668 ± 0.0056
+
+Total time used: 1.5 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_xiwen_spk_earphones/xiwen_summary.txt
+
+Processing identifier: yuxing
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones
+
+Processing DATASET...
+
+Processing yuxing spk_earphones...
+Configuration parameters loaded.
+In-ear has 2 channels, taking LEFT channel.
+Processed segment for yuxing_spk_earphones: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/20], Loss: 0.5086
+Fold 1, Epoch [2/20], Loss: 0.2851
+Fold 1, Epoch [3/20], Loss: 0.2566
+Fold 1, Epoch [4/20], Loss: 0.2448
+Fold 1, Epoch [5/20], Loss: 0.2374
+Fold 1, Epoch [6/20], Loss: 0.2318
+Fold 1, Epoch [7/20], Loss: 0.2332
+Fold 1, Epoch [8/20], Loss: 0.2246
+Fold 1, Epoch [9/20], Loss: 0.2254
+Fold 1, Epoch [10/20], Loss: 0.2166
+Fold 1, Epoch [11/20], Loss: 0.2171
+Fold 1, Epoch [12/20], Loss: 0.2170
+Fold 1, Epoch [13/20], Loss: 0.2156
+Fold 1, Epoch [14/20], Loss: 0.2105
+Fold 1, Epoch [15/20], Loss: 0.2040
+Average Similarity Score: 0.9372, Median Similarity Score: 0.9439
+Average Spectral Overlap Index (SOI): 0.9386, Median SOI: 0.9900
+Average Cosine Similarity: 0.9372, Median Cosine Similarity: 0.9439
+Evaluation Loss: 0.2159
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.8758 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_40_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_2_epoch_40_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_40_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_40_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_40_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_40_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_40_1.npy
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_earphones_fold1_epoch15.pth
+Fold 1, Epoch [16/20], Loss: 0.1996
+Fold 1, Epoch [17/20], Loss: 0.1953
+Fold 1, Epoch [18/20], Loss: 0.1956
+Fold 1, Epoch [19/20], Loss: 0.1879
+Fold 1, Epoch [20/20], Loss: 0.1817
+Average Similarity Score: 0.9418, Median Similarity Score: 0.9466
+Average Spectral Overlap Index (SOI): 0.9684, Median SOI: 1.0000
+Average Cosine Similarity: 0.9417, Median Cosine Similarity: 0.9467
+Evaluation Loss: 0.2046
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with sim+soi = 1.9102 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_earphones_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_spk_earphones_fold1_epoch20.pth
+
+Starting Fold 2/5
+Fold 2, Epoch [1/20], Loss: 0.4703
+Fold 2, Epoch [2/20], Loss: 0.2686
+Fold 2, Epoch [3/20], Loss: 0.2503
+Fold 2, Epoch [4/20], Loss: 0.2353
+Fold 2, Epoch [5/20], Loss: 0.2312
+Fold 2, Epoch [6/20], Loss: 0.2291
+Fold 2, Epoch [7/20], Loss: 0.2248
+Fold 2, Epoch [8/20], Loss: 0.2200
+Fold 2, Epoch [9/20], Loss: 0.2199
+Fold 2, Epoch [10/20], Loss: 0.2191
+Fold 2, Epoch [11/20], Loss: 0.2163
+Fold 2, Epoch [12/20], Loss: 0.2218
+Fold 2, Epoch [13/20], Loss: 0.2172
+Fold 2, Epoch [14/20], Loss: 0.2101
+Fold 2, Epoch [15/20], Loss: 0.2020
+Average Similarity Score: 0.9288, Median Similarity Score: 0.9241
+Average Spectral Overlap Index (SOI): 0.8450, Median SOI: 0.8590
+Average Cosine Similarity: 0.9288, Median Cosine Similarity: 0.9243
+Evaluation Loss: 0.2478
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.7738 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/20], Loss: 0.2026
+Fold 2, Epoch [17/20], Loss: 0.2002
+Fold 2, Epoch [18/20], Loss: 0.1939
+Fold 2, Epoch [19/20], Loss: 0.1963
+Fold 2, Epoch [20/20], Loss: 0.1880
+Average Similarity Score: 0.9328, Median Similarity Score: 0.9441
+Average Spectral Overlap Index (SOI): 0.8873, Median SOI: 0.9336
+Average Cosine Similarity: 0.9329, Median Cosine Similarity: 0.9441
+Evaluation Loss: 0.2147
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_2_epoch_20_batch_0.png
+Current (fold 2, epoch 20) sim+soi = 1.8202 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_2_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_2_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_2_20_2.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/20], Loss: 0.5302
+Fold 3, Epoch [2/20], Loss: 0.2949
+Fold 3, Epoch [3/20], Loss: 0.2638
+Fold 3, Epoch [4/20], Loss: 0.2492
+Fold 3, Epoch [5/20], Loss: 0.2428
+Fold 3, Epoch [6/20], Loss: 0.2385
+Fold 3, Epoch [7/20], Loss: 0.2319
+Fold 3, Epoch [8/20], Loss: 0.2322
+Fold 3, Epoch [9/20], Loss: 0.2279
+Fold 3, Epoch [10/20], Loss: 0.2264
+Fold 3, Epoch [11/20], Loss: 0.2207
+Fold 3, Epoch [12/20], Loss: 0.2197
+Fold 3, Epoch [13/20], Loss: 0.2120
+Fold 3, Epoch [14/20], Loss: 0.2155
+Fold 3, Epoch [15/20], Loss: 0.2150
+Average Similarity Score: 0.9407, Median Similarity Score: 0.9478
+Average Spectral Overlap Index (SOI): 0.9401, Median SOI: 0.9864
+Average Cosine Similarity: 0.9403, Median Cosine Similarity: 0.9469
+Evaluation Loss: 0.1964
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.8807 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_15_0.npy
+Fold 3, Epoch [16/20], Loss: 0.2081
+Fold 3, Epoch [17/20], Loss: 0.2037
+Fold 3, Epoch [18/20], Loss: 0.2046
+Fold 3, Epoch [19/20], Loss: 0.2022
+Fold 3, Epoch [20/20], Loss: 0.1889
+Average Similarity Score: 0.9442, Median Similarity Score: 0.9519
+Average Spectral Overlap Index (SOI): 0.8916, Median SOI: 0.9128
+Average Cosine Similarity: 0.9437, Median Cosine Similarity: 0.9508
+Evaluation Loss: 0.1897
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.8358 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_3_20_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/20], Loss: 0.4531
+Fold 4, Epoch [2/20], Loss: 0.2704
+Fold 4, Epoch [3/20], Loss: 0.2584
+Fold 4, Epoch [4/20], Loss: 0.2458
+Fold 4, Epoch [5/20], Loss: 0.2382
+Fold 4, Epoch [6/20], Loss: 0.2316
+Fold 4, Epoch [7/20], Loss: 0.2280
+Fold 4, Epoch [8/20], Loss: 0.2268
+Fold 4, Epoch [9/20], Loss: 0.2226
+Fold 4, Epoch [10/20], Loss: 0.2183
+Fold 4, Epoch [11/20], Loss: 0.2198
+Fold 4, Epoch [12/20], Loss: 0.2170
+Fold 4, Epoch [13/20], Loss: 0.2123
+Fold 4, Epoch [14/20], Loss: 0.2044
+Fold 4, Epoch [15/20], Loss: 0.2015
+Average Similarity Score: 0.9367, Median Similarity Score: 0.9442
+Average Spectral Overlap Index (SOI): 0.9453, Median SOI: 1.0000
+Average Cosine Similarity: 0.9366, Median Cosine Similarity: 0.9443
+Evaluation Loss: 0.2264
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.8820 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_15_1.npy
+Fold 4, Epoch [16/20], Loss: 0.1971
+Fold 4, Epoch [17/20], Loss: 0.1952
+Fold 4, Epoch [18/20], Loss: 0.1897
+Fold 4, Epoch [19/20], Loss: 0.1949
+Fold 4, Epoch [20/20], Loss: 0.1887
+Average Similarity Score: 0.9358, Median Similarity Score: 0.9469
+Average Spectral Overlap Index (SOI): 0.9208, Median SOI: 0.9839
+Average Cosine Similarity: 0.9357, Median Cosine Similarity: 0.9470
+Evaluation Loss: 0.2174
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_4_epoch_20_batch_0.png
+Current (fold 4, epoch 20) sim+soi = 1.8566 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_4_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_4_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_4_20_1.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/20], Loss: 0.5836
+Fold 5, Epoch [2/20], Loss: 0.3326
+Fold 5, Epoch [3/20], Loss: 0.2885
+Fold 5, Epoch [4/20], Loss: 0.2687
+Fold 5, Epoch [5/20], Loss: 0.2536
+Fold 5, Epoch [6/20], Loss: 0.2421
+Fold 5, Epoch [7/20], Loss: 0.2339
+Fold 5, Epoch [8/20], Loss: 0.2290
+Fold 5, Epoch [9/20], Loss: 0.2228
+Fold 5, Epoch [10/20], Loss: 0.2210
+Fold 5, Epoch [11/20], Loss: 0.2159
+Fold 5, Epoch [12/20], Loss: 0.2104
+Fold 5, Epoch [13/20], Loss: 0.2083
+Fold 5, Epoch [14/20], Loss: 0.2040
+Fold 5, Epoch [15/20], Loss: 0.1970
+Average Similarity Score: 0.9081, Median Similarity Score: 0.9387
+Average Spectral Overlap Index (SOI): 0.9789, Median SOI: 1.0000
+Average Cosine Similarity: 0.9071, Median Cosine Similarity: 0.9358
+Evaluation Loss: 0.2684
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.8871 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/20], Loss: 0.1970
+Fold 5, Epoch [17/20], Loss: 0.1955
+Fold 5, Epoch [18/20], Loss: 0.1943
+Fold 5, Epoch [19/20], Loss: 0.1963
+Fold 5, Epoch [20/20], Loss: 0.1843
+Average Similarity Score: 0.9146, Median Similarity Score: 0.9449
+Average Spectral Overlap Index (SOI): 0.9510, Median SOI: 1.0000
+Average Cosine Similarity: 0.9136, Median Cosine Similarity: 0.9443
+Evaluation Loss: 0.2776
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.8655 <= best 1.9102 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/groundtruth_5_20_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/yuxing_number.csv 
+
+Fold 1: Med Sim = 0.9466000199317932, Avg Sim = 0.9417999982833862 ; Avg SOI = 0.9684000015258789, Med SOI = 1.0 ; Avg COS = 0.9416999816894531, Med COS = 0.9466999769210815
+Fold 2: Med Sim = 0.944100022315979, Avg Sim = 0.9327999949455261 ; Avg SOI = 0.8873000144958496, Med SOI = 0.9336000084877014 ; Avg COS = 0.9329000115394592, Med COS = 0.944100022315979
+Fold 3: Med Sim = 0.9477999806404114, Avg Sim = 0.9406999945640564 ; Avg SOI = 0.9401000142097473, Med SOI = 0.9864000082015991 ; Avg COS = 0.9402999877929688, Med COS = 0.9469000101089478
+Fold 4: Med Sim = 0.9441999793052673, Avg Sim = 0.9366999864578247 ; Avg SOI = 0.9452999830245972, Med SOI = 1.0 ; Avg COS = 0.9366000294685364, Med COS = 0.9442999958992004
+Fold 5: Med Sim = 0.9387000203132629, Avg Sim = 0.9081000089645386 ; Avg SOI = 0.9789000153541565, Med SOI = 1.0 ; Avg COS = 0.9071000218391418, Med COS = 0.9358000159263611
+scg spk_earphones yuxing
+Average of Avg Similarity Score across all folds: 0.9320 ± 0.0138
+Average of Med Similarity Score across all folds: 0.9443 ± 0.0035
+Average of Avg SOI across all folds: 0.9440 ± 0.0355
+Average of Med SOI across all folds: 0.9840 ± 0.0288
+Average of Avg COS across all folds: 0.9317 ± 0.0142
+Average of Med COS across all folds: 0.9436 ± 0.0045
+
+Total time used: 2.19 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/scg/spk_earphones/scg_yuxing_spk_earphones/yuxing_summary.txt

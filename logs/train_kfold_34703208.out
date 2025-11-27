@@ -1,0 +1,696 @@
+DEVICE: cuda
+
+Processing identifier: yuxing
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless
+
+Processing DATASET...
+
+Processing yuxing mic_wireless...
+Configuration parameters loaded.
+In-ear has 1 channel
+Processed segment for yuxing_mic_wireless: 200 samples
+
+Starting Fold 1/5
+Fold 1, Epoch [1/40], Loss: 0.8440
+Fold 1, Epoch [2/40], Loss: 0.6344
+Fold 1, Epoch [3/40], Loss: 0.5820
+Fold 1, Epoch [4/40], Loss: 0.5372
+Fold 1, Epoch [5/40], Loss: 0.5157
+Fold 1, Epoch [6/40], Loss: 0.4864
+Fold 1, Epoch [7/40], Loss: 0.4707
+Fold 1, Epoch [8/40], Loss: 0.4570
+Fold 1, Epoch [9/40], Loss: 0.4433
+Fold 1, Epoch [10/40], Loss: 0.4540
+Fold 1, Epoch [11/40], Loss: 0.4273
+Fold 1, Epoch [12/40], Loss: 0.4105
+Fold 1, Epoch [13/40], Loss: 0.3956
+Fold 1, Epoch [14/40], Loss: 0.3775
+Fold 1, Epoch [15/40], Loss: 0.3676
+Average Similarity Score: 0.8131, Median Similarity Score: 0.8621
+Average Spectral Overlap Index (SOI): 0.7994, Median SOI: 0.8094
+Average Cosine Similarity: 0.8119, Median Cosine Similarity: 0.8574
+Evaluation Loss: 0.6165
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with sim+soi = 1.6125 -> keeping files and removing previous ones
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_1.npy
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold1_epoch15.pth
+Fold 1, Epoch [16/40], Loss: 0.3579
+Fold 1, Epoch [17/40], Loss: 0.3529
+Fold 1, Epoch [18/40], Loss: 0.3356
+Fold 1, Epoch [19/40], Loss: 0.3215
+Fold 1, Epoch [20/40], Loss: 0.3126
+Average Similarity Score: 0.8125, Median Similarity Score: 0.8624
+Average Spectral Overlap Index (SOI): 0.7397, Median SOI: 0.7491
+Average Cosine Similarity: 0.8122, Median Cosine Similarity: 0.8620
+Evaluation Loss: 0.6219
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_20_batch_0.png
+Current (fold 1, epoch 20) sim+soi = 1.5522 <= best 1.6125 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_20_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_20_batch_0.png
+Fold 1, Epoch [21/40], Loss: 0.3138
+Fold 1, Epoch [22/40], Loss: 0.2947
+Fold 1, Epoch [23/40], Loss: 0.2913
+Fold 1, Epoch [24/40], Loss: 0.3120
+Fold 1, Epoch [25/40], Loss: 0.3064
+Average Similarity Score: 0.7923, Median Similarity Score: 0.8549
+Average Spectral Overlap Index (SOI): 0.8881, Median SOI: 1.0000
+Average Cosine Similarity: 0.7916, Median Cosine Similarity: 0.8545
+Evaluation Loss: 0.6617
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_25_batch_0.png
+New best (fold 1, epoch 25) with sim+soi = 1.6804 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_15_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_15_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_15_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_15_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_15_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_15_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold1_epoch15.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold1_epoch25.pth
+Fold 1, Epoch [26/40], Loss: 0.2782
+Fold 1, Epoch [27/40], Loss: 0.2675
+Fold 1, Epoch [28/40], Loss: 0.2549
+Fold 1, Epoch [29/40], Loss: 0.2573
+Fold 1, Epoch [30/40], Loss: 0.2407
+Average Similarity Score: 0.7982, Median Similarity Score: 0.8673
+Average Spectral Overlap Index (SOI): 0.7699, Median SOI: 0.7863
+Average Cosine Similarity: 0.7977, Median Cosine Similarity: 0.8672
+Evaluation Loss: 0.5663
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_30_batch_0.png
+Current (fold 1, epoch 30) sim+soi = 1.5681 <= best 1.6804 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_30_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_30_1.npy
+Fold 1, Epoch [31/40], Loss: 0.2259
+Fold 1, Epoch [32/40], Loss: 0.2306
+Fold 1, Epoch [33/40], Loss: 0.2389
+Fold 1, Epoch [34/40], Loss: 0.2207
+Fold 1, Epoch [35/40], Loss: 0.2175
+Average Similarity Score: 0.8000, Median Similarity Score: 0.8576
+Average Spectral Overlap Index (SOI): 0.7693, Median SOI: 0.7708
+Average Cosine Similarity: 0.7984, Median Cosine Similarity: 0.8562
+Evaluation Loss: 0.6493
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_35_batch_0.png
+Current (fold 1, epoch 35) sim+soi = 1.5693 <= best 1.6804 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_35_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_35_batch_0.png
+Fold 1, Epoch [36/40], Loss: 0.1958
+Fold 1, Epoch [37/40], Loss: 0.1974
+Fold 1, Epoch [38/40], Loss: 0.1956
+Fold 1, Epoch [39/40], Loss: 0.1779
+Fold 1, Epoch [40/40], Loss: 0.1755
+Average Similarity Score: 0.7802, Median Similarity Score: 0.8436
+Average Spectral Overlap Index (SOI): 0.7668, Median SOI: 0.7660
+Average Cosine Similarity: 0.7791, Median Cosine Similarity: 0.8432
+Evaluation Loss: 0.5912
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_40_batch_0.png
+Current (fold 1, epoch 40) sim+soi = 1.5470 <= best 1.6804 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_40_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_40_1.npy
+
+Starting Fold 2/5
+Fold 2, Epoch [1/40], Loss: 0.9140
+Fold 2, Epoch [2/40], Loss: 0.7141
+Fold 2, Epoch [3/40], Loss: 0.6386
+Fold 2, Epoch [4/40], Loss: 0.6007
+Fold 2, Epoch [5/40], Loss: 0.5725
+Fold 2, Epoch [6/40], Loss: 0.5264
+Fold 2, Epoch [7/40], Loss: 0.4991
+Fold 2, Epoch [8/40], Loss: 0.4704
+Fold 2, Epoch [9/40], Loss: 0.4621
+Fold 2, Epoch [10/40], Loss: 0.4461
+Fold 2, Epoch [11/40], Loss: 0.4504
+Fold 2, Epoch [12/40], Loss: 0.4172
+Fold 2, Epoch [13/40], Loss: 0.4218
+Fold 2, Epoch [14/40], Loss: 0.3885
+Fold 2, Epoch [15/40], Loss: 0.3672
+Average Similarity Score: 0.8171, Median Similarity Score: 0.8559
+Average Spectral Overlap Index (SOI): 0.8172, Median SOI: 0.8879
+Average Cosine Similarity: 0.8144, Median Cosine Similarity: 0.8528
+Evaluation Loss: 0.3669
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_15_batch_0.png
+Current (fold 2, epoch 15) sim+soi = 1.6343 <= best 1.6804 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_15_1.npy
+Fold 2, Epoch [16/40], Loss: 0.3531
+Fold 2, Epoch [17/40], Loss: 0.3489
+Fold 2, Epoch [18/40], Loss: 0.3522
+Fold 2, Epoch [19/40], Loss: 0.3357
+Fold 2, Epoch [20/40], Loss: 0.3309
+Average Similarity Score: 0.8190, Median Similarity Score: 0.8583
+Average Spectral Overlap Index (SOI): 0.9201, Median SOI: 1.0000
+Average Cosine Similarity: 0.8172, Median Cosine Similarity: 0.8566
+Evaluation Loss: 0.3970
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_20_batch_0.png
+New best (fold 2, epoch 20) with sim+soi = 1.7392 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_25_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_25_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_25_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_1_25_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_25_0.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_1_epoch_25_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_1_25_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_25_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_1_25_1.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold1_epoch25.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold2_epoch20.pth
+Fold 2, Epoch [21/40], Loss: 0.3303
+Fold 2, Epoch [22/40], Loss: 0.3035
+Fold 2, Epoch [23/40], Loss: 0.2998
+Fold 2, Epoch [24/40], Loss: 0.2845
+Fold 2, Epoch [25/40], Loss: 0.2768
+Average Similarity Score: 0.8167, Median Similarity Score: 0.8151
+Average Spectral Overlap Index (SOI): 0.7547, Median SOI: 0.7528
+Average Cosine Similarity: 0.8137, Median Cosine Similarity: 0.8125
+Evaluation Loss: 0.3616
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_25_batch_0.png
+Current (fold 2, epoch 25) sim+soi = 1.5715 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_25_batch_0.png
+Fold 2, Epoch [26/40], Loss: 0.2864
+Fold 2, Epoch [27/40], Loss: 0.2829
+Fold 2, Epoch [28/40], Loss: 0.2585
+Fold 2, Epoch [29/40], Loss: 0.2473
+Fold 2, Epoch [30/40], Loss: 0.2376
+Average Similarity Score: 0.8267, Median Similarity Score: 0.8502
+Average Spectral Overlap Index (SOI): 0.8081, Median SOI: 0.8481
+Average Cosine Similarity: 0.8256, Median Cosine Similarity: 0.8477
+Evaluation Loss: 0.3760
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_30_batch_0.png
+Current (fold 2, epoch 30) sim+soi = 1.6348 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_30_batch_0.png
+Fold 2, Epoch [31/40], Loss: 0.2326
+Fold 2, Epoch [32/40], Loss: 0.2372
+Fold 2, Epoch [33/40], Loss: 0.2199
+Fold 2, Epoch [34/40], Loss: 0.2046
+Fold 2, Epoch [35/40], Loss: 0.2003
+Average Similarity Score: 0.8044, Median Similarity Score: 0.8525
+Average Spectral Overlap Index (SOI): 0.8596, Median SOI: 0.9908
+Average Cosine Similarity: 0.8033, Median Cosine Similarity: 0.8517
+Evaluation Loss: 0.4265
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_35_batch_0.png
+Current (fold 2, epoch 35) sim+soi = 1.6640 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_35_batch_0.png
+Fold 2, Epoch [36/40], Loss: 0.1947
+Fold 2, Epoch [37/40], Loss: 0.1955
+Fold 2, Epoch [38/40], Loss: 0.1834
+Fold 2, Epoch [39/40], Loss: 0.1871
+Fold 2, Epoch [40/40], Loss: 0.1750
+Average Similarity Score: 0.8263, Median Similarity Score: 0.8761
+Average Spectral Overlap Index (SOI): 0.8842, Median SOI: 0.9908
+Average Cosine Similarity: 0.8257, Median Cosine Similarity: 0.8723
+Evaluation Loss: 0.3900
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_40_batch_0.png
+Current (fold 2, epoch 40) sim+soi = 1.7106 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_40_1.npy
+
+Starting Fold 3/5
+Fold 3, Epoch [1/40], Loss: 1.2216
+Fold 3, Epoch [2/40], Loss: 0.9051
+Fold 3, Epoch [3/40], Loss: 0.7948
+Fold 3, Epoch [4/40], Loss: 0.7322
+Fold 3, Epoch [5/40], Loss: 0.6767
+Fold 3, Epoch [6/40], Loss: 0.6172
+Fold 3, Epoch [7/40], Loss: 0.5725
+Fold 3, Epoch [8/40], Loss: 0.5450
+Fold 3, Epoch [9/40], Loss: 0.5246
+Fold 3, Epoch [10/40], Loss: 0.4942
+Fold 3, Epoch [11/40], Loss: 0.4907
+Fold 3, Epoch [12/40], Loss: 0.4512
+Fold 3, Epoch [13/40], Loss: 0.4303
+Fold 3, Epoch [14/40], Loss: 0.4386
+Fold 3, Epoch [15/40], Loss: 0.4052
+Average Similarity Score: 0.7928, Median Similarity Score: 0.8783
+Average Spectral Overlap Index (SOI): 0.8840, Median SOI: 1.0000
+Average Cosine Similarity: 0.7638, Median Cosine Similarity: 0.8549
+Evaluation Loss: 0.5791
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_15_batch_0.png
+Current (fold 3, epoch 15) sim+soi = 1.6767 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_15_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_15_0.npy
+Fold 3, Epoch [16/40], Loss: 0.3869
+Fold 3, Epoch [17/40], Loss: 0.3708
+Fold 3, Epoch [18/40], Loss: 0.3567
+Fold 3, Epoch [19/40], Loss: 0.3633
+Fold 3, Epoch [20/40], Loss: 0.3752
+Average Similarity Score: 0.7592, Median Similarity Score: 0.8485
+Average Spectral Overlap Index (SOI): 0.8976, Median SOI: 1.0000
+Average Cosine Similarity: 0.7491, Median Cosine Similarity: 0.8385
+Evaluation Loss: 0.6502
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_20_batch_0.png
+Current (fold 3, epoch 20) sim+soi = 1.6568 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_20_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_20_1.npy
+Fold 3, Epoch [21/40], Loss: 0.3374
+Fold 3, Epoch [22/40], Loss: 0.3370
+Fold 3, Epoch [23/40], Loss: 0.3325
+Fold 3, Epoch [24/40], Loss: 0.3148
+Fold 3, Epoch [25/40], Loss: 0.2865
+Average Similarity Score: 0.7992, Median Similarity Score: 0.8874
+Average Spectral Overlap Index (SOI): 0.8181, Median SOI: 0.8486
+Average Cosine Similarity: 0.7893, Median Cosine Similarity: 0.8771
+Evaluation Loss: 0.5347
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_25_batch_0.png
+Current (fold 3, epoch 25) sim+soi = 1.6174 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_25_2.npy
+Fold 3, Epoch [26/40], Loss: 0.2891
+Fold 3, Epoch [27/40], Loss: 0.2901
+Fold 3, Epoch [28/40], Loss: 0.2804
+Fold 3, Epoch [29/40], Loss: 0.2623
+Fold 3, Epoch [30/40], Loss: 0.2469
+Average Similarity Score: 0.7940, Median Similarity Score: 0.8907
+Average Spectral Overlap Index (SOI): 0.8477, Median SOI: 0.9465
+Average Cosine Similarity: 0.7851, Median Cosine Similarity: 0.8771
+Evaluation Loss: 0.5504
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_30_batch_0.png
+Current (fold 3, epoch 30) sim+soi = 1.6417 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_30_2.npy
+Fold 3, Epoch [31/40], Loss: 0.2505
+Fold 3, Epoch [32/40], Loss: 0.2430
+Fold 3, Epoch [33/40], Loss: 0.2408
+Fold 3, Epoch [34/40], Loss: 0.2377
+Fold 3, Epoch [35/40], Loss: 0.2198
+Average Similarity Score: 0.7841, Median Similarity Score: 0.8741
+Average Spectral Overlap Index (SOI): 0.8475, Median SOI: 0.9234
+Average Cosine Similarity: 0.7804, Median Cosine Similarity: 0.8691
+Evaluation Loss: 0.5241
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_35_batch_0.png
+Current (fold 3, epoch 35) sim+soi = 1.6316 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_35_2.npy
+Fold 3, Epoch [36/40], Loss: 0.2182
+Fold 3, Epoch [37/40], Loss: 0.2079
+Fold 3, Epoch [38/40], Loss: 0.1995
+Fold 3, Epoch [39/40], Loss: 0.1971
+Fold 3, Epoch [40/40], Loss: 0.1924
+Average Similarity Score: 0.7845, Median Similarity Score: 0.8772
+Average Spectral Overlap Index (SOI): 0.8747, Median SOI: 0.9388
+Average Cosine Similarity: 0.7811, Median Cosine Similarity: 0.8751
+Evaluation Loss: 0.5011
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_40_batch_0.png
+Current (fold 3, epoch 40) sim+soi = 1.6592 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_3_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_3_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_3_40_1.npy
+
+Starting Fold 4/5
+Fold 4, Epoch [1/40], Loss: 0.7918
+Fold 4, Epoch [2/40], Loss: 0.6255
+Fold 4, Epoch [3/40], Loss: 0.5684
+Fold 4, Epoch [4/40], Loss: 0.5295
+Fold 4, Epoch [5/40], Loss: 0.5040
+Fold 4, Epoch [6/40], Loss: 0.4829
+Fold 4, Epoch [7/40], Loss: 0.4803
+Fold 4, Epoch [8/40], Loss: 0.4649
+Fold 4, Epoch [9/40], Loss: 0.4543
+Fold 4, Epoch [10/40], Loss: 0.4395
+Fold 4, Epoch [11/40], Loss: 0.4235
+Fold 4, Epoch [12/40], Loss: 0.4024
+Fold 4, Epoch [13/40], Loss: 0.3912
+Fold 4, Epoch [14/40], Loss: 0.3882
+Fold 4, Epoch [15/40], Loss: 0.3747
+Average Similarity Score: 0.8059, Median Similarity Score: 0.8740
+Average Spectral Overlap Index (SOI): 0.7164, Median SOI: 0.6983
+Average Cosine Similarity: 0.8043, Median Cosine Similarity: 0.8726
+Evaluation Loss: 0.4974
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_15_batch_0.png
+Current (fold 4, epoch 15) sim+soi = 1.5222 <= best 1.7392 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_15_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_15_1.npy
+Fold 4, Epoch [16/40], Loss: 0.3540
+Fold 4, Epoch [17/40], Loss: 0.3446
+Fold 4, Epoch [18/40], Loss: 0.3309
+Fold 4, Epoch [19/40], Loss: 0.3272
+Fold 4, Epoch [20/40], Loss: 0.3161
+Average Similarity Score: 0.8143, Median Similarity Score: 0.8709
+Average Spectral Overlap Index (SOI): 0.9415, Median SOI: 1.0000
+Average Cosine Similarity: 0.8139, Median Cosine Similarity: 0.8709
+Evaluation Loss: 0.5244
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_20_batch_0.png
+New best (fold 4, epoch 20) with sim+soi = 1.7558 -> keeping files and removing previous ones
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_20_0.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_20_1.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_20_1.npy
+Deleted previous graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_2_epoch_20_batch_0.png
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_2_20_2.npy
+Deleted previous /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_2_20_2.npy
+Deleted previous best model: /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold2_epoch20.pth
+Best model saved to /ocean/projects/cis250008p/szhang22/lubdub/pth/within/yuxing/within_yuxing_mic_wireless_fold4_epoch20.pth
+Fold 4, Epoch [21/40], Loss: 0.3064
+Fold 4, Epoch [22/40], Loss: 0.3006
+Fold 4, Epoch [23/40], Loss: 0.3024
+Fold 4, Epoch [24/40], Loss: 0.2800
+Fold 4, Epoch [25/40], Loss: 0.2824
+Average Similarity Score: 0.7845, Median Similarity Score: 0.8269
+Average Spectral Overlap Index (SOI): 0.8338, Median SOI: 0.8852
+Average Cosine Similarity: 0.7840, Median Cosine Similarity: 0.8270
+Evaluation Loss: 0.5125
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_25_batch_0.png
+Current (fold 4, epoch 25) sim+soi = 1.6183 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_25_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_25_2.npy
+Fold 4, Epoch [26/40], Loss: 0.2643
+Fold 4, Epoch [27/40], Loss: 0.2546
+Fold 4, Epoch [28/40], Loss: 0.2496
+Fold 4, Epoch [29/40], Loss: 0.2366
+Fold 4, Epoch [30/40], Loss: 0.2386
+Average Similarity Score: 0.7983, Median Similarity Score: 0.8444
+Average Spectral Overlap Index (SOI): 0.7531, Median SOI: 0.7654
+Average Cosine Similarity: 0.7977, Median Cosine Similarity: 0.8438
+Evaluation Loss: 0.4818
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_30_batch_0.png
+Current (fold 4, epoch 30) sim+soi = 1.5514 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_30_0.npy
+Fold 4, Epoch [31/40], Loss: 0.2385
+Fold 4, Epoch [32/40], Loss: 0.2322
+Fold 4, Epoch [33/40], Loss: 0.2232
+Fold 4, Epoch [34/40], Loss: 0.2111
+Fold 4, Epoch [35/40], Loss: 0.2052
+Average Similarity Score: 0.7796, Median Similarity Score: 0.8379
+Average Spectral Overlap Index (SOI): 0.8227, Median SOI: 0.8568
+Average Cosine Similarity: 0.7790, Median Cosine Similarity: 0.8378
+Evaluation Loss: 0.5960
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_35_batch_0.png
+Current (fold 4, epoch 35) sim+soi = 1.6023 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_35_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_35_2.npy
+Fold 4, Epoch [36/40], Loss: 0.1883
+Fold 4, Epoch [37/40], Loss: 0.1852
+Fold 4, Epoch [38/40], Loss: 0.1787
+Fold 4, Epoch [39/40], Loss: 0.1747
+Fold 4, Epoch [40/40], Loss: 0.1688
+Average Similarity Score: 0.7840, Median Similarity Score: 0.8365
+Average Spectral Overlap Index (SOI): 0.7943, Median SOI: 0.8225
+Average Cosine Similarity: 0.7830, Median Cosine Similarity: 0.8363
+Evaluation Loss: 0.5437
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_40_batch_0.png
+Current (fold 4, epoch 40) sim+soi = 1.5783 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_4_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_4_40_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_4_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_4_40_0.npy
+
+Starting Fold 5/5
+Fold 5, Epoch [1/40], Loss: 0.7600
+Fold 5, Epoch [2/40], Loss: 0.5982
+Fold 5, Epoch [3/40], Loss: 0.5478
+Fold 5, Epoch [4/40], Loss: 0.5109
+Fold 5, Epoch [5/40], Loss: 0.4892
+Fold 5, Epoch [6/40], Loss: 0.4554
+Fold 5, Epoch [7/40], Loss: 0.4408
+Fold 5, Epoch [8/40], Loss: 0.4206
+Fold 5, Epoch [9/40], Loss: 0.4141
+Fold 5, Epoch [10/40], Loss: 0.4036
+Fold 5, Epoch [11/40], Loss: 0.3781
+Fold 5, Epoch [12/40], Loss: 0.3578
+Fold 5, Epoch [13/40], Loss: 0.3548
+Fold 5, Epoch [14/40], Loss: 0.3451
+Fold 5, Epoch [15/40], Loss: 0.3279
+Average Similarity Score: 0.7720, Median Similarity Score: 0.8430
+Average Spectral Overlap Index (SOI): 0.9109, Median SOI: 0.9447
+Average Cosine Similarity: 0.7707, Median Cosine Similarity: 0.8415
+Evaluation Loss: 0.6388
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_15_batch_0.png
+Current (fold 5, epoch 15) sim+soi = 1.6829 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_15_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_15_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_15_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_15_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_15_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_15_1.npy
+Fold 5, Epoch [16/40], Loss: 0.3136
+Fold 5, Epoch [17/40], Loss: 0.3164
+Fold 5, Epoch [18/40], Loss: 0.3202
+Fold 5, Epoch [19/40], Loss: 0.3059
+Fold 5, Epoch [20/40], Loss: 0.2852
+Average Similarity Score: 0.7269, Median Similarity Score: 0.8372
+Average Spectral Overlap Index (SOI): 0.8184, Median SOI: 0.8369
+Average Cosine Similarity: 0.7266, Median Cosine Similarity: 0.8367
+Evaluation Loss: 0.7821
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_20_batch_0.png
+Current (fold 5, epoch 20) sim+soi = 1.5453 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_20_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_20_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_20_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_20_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_20_2.npy
+Fold 5, Epoch [21/40], Loss: 0.2767
+Fold 5, Epoch [22/40], Loss: 0.2687
+Fold 5, Epoch [23/40], Loss: 0.2650
+Fold 5, Epoch [24/40], Loss: 0.2380
+Fold 5, Epoch [25/40], Loss: 0.2328
+Average Similarity Score: 0.7717, Median Similarity Score: 0.8753
+Average Spectral Overlap Index (SOI): 0.9508, Median SOI: 1.0000
+Average Cosine Similarity: 0.7714, Median Cosine Similarity: 0.8752
+Evaluation Loss: 0.6358
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_25_batch_0.png
+Current (fold 5, epoch 25) sim+soi = 1.7225 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_25_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_25_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_25_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_25_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_25_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_25_1.npy
+Fold 5, Epoch [26/40], Loss: 0.2311
+Fold 5, Epoch [27/40], Loss: 0.2247
+Fold 5, Epoch [28/40], Loss: 0.2181
+Fold 5, Epoch [29/40], Loss: 0.2182
+Fold 5, Epoch [30/40], Loss: 0.2085
+Average Similarity Score: 0.7848, Median Similarity Score: 0.8756
+Average Spectral Overlap Index (SOI): 0.8463, Median SOI: 0.8379
+Average Cosine Similarity: 0.7847, Median Cosine Similarity: 0.8753
+Evaluation Loss: 0.5187
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_30_batch_0.png
+Current (fold 5, epoch 30) sim+soi = 1.6311 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_30_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_30_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_30_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_30_2.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_30_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_30_0.npy
+Fold 5, Epoch [31/40], Loss: 0.1902
+Fold 5, Epoch [32/40], Loss: 0.1900
+Fold 5, Epoch [33/40], Loss: 0.1861
+Fold 5, Epoch [34/40], Loss: 0.1829
+Fold 5, Epoch [35/40], Loss: 0.1704
+Average Similarity Score: 0.7291, Median Similarity Score: 0.8437
+Average Spectral Overlap Index (SOI): 0.8396, Median SOI: 0.9644
+Average Cosine Similarity: 0.7286, Median Cosine Similarity: 0.8429
+Evaluation Loss: 0.6588
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_35_batch_0.png
+Current (fold 5, epoch 35) sim+soi = 1.5688 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_35_1.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_35_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_35_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_35_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_35_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_35_2.npy
+Fold 5, Epoch [36/40], Loss: 0.1670
+Fold 5, Epoch [37/40], Loss: 0.1567
+Fold 5, Epoch [38/40], Loss: 0.1484
+Fold 5, Epoch [39/40], Loss: 0.1551
+Fold 5, Epoch [40/40], Loss: 0.1478
+Average Similarity Score: 0.7636, Median Similarity Score: 0.8721
+Average Spectral Overlap Index (SOI): 0.9154, Median SOI: 1.0000
+Average Cosine Similarity: 0.7627, Median Cosine Similarity: 0.8722
+Evaluation Loss: 0.6092
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_40_batch_0.png
+Current (fold 5, epoch 40) sim+soi = 1.6790 <= best 1.7558 -> deleting files for this epoch to save space
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_40_0.npy
+Deleted graph /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/comparison_5_epoch_40_batch_0.png
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/input_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/groundtruth_5_40_2.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_40_1.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_40_0.npy
+Deleted /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/prediction_5_40_2.npy
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/yuxing_number.csv 
+
+Fold 1: Med Sim = 0.8549000024795532, Avg Sim = 0.7922999858856201 ; Avg SOI = 0.8881000280380249, Med SOI = 1.0 ; Avg COS = 0.7915999889373779, Med COS = 0.8544999957084656
+Fold 2: Med Sim = 0.858299970626831, Avg Sim = 0.8190000057220459 ; Avg SOI = 0.9200999736785889, Med SOI = 1.0 ; Avg COS = 0.8172000050544739, Med COS = 0.8565999865531921
+Fold 3: Med Sim = 0.8783000111579895, Avg Sim = 0.7928000092506409 ; Avg SOI = 0.8840000033378601, Med SOI = 1.0 ; Avg COS = 0.7638000249862671, Med COS = 0.8549000024795532
+Fold 4: Med Sim = 0.8708999752998352, Avg Sim = 0.814300000667572 ; Avg SOI = 0.9415000081062317, Med SOI = 1.0 ; Avg COS = 0.8138999938964844, Med COS = 0.8708999752998352
+Fold 5: Med Sim = 0.8752999901771545, Avg Sim = 0.7717000246047974 ; Avg SOI = 0.9508000016212463, Med SOI = 1.0 ; Avg COS = 0.771399974822998, Med COS = 0.8751999735832214
+gcg mic_wireless yuxing
+Average of Avg Similarity Score across all folds: 0.7980 ± 0.0191
+Average of Med Similarity Score across all folds: 0.8675 ± 0.0104
+Average of Avg SOI across all folds: 0.9169 ± 0.0303
+Average of Med SOI across all folds: 1.0000 ± 0.0000
+Average of Avg COS across all folds: 0.7916 ± 0.0242
+Average of Med COS across all folds: 0.8624 ± 0.0099
+
+Total time used: 1.94 minutes
+Summary written to /ocean/projects/cis250008p/szhang22/lubdub/eval/within/gcg/mic_wireless/gcg_yuxing_mic_wireless/yuxing_summary.txt
