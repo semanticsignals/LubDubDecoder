@@ -67,21 +67,29 @@ def evaluate_model(model, dataloader, criterion, device, save_folder, epoch, fol
             value_st = 20
             value_end = 200
             for gt, pred in zip(groundtruths, predictions):
-                valuable_gt =  gt[value_st:value_end]
+                valuable_gt = gt[value_st:value_end]
                 valuable_pred = pred[value_st:value_end]
+                
+                # Check for constant arrays before computing correlation
+                if len(np.unique(valuable_gt)) == 1 or len(np.unique(valuable_pred)) == 1:
+                    sim = 0.0  # or np.nan, depending on how you want to handle it
+                else:
+                    sim, _ = pearsonr(valuable_gt, valuable_pred)
+                    sim = float(sim)  # Convert to Python float
+                    if not np.isfinite(sim):  # Handle NaN or Inf
+                        sim = 0.0
+                
                 soi = compute_spectral_overlap_index(valuable_gt.flatten(), valuable_pred.flatten())
-                soi_ls.append(soi)
-
-            for gt, pred in zip(groundtruths, predictions):
-                valuable_gt =  gt[value_st:value_end]
-                valuable_pred = pred[value_st:value_end]
-                sim, _ = pearsonr(valuable_gt, valuable_pred)
+                soi = float(soi) if np.isfinite(soi) else 0.0  # Convert and handle NaN
+                
+                # Compute cosine similarity
+                valuable_gt_reshaped = valuable_gt.reshape(1, -1)
+                valuable_pred_reshaped = valuable_pred.reshape(1, -1)
+                cosine_sim = cosine_similarity(valuable_gt_reshaped, valuable_pred_reshaped)[0][0]
+                cosine_sim = float(cosine_sim) if np.isfinite(cosine_sim) else 0.0
+                
                 sim_ls.append(sim)
-            
-            for gt, pred in zip(groundtruths, predictions):
-                valuable_gt = gt[value_st:value_end].reshape(1, -1)  # Reshape for sklearn's cosine_similarity
-                valuable_pred = pred[value_st:value_end].reshape(1, -1)
-                cosine_sim = cosine_similarity(valuable_gt, valuable_pred)[0][0]  # Compute cosine similarity
+                soi_ls.append(soi)
                 cos_ls.append(cosine_sim)
 
             # plot_eval_results(eval_save_folder, fold+1, epoch, idx, similarity_score, idx_soi, loss, original_signal=inearpcg_signal.cpu().numpy(), save_plot=True)
@@ -143,6 +151,7 @@ if __name__ == "__main__":
     batch_size = args.batch_size
     learning_rate = args.learning_rate
     num_epochs = args.num_epochs
+    identifiers = args.identifiers
 
     signal_type = args.signal_type
     groups = args.groups
@@ -168,8 +177,10 @@ if __name__ == "__main__":
     #     'caroline', 'duc', 'lydia', 'paul', 'yibo', 'zhaofeng',
     #     'art', 'daniel', 'jiangyifei', 'qiushi', 'shivam', 'yiwen'
     # ]
-    identifiers = ['yuxing']
-    # identifiers = ['duc']
+    # identifiers = ['chris', 'deb', 'eric', 'finn', 'iman', 'lance', 'regina', 'seungjoo']
+    # identifiers = ['siqi']
+    # groups = ['spk_headphones']
+    # signal_type = 'gcg'
 
     # # identifier = ['bert']
     # mode = 'within'

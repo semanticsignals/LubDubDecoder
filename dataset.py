@@ -300,8 +300,7 @@ class MultiSignalSegmentDataset(Dataset):
                 else:
                     raise ValueError("signal_type must be 'scg' or 'gcg'")
                 wav_path = os.path.join(data_path, identifier, f"{identifier}_{group}.wav")
-                ecg_path = os.path.join(data_path, identifier, f"{identifier}_{group}_ecg.csv")
-                if not (os.path.exists(target_path) and os.path.exists(wav_path) and os.path.exists(ecg_path)):
+                if not (os.path.exists(target_path) and os.path.exists(wav_path)):
                     print(f"Missing data for {identifier} {group}")
                     continue
 
@@ -383,10 +382,17 @@ class MultiSignalSegmentDataset(Dataset):
                         signal_seg = target_signal[start:end]
                     
                     # in-ear PCG segment
-                    left_start = int(row['left_start']) + distance_R_S1
-                    left_end = int(row['left_end']) + distance_R_S1
-                    right_start = int(row['right_start']) + distance_R_S1
-                    right_end = int(row['right_end']) + distance_R_S1
+                    # Try columns with 'inearpcg' first, fallback to columns without 'inearpcg'
+                    if 'left_inearpcg_start' in row:
+                        left_start = int(row['left_inearpcg_start']) + distance_R_S1
+                        left_end = int(row['left_inearpcg_end']) + distance_R_S1
+                        right_start = int(row['right_inearpcg_start']) + distance_R_S1
+                        right_end = int(row['right_inearpcg_end']) + distance_R_S1
+                    else:
+                        left_start = int(row['left_start']) + distance_R_S1
+                        left_end = int(row['left_end']) + distance_R_S1
+                        right_start = int(row['right_start']) + distance_R_S1
+                        right_end = int(row['right_end']) + distance_R_S1
                     if inear_channel == 'r':
                         inearpcg_seg = inearpcg_channels[right_start:right_end]
                     else:
