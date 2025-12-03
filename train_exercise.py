@@ -15,8 +15,10 @@ from tqdm import tqdm
 
 from model_orig import PCGtoSCG_Orig
 from plot_npy import plot_eval_results
-from dataset import MultiSignalSegmentDataset
+from dataset import MultiSignalChunkDataset, MultiSignalSegmentDataset, MultiSignalAugmentDataset
 from utils import compute_spectral_overlap_index, collate_fn_processed
+
+import pdb
 
 def evaluate_model(model, dataloader, criterion, device, save_folder, epoch, subject, phase='exercise'):
     model.eval()
@@ -107,6 +109,7 @@ def evaluate_model(model, dataloader, criterion, device, save_folder, epoch, sub
     print(f"Evaluation Loss: {avg_loss:.4f}")
 
     # Plot evaluation results
+    subject=subject+'_exercise'
     if info_ls:
         for idx in range(min(1, len(info_ls))):
             plot_eval_results(save_folder, subject, epoch, idx, avg_sim, avg_soi, avg_loss, save_plot=True, info=info_ls[idx])
@@ -129,9 +132,10 @@ if __name__ == "__main__":
     parser.add_argument('--batch_size', type=int, default=16, help='Batch size for training')
     parser.add_argument('--learning_rate', type=float, default=1e-4, help='Learning rate for the optimizer')
     parser.add_argument('--num_epochs', type=int, default=40, help='Number of epochs for training')
-    parser.add_argument('--signal_type', type=str, default='scg', help='Type of signal to process (e.g., scg, gcg)')
+    parser.add_argument('--cycle_num', type=int, default=60, help='Number of cycles for segmentation')
+    parser.add_argument('--signal_type', type=str, default='gcg', help='Type of signal to process (e.g., scg, gcg)')
     parser.add_argument('--groups', nargs='+', default=['spk_earphones'], help='List of groups to process')
-    parser.add_argument('--identifiers', nargs='+', default=['siqi', 'seungjoo'], help='List of identifiers with exercise data')
+    parser.add_argument('--identifiers', nargs='+', default=['siqi'], help='List of identifiers with exercise data')
     parser.add_argument('--mode', type=str, default='exercise', help='Mode of operation')
     args = parser.parse_args()
 
@@ -142,6 +146,7 @@ if __name__ == "__main__":
     batch_size = args.batch_size
     learning_rate = args.learning_rate
     num_epochs = args.num_epochs
+    cycle_num = args.cycle_num
     
     signal_type = args.signal_type
     groups = args.groups
@@ -171,13 +176,26 @@ if __name__ == "__main__":
         
         # Load pre-exercise (normal) dataset for training
         print("\nLoading pre-exercise (training) dataset...")
-        train_dataset = MultiSignalSegmentDataset(
-            identifiers=identifier_list, 
-            groups=groups, 
-            signal_type=signal_type, 
-            data_path=data_folder, 
-            config_path=config_folder, 
-            label_path=label_folder
+        # train_dataset = MultiSignalAugmentDataset(
+        #     identifiers=identifier_list, 
+        #     groups=groups, 
+        #     signal_type=signal_type, 
+        #     data_path=data_folder, 
+        #     config_path=config_folder, 
+        #     label_path=label_folder,
+        #     cycle_num=cycle_num
+        # )
+        train_dataset = MultiSignalChunkDataset(
+            identifiers=identifier_list,
+            groups=groups,
+            signal_type=signal_type,
+            chunk_duration=3.0,      # 3 or 5 seconds for inter-beat learning
+            window_stride=1.5,       # 1.5s stride for 50% overlap
+            data_path=data_folder,
+            config_path=config_folder,
+            bpm_range=(60, 100),     # Time-stretching augmentation
+            bpm_step=10,
+            exercise=False           # or True for exercise data
         )
         
         if len(train_dataset) == 0:
@@ -188,15 +206,29 @@ if __name__ == "__main__":
         print("Loading post-exercise (evaluation) dataset...")
         # For exercise data, we need to specify a flag or modify the dataset to load exercise files
         # Assuming dataset can handle exercise files with proper naming convention
-        eval_dataset = MultiSignalSegmentDataset(
-            identifiers=identifier_list, 
-            groups=groups, 
-            signal_type=signal_type, 
-            data_path=data_folder, 
-            config_path=config_folder, 
-            label_path=label_folder,
-            exercise=True  # This flag needs to be added to dataset.py to load exercise files
+        # eval_dataset = MultiSignalSegmentDataset(
+        #     identifiers=identifier_list, 
+        #     groups=groups, 
+        #     signal_type=signal_type, 
+        #     data_path=data_folder, 
+        #     config_path=config_folder, 
+        #     label_path=label_folder,
+        #     cycle_num = cycle_num,
+        #     exercise=True  # This flag needs to be added to dataset.py to load exercise files
+        # )
+        eval_dataset = MultiSignalChunkDataset(
+            identifiers=identifier_list,
+            groups=groups,      # e.g., ['spk_earphones_1week']
+            signal_type=signal_type,
+            chunk_duration=3.0,      # Same as training
+            window_stride=1.5,       # Can use larger stride for faster eval
+            data_path=data_folder,
+            config_path=config_folder,
+            bpm_range=(75, 75),      # No augmentation for evaluation (single BPM)
+            bpm_step=1,
+            exercise=True
         )
+
         
         if len(eval_dataset) == 0:
             print(f"No exercise data found for {identifier}. Skipping...")

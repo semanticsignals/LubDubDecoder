@@ -30,6 +30,7 @@ def plot_eval_results(eval_folder, fold, epoch, batch_idx, avg_similarity_score,
     groundtruth_file = os.path.join(eval_folder, f'groundtruth_{fold}_{epoch}_{batch_idx}.npy')
     prediction_file = os.path.join(eval_folder, f'prediction_{fold}_{epoch}_{batch_idx}.npy')
     original_signal_file = os.path.join(eval_folder, f'input_{fold}_{epoch}_{batch_idx}.npy')
+    # import pdb; pdb.set_trace()
 
     # Load the .npy files
     groundtruth = np.load(groundtruth_file)  # Shape: (batch_size, data_length)

@@ -11,6 +11,8 @@ from scipy.io import wavfile
 
 import matplotlib.pyplot as plt
 
+import pdb
+
 def butter_bandpass(lowcut, highcut, fs, order=4):
     nyq = 0.5 * fs
     low = lowcut / nyq
@@ -26,9 +28,222 @@ def bandpass_filter(data, lowcut, highcut, fs, order=4):
 def normalize(x):
     return (x - np.mean(x)) / np.std(x)
 
+class MultiSignalChunkDataset(Dataset):
+    """
+    Dataset for learning inter-beat features using multi-beat chunks (3-5 seconds).
+    Does NOT use label cycle CSV - instead extracts fixed-length chunks.
+    Includes augmentation: time-stretching and sliding window.
+    """
+    def __init__(self, identifiers, groups, signal_type='scg', 
+                 chunk_duration=3.0, window_stride=1.5,
+                 data_path='data', config_path='data_label/label_output',
+                 label_path='data_label/label_cycle',
+                 bpm_range=(55, 120), bpm_step=5, exercise=False):
+        """
+        Args:
+            identifiers (list): User ID list
+            groups (list): Device group list
+            signal_type (str): 'scg' or 'gcg'
+            chunk_duration (float): Duration of each chunk in seconds (e.g., 3.0 or 5.0)
+            window_stride (float): Stride for sliding window in seconds
+            data_path (str): Root data directory
+            config_path (str): Config directory
+            label_path (str): Label directory for cycle alignment
+            bpm_range (tuple): (min_bpm, max_bpm) for time-stretching augmentation
+            bpm_step (int): Step size for BPM augmentation
+            exercise (bool): Whether to load exercise data
+        """
+        self.segments = []
+        self.subject_data = {}
+        self.chunk_duration = chunk_duration
+        self.window_stride = window_stride
+        self.bpm_range = bpm_range
+        self.bpm_step = bpm_step
+        self.signal_type = signal_type
+
+        for identifier in identifiers:
+            for group in groups:
+                if exercise:
+                    group_name = group + '_exercise'
+                else:
+                    group_name = group
+                    
+                print(f"\nProcessing {identifier} {group_name} (chunk-based, inter-beat learning)...")
+                
+                # 1. Load config
+                config_file = os.path.join(config_path, identifier, f"{identifier}_{group_name}_config.json")
+                if not os.path.exists(config_file):
+                    print(f"Config not found: {config_file}")
+                    continue
+                    
+                with open(config_file, 'r') as f:
+                    config = json.load(f)
+                
+                fs_target = config['target_fs']
+                fs_scg = config['scg_fs']
+                fs_gcg = config['gcg_fs']
+                fs_inearpcg = config['left_inearpcg_fs']
+                valid_ranges = config['valid_range_after_first_cutoff']
+                cutoff_points = config['cutoff_points']
+                inear_channel = config['inear_channel']
+                
+                print(f"Target fs: {fs_target}, Chunk duration: {chunk_duration}s")
+                
+                # 2. Load signals
+                if signal_type == 'scg':
+                    target_path = os.path.join(data_path, identifier, f"{identifier}_{group_name}_acc.txt")
+                elif signal_type == 'gcg':
+                    target_path = os.path.join(data_path, identifier, f"{identifier}_{group_name}_gyro.txt")
+                else:
+                    raise ValueError("signal_type must be 'scg' or 'gcg'")
+                    
+                wav_path = os.path.join(data_path, identifier, f"{identifier}_{group_name}.wav")
+                
+                if not (os.path.exists(target_path) and os.path.exists(wav_path)):
+                    print(f"Missing data for {identifier} {group_name}")
+                    continue
+                
+                # Load target signal (SCG/GCG)
+                if signal_type == 'scg':
+                    target_signal = np.loadtxt(target_path, delimiter=',')[:, 3]
+                elif signal_type == 'gcg':
+                    target_signal = np.loadtxt(target_path, delimiter=',')[:, 2]
+                
+                # Load in-ear PCG
+                fs, inearpcg = wavfile.read(wav_path)
+                if inearpcg.ndim > 1:
+                    ch = 0 if inear_channel == 'l' else 1
+                    inearpcg_channels = inearpcg[:, ch]
+                    print(f"In-ear has {inearpcg.shape[1]} channels, taking {'RIGHT' if inear_channel == 'r' else 'LEFT'} channel.")
+                else:
+                    inearpcg_channels = inearpcg
+                    print("In-ear has 1 channel")
+                
+                # 3. Resample to target fs
+                if signal_type == 'scg':
+                    target_signal = resample(target_signal, int(len(target_signal) * fs_target / fs_scg))
+                elif signal_type == 'gcg':
+                    target_signal = resample(target_signal, int(len(target_signal) * fs_target / fs_gcg))
+                    
+                inearpcg_channels = resample(inearpcg_channels, int(len(inearpcg_channels) * fs_target / fs_inearpcg))
+                
+                # 4. Apply cutoff and align
+                min_len = min(len(target_signal), len(inearpcg_channels))
+                if signal_type == 'scg':
+                    target_signal = target_signal[cutoff_points['scg']:min_len]
+                elif signal_type == 'gcg':
+                    target_signal = target_signal[cutoff_points['gcg']:min_len]
+                    
+                inearpcg_channels = inearpcg_channels[cutoff_points['left']:min_len]
+                
+                min_len = min(len(target_signal), len(inearpcg_channels))
+                target_signal = target_signal[:min_len]
+                inearpcg_channels = inearpcg_channels[:min_len]
+                
+                # 5. Apply valid range mask
+                valid_mask = np.zeros(min_len, dtype=bool)
+                for start, end in valid_ranges:
+                    valid_mask[start:end + 1] = True
+                
+                # Filter and normalize
+                target_signal = bandpass_filter(target_signal, 5, 45, fs_target)
+                inearpcg_channels = bandpass_filter(inearpcg_channels, 5, 45, fs_target)
+                target_signal = target_signal[valid_mask]
+                inearpcg_channels = inearpcg_channels[valid_mask]
+                target_signal = normalize(target_signal)
+                inearpcg_channels = normalize(inearpcg_channels)
+                
+                print(f"Valid signal length: {len(target_signal)} samples, {len(target_signal) / fs_target:.2f} seconds")
+                                
+                # 7. Extract chunks with sliding window
+                chunk_samples = int(chunk_duration * fs_target)
+                stride_samples = int(window_stride * fs_target)
+                
+                chunks = []
+                valid_length = len(target_signal)
+                
+                # Sliding window extraction
+                for start_idx in range(0, valid_length - chunk_samples + 1, stride_samples):
+                    end_idx = start_idx + chunk_samples
+                    
+                    inear_chunk = inearpcg_channels[start_idx:end_idx]
+                    target_chunk = target_signal[start_idx:end_idx]
+                    
+                    if len(inear_chunk) == chunk_samples and len(target_chunk) == chunk_samples:
+                        chunks.append((inear_chunk, target_chunk))
+                
+                print(f"Extracted {len(chunks)} chunks with sliding window (stride={window_stride}s)")
+                
+                # 8. Apply time-stretching augmentation (BPM variation)
+                bpm_list = list(range(bpm_range[0], bpm_range[1] + 1, bpm_step))
+                bpm_ref = 75  # reference BPM (no stretching)
+                
+                subject_segments = []
+                for inear_chunk, target_chunk in chunks:
+                    for bpm in bpm_list:
+                        # Calculate stretch factor
+                        stretch_factor = bpm_ref / bpm
+                        
+                        # Apply time stretching
+                        new_len = int(len(inear_chunk) * stretch_factor)
+                        
+                        # Use interpolation for stretching
+                        old_indices = np.linspace(0, len(inear_chunk) - 1, len(inear_chunk))
+                        new_indices = np.linspace(0, len(inear_chunk) - 1, new_len)
+                        
+                        inear_stretched = np.interp(new_indices, old_indices, inear_chunk)
+                        target_stretched = np.interp(new_indices, old_indices, target_chunk)
+                        
+                        # Pad or trim to original chunk length
+                        if len(inear_stretched) > chunk_samples:
+                            # Trim from center
+                            trim_start = (len(inear_stretched) - chunk_samples) // 2
+                            inear_stretched = inear_stretched[trim_start:trim_start + chunk_samples]
+                            target_stretched = target_stretched[trim_start:trim_start + chunk_samples]
+                        elif len(inear_stretched) < chunk_samples:
+                            # Pad with zeros
+                            pad_total = chunk_samples - len(inear_stretched)
+                            pad_left = pad_total // 2
+                            pad_right = pad_total - pad_left
+                            inear_stretched = np.pad(inear_stretched, (pad_left, pad_right), mode='constant')
+                            target_stretched = np.pad(target_stretched, (pad_left, pad_right), mode='constant')
+                        
+                        # Add to segments
+                        subject_segments.append((
+                            torch.tensor(inear_stretched, dtype=torch.float32),
+                            torch.tensor(target_stretched, dtype=torch.float32),
+                            {'identifier': identifier, 'group': group_name, 'bpm': bpm, 'chunk_duration': chunk_duration}
+                        ))
+                
+                subj_key = f"{identifier}_{group_name}"
+                self.subject_data[subj_key] = subject_segments
+                self.segments.extend(subject_segments)
+                print(f"Processed {identifier}_{group_name}: {len(subject_segments)} augmented chunks (with BPM stretching)")
+        
+        print(f"\nTotal dataset size: {len(self.segments)} samples")
+    
+    def __len__(self):
+        return len(self.segments)
+    
+    def __getitem__(self, idx):
+        return self.segments[idx]
+    
+    def get_subjects(self):
+        return list(self.subject_data.keys())
+    
+    def get_data_for_subject(self, subject):
+        return self.subject_data.get(subject, [])
+    
+    def get_data_except_subject(self, subject):
+        data = []
+        for subj, segments in self.subject_data.items():
+            if subj != subject:
+                data.extend(segments)
+        return data
+
 class MultiSignalAugmentDataset(Dataset):
     def __init__(self, identifiers, groups, signal_type='scg', data_path='data', config_path='data_label/label_output', label_path='data_label/label_cycle',
-                 cycle_num=200, window_size=400, window_stride=400, bpm_range=(55, 95), bpm_step=10, num_noisy=0, noise_snr_range=(0, 20)):
+                 cycle_num=200, window_size=400, window_stride=400, bpm_range=(55, 120), bpm_step=5, num_noisy=0, noise_snr_range=(0, 20)):
         """
         Data augmentation dataset: overlapping, stretching, noising.
         Args are the same as MultiSignalSegmentDataset, plus augmentation params.
@@ -69,8 +284,8 @@ class MultiSignalAugmentDataset(Dataset):
                 else:
                     raise ValueError("signal_type must be 'scg' or 'gcg'")
                 wav_path = os.path.join(data_path, identifier, f"{identifier}_{group}.wav")
-                ecg_path = os.path.join(data_path, identifier, f"{identifier}_{group}_ecg.csv")
-                if not (os.path.exists(target_path) and os.path.exists(wav_path) and os.path.exists(ecg_path)):
+                # ecg_path = os.path.join(data_path, identifier, f"{identifier}_{group}_ecg.csv")
+                if not (os.path.exists(target_path) and os.path.exists(wav_path)):
                     print(f"Missing data for {identifier} {group}")
                     continue
 
@@ -131,10 +346,16 @@ class MultiSignalAugmentDataset(Dataset):
                         end = int(row['gcg_end']) + distance_R_AO
                         signal_seg = target_signal[start:end]
                     # in-ear PCG segment
-                    left_start = int(row['left_start']) + distance_R_S1
-                    left_end = int(row['left_end']) + distance_R_S1
-                    right_start = int(row['right_start']) + distance_R_S1
-                    right_end = int(row['right_end']) + distance_R_S1
+                    if 'left_inearpcg_start' in row:
+                        left_start = int(row['left_inearpcg_start']) + distance_R_S1
+                        left_end = int(row['left_inearpcg_end']) + distance_R_S1
+                        right_start = int(row['right_inearpcg_start']) + distance_R_S1
+                        right_end = int(row['right_inearpcg_end']) + distance_R_S1
+                    else:
+                        left_start = int(row['left_start']) + distance_R_S1
+                        left_end = int(row['left_end']) + distance_R_S1
+                        right_start = int(row['right_start']) + distance_R_S1
+                        right_end = int(row['right_end']) + distance_R_S1
                     if inear_channel == 'r':
                         inearpcg_seg = inearpcg_channels[right_start:right_end]
                         inear_abs_start = right_start
@@ -257,7 +478,7 @@ class MultiSignalAugmentDataset(Dataset):
         return frame + noise
     
 class MultiSignalSegmentDataset(Dataset):
-    def __init__(self, identifiers, groups, signal_type='scg', segment_length=400, data_path='data', config_path='data_label/label_output', label_path='data_label/label_cycle', cycle_num=200):
+    def __init__(self, identifiers, groups, signal_type='scg', segment_length=400, data_path='data', config_path='data_label/label_output', label_path='data_label/label_cycle', cycle_num=200, exercise=False):
         """
         Args:
             data_path (str): 根数据目录，如 'data'
@@ -272,6 +493,9 @@ class MultiSignalSegmentDataset(Dataset):
 
         for identifier in identifiers:
             for group in groups:
+                if exercise:
+                    group = group + '_exercise'
+                # pdb.set_trace()
                 print(f"\nProcessing {identifier} {group}...")
                 # 1. 读取 config
                 config_file = os.path.join(config_path, identifier, f"{identifier}_{group}_config.json")

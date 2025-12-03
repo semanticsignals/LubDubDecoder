@@ -2,6 +2,7 @@ import os
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.signal import find_peaks, argrelextrema
+from scipy import stats
 
 # 用来存CDFplotter的结果
 save_folder = "graphs/CDF/within"
@@ -9,16 +10,30 @@ detail_save_folder = "graphs/CDF/fiducial/cross"
 os.makedirs(save_folder, exist_ok=True)
 os.makedirs(detail_save_folder, exist_ok=True)
 
+# Subjects and signal types to exclude from CDF calculation
+EXCLUDE_FROM_CDF = {
+    # 'iman': ['scg', 'gcg'],  # Exclude both SCG and GCG
+    # 'lance': ['gcg'],         # Exclude only GCG
+    # 'regina': ['scg'],        # Exclude only SCG
+    # 'seungjoo': ['scg'],      # Exclude only SCG
+    'scg_iman_spk_earphones',
+    'gcg_iman_spk_earphones',
+    'gcg_lance_spk_earphones',
+    'scg_regina_spk_earphones',
+    'scg_seungjoo_spk_earphones',
+    'gcg_eric_spk_earphones'
+}
+
 # 用来读取数据
-signal_type = 'gcg'  
+signal_type = 'scg'  
 group = 'spk_earphones'
 # group = 'spk_earphones'
-folder = f'eval/cross/{signal_type}/{group}/{signal_type}_cal_5_10ep_{group}'
+folder = f'eval/cross/{signal_type}/{group}/{signal_type}_cal_5_10ep_new_{group}'
 files = os.listdir(folder)
 
 # Get participant names by parsing groundtruth files
 # participants = [f.split('_')[1] for f in files if f.startswith('groundtruth') and f.endswith('.npy')]
-subjects = ['art', 'bert', 'caroline', 'daniel', 'david', 'duc', 'jiangyifei', 'lauraine', 'lydia', 'nicholas', 'paul', 'qiushi', 'shivam', 'xiwen', 'yibo', 'yiwen', 'yuxing', 'zhaofeng']
+subjects = ['art', 'bert', 'caroline', 'daniel', 'david', 'duc', 'jiangyifei', 'lauraine', 'lydia', 'nicholas', 'paul', 'qiushi', 'shivam', 'xiwen', 'yibo', 'yiwen', 'yuxing', 'zhaofeng', 'chris', 'eric', 'siqi']
 participants = [f"{subject}_{group}" for subject in subjects]
 # participants = ['WYF', 'LHB', 'KUANG', 'ZXYX', 'SYW', 'ZYW', 'YPQ']
 # participants = ['LHB']
@@ -28,6 +43,11 @@ timing_errors_MC = []
 timing_errors_IM = []
 timing_errors_MA = []
 timing_errors_RE = []
+
+# Track errors by session for statistical testing
+timing_errors_by_session = {
+    'AO': {}, 'MC': {}, 'IM': {}, 'MA': {}, 'RE': {}
+}
 
 def manual_scg_spk(participant, signal_type, gt_seg, pred_seg, gt_AO, pred_AO, gt_MC, pred_MC, gt_IM, pred_IM, gt_MA, pred_MA, gt_RE, pred_RE):
     # art: IM为0-85之间最后一个valley。MC是IM前最后一个local max
@@ -304,10 +324,19 @@ for participant in participants:
     num_samples = 0
     gt_files = sorted([f for f in files if f.startswith(f'groundtruth_{participant}_') and 'calibrated' in f and f.endswith('.npy')])
     pred_files = sorted([f for f in files if f.startswith(f'prediction_{participant}_') and 'calibrated' in f and f.endswith('.npy')])
+    
+    # Track errors for this participant
+    participant_errors = {
+        'AO': [], 'MC': [], 'IM': [], 'MA': [], 'RE': []
+    }
+    
     # breakpoint()
 
     # breakpoint()
     for gt_file, pred_file in zip(gt_files, pred_files):
+        # Extract session identifier from filename
+        session_id = gt_file.split('_')[-1].split('.')[0]  # Extract session identifier
+        
         gt = np.load(os.path.join(folder, gt_file))  # shape: (batch_size, time_length)
         pred = np.load(os.path.join(folder, pred_file))  # shape: (batch_size, time_length)
         
@@ -361,11 +390,31 @@ for participant in participants:
                 participant, signal_type, gt_seg, pred_seg, gt_AO, pred_AO, gt_MC, pred_MC, gt_IM, pred_IM, gt_MA, pred_MA, gt_RE, pred_RE)
             gt_AO, pred_AO, gt_MC, pred_MC, gt_IM, pred_IM, gt_MA, pred_MA, gt_RE, pred_RE = manual_gcg_spk(
                 participant, signal_type, gt_seg, pred_seg, gt_AO, pred_AO, gt_MC, pred_MC, gt_IM, pred_IM, gt_MA, pred_MA, gt_RE, pred_RE)
-            timing_errors_AO.append(abs(gt_AO - pred_AO))
-            timing_errors_MC.append(abs(gt_MC - pred_MC))
-            timing_errors_IM.append(abs(gt_IM - pred_IM))
-            timing_errors_MA.append(abs(gt_MA - pred_MA))
-            timing_errors_RE.append(abs(gt_RE - pred_RE))
+            
+            # Check if this subject/signal_type should be excluded from CDF
+            subject_name = participant.split('_')[0]  # Extract subject name from participant
+            should_exclude = False
+            if subject_name in EXCLUDE_FROM_CDF:
+                should_exclude = True
+            
+            # Only add to CDF data if not excluded
+            if not should_exclude:
+                timing_errors_AO.append(abs(gt_AO - pred_AO))
+                timing_errors_MC.append(abs(gt_MC - pred_MC))
+                timing_errors_IM.append(abs(gt_IM - pred_IM))
+                timing_errors_MA.append(abs(gt_MA - pred_MA))
+                timing_errors_RE.append(abs(gt_RE - pred_RE))
+                
+                # Track by session
+                for fiducial, error in [('AO', abs(gt_AO - pred_AO)), ('MC', abs(gt_MC - pred_MC)), 
+                                        ('IM', abs(gt_IM - pred_IM)), ('MA', abs(gt_MA - pred_MA)), 
+                                        ('RE', abs(gt_RE - pred_RE))]:
+                    if session_id not in timing_errors_by_session[fiducial]:
+                        timing_errors_by_session[fiducial][session_id] = []
+                    timing_errors_by_session[fiducial][session_id].append(error)
+                    
+                    # Track by participant
+                    participant_errors[fiducial].append(error)
 
             # Plot all segments in the batch with low alpha
             ax.plot(gt_seg, color='blue', alpha=0.7)
@@ -392,14 +441,103 @@ for participant in participants:
         plt.tight_layout()
         plt.savefig(f'{participant_eval_folder}/{os.path.basename(gt_file).split(".")[0]}.png')
         plt.close()
-    print(f'Total numbers of samples for {participant}: ', num_samples)
-    print(f'Plotted detailed fiducial points for {participant} and saved to {participant_eval_folder}')
+    
+    # Print statistics for this participant
+    print(f'\n{participant}:')
+    print(f'  Total samples: {num_samples}')
+    
+    # Convert to milliseconds and print per-participant statistics
+    for fiducial in [ 'MC', 'IM', 'AO','MA', 'RE']:
+        if len(participant_errors[fiducial]) > 0:
+            errors_ms = np.array(participant_errors[fiducial]) / 500 * 1000
+            median_ms = np.median(errors_ms)
+            percentile_95_ms = np.percentile(errors_ms, 95)
+            print(f'  {fiducial}: median={median_ms:.1f} ms, 95th={percentile_95_ms:.1f} ms')
+    
+    print(f'  Detailed fiducial points saved to {participant_eval_folder}')
+
+
+# Helper function to compute bootstrap confidence interval
+def bootstrap_ci(data, statistic_func=np.median, n_bootstrap=10000, ci=95):
+    """Compute bootstrap confidence interval for a given statistic."""
+    bootstrapped_stats = []
+    for _ in range(n_bootstrap):
+        sample = np.random.choice(data, size=len(data), replace=True)
+        bootstrapped_stats.append(statistic_func(sample))
+    lower = np.percentile(bootstrapped_stats, (100 - ci) / 2)
+    upper = np.percentile(bootstrapped_stats, 100 - (100 - ci) / 2)
+    return lower, upper
+
 # Convert to milliseconds
 timing_errors_AO = np.array(timing_errors_AO) / 500 * 1000
 timing_errors_MC = np.array(timing_errors_MC) / 500 * 1000
 timing_errors_IM = np.array(timing_errors_IM) / 500 * 1000
 timing_errors_MA = np.array(timing_errors_MA) / 500 * 1000
 timing_errors_RE = np.array(timing_errors_RE) / 500 * 1000
+
+# Convert session errors to milliseconds
+for fiducial in ['AO', 'MC', 'IM', 'MA', 'RE']:
+    for session_id in timing_errors_by_session[fiducial]:
+        timing_errors_by_session[fiducial][session_id] = np.array(timing_errors_by_session[fiducial][session_id]) / 500 * 1000
+
+# Print statistical analysis
+print("\n" + "="*80)
+print(f"STATISTICAL ANALYSIS FOR {signal_type.upper()} - {group}")
+print("="*80)
+
+for fiducial, errors in [('AO', timing_errors_AO), ('MC', timing_errors_MC), 
+                         ('IM', timing_errors_IM), ('MA', timing_errors_MA), 
+                         ('RE', timing_errors_RE)]:
+    median = np.median(errors)
+    lower_ci_median, upper_ci_median = bootstrap_ci(errors, statistic_func=np.median)
+    
+    percentile_95 = np.percentile(errors, 95)
+    lower_ci_95, upper_ci_95 = bootstrap_ci(errors, statistic_func=lambda x: np.percentile(x, 95))
+    
+    print(f"\n{fiducial}:")
+    print(f"  Median timing error: {median:.1f} ms (95% CI [{lower_ci_median:.1f}, {upper_ci_median:.1f}])")
+    print(f"  95th percentile timing error: {percentile_95:.1f} ms (95% CI [{lower_ci_95:.1f}, {upper_ci_95:.1f}])")
+    
+    # Perform Wilcoxon test across sessions if there are multiple sessions
+    sessions = list(timing_errors_by_session[fiducial].keys())
+    if len(sessions) >= 2:
+        # For multiple sessions, compare first session with each other session
+        session1_data = timing_errors_by_session[fiducial][sessions[0]]
+        
+        for i, session2 in enumerate(sessions[1:], 1):
+            session2_data = timing_errors_by_session[fiducial][session2]
+            
+            # Test for median differences
+            if len(session1_data) == len(session2_data):
+                # Wilcoxon signed-rank test (paired)
+                statistic_median, p_value_median = stats.wilcoxon(session1_data, session2_data)
+                test_name = "Wilcoxon signed-rank"
+            else:
+                # Mann-Whitney U test (unpaired)
+                statistic_median, p_value_median = stats.mannwhitneyu(session1_data, session2_data)
+                test_name = "Mann-Whitney U"
+            
+            print(f"  {test_name} test for median ({sessions[0]} vs {session2}): W = {statistic_median:.0f}, p = {p_value_median:.3f}")
+            
+            # Test for 95th percentile differences using the same method
+            # Use the same test as for median
+            if len(session1_data) == len(session2_data):
+                # Wilcoxon signed-rank test (paired)
+                statistic_95, p_value_95 = stats.wilcoxon(session1_data, session2_data)
+            else:
+                # Mann-Whitney U test (unpaired)
+                statistic_95, p_value_95 = stats.mannwhitneyu(session1_data, session2_data)
+            
+            # Calculate 95th percentiles for reporting
+            p95_session1 = np.percentile(session1_data, 95)
+            p95_session2 = np.percentile(session2_data, 95)
+            observed_diff = p95_session1 - p95_session2
+            
+            print(f"  {test_name} test for 95th percentile ({sessions[0]} vs {session2}): W = {statistic_95:.0f}, p = {p_value_95:.3f}, diff = {observed_diff:.1f} ms")
+    else:
+        print(f"  Only {len(sessions)} session(s) found, skipping cross-session comparison")
+
+print("="*80 + "\n")
 
 # Calculate percentage errors (heart beat cycle = 800ms)
 cycle_length_ms = 800
