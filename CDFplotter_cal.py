@@ -33,7 +33,7 @@ files = os.listdir(folder)
 
 # Get participant names by parsing groundtruth files
 # participants = [f.split('_')[1] for f in files if f.startswith('groundtruth') and f.endswith('.npy')]
-subjects = ['art', 'bert', 'caroline', 'daniel', 'david', 'duc', 'jiangyifei', 'lauraine', 'lydia', 'nicholas', 'paul', 'qiushi', 'shivam', 'xiwen', 'yibo', 'yiwen', 'yuxing', 'zhaofeng', 'chris', 'eric', 'siqi']
+subjects = ['art', 'bert', 'caroline', 'david', 'daniel', 'duc', 'jiangyifei', 'lauraine', 'lydia', 'nicholas', 'paul', 'qiushi', 'shivam', 'xiwen', 'yibo', 'yiwen', 'yuxing',  'chris']
 participants = [f"{subject}_{group}" for subject in subjects]
 # participants = ['WYF', 'LHB', 'KUANG', 'ZXYX', 'SYW', 'ZYW', 'YPQ']
 # participants = ['LHB']

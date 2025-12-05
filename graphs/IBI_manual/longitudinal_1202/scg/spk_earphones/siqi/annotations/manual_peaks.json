@@ -1,0 +1,658 @@
+{
+  "groundtruth_2_35_0": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_1": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_2": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_3": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_4": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_5": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_6": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_7": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_8": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_15": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  },
+  "groundtruth_2_35_9": {
+    "segment_0": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_1": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_2": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_3": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_4": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_5": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_6": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_7": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_8": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_9": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_10": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_11": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_12": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_13": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    },
+    "segment_14": {
+      "gt_peaks": [],
+      "pred_peaks": []
+    }
+  }
+}

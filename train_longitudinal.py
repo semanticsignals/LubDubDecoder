@@ -311,10 +311,10 @@ if __name__ == "__main__":
     parser.add_argument('--num_epochs', type=int, default=40, help='Number of epochs for training')
     parser.add_argument('--cycle_num', type=int, default=60, help='Number of cycles for segmentation')
     parser.add_argument('--k_folds', type=int, default=5, help='Number of folds for cross-validation')
-    parser.add_argument('--signal_type', type=str, default='gcg', help='Type of signal to process (e.g., scg, gcg)')
+    parser.add_argument('--signal_type', type=str, default='scg', help='Type of signal to process (e.g., scg, gcg)')
     parser.add_argument('--groups', nargs='+', default=['spk_earphones'], help='List of groups to process')
     parser.add_argument('--identifiers', nargs='+', default=['siqi'], help='List of identifiers with longitudinal data')
-    parser.add_argument('--mode', type=str, default='longitudinal_1202', help='Mode of operation: "longitudinal" or "exercise"')
+    parser.add_argument('--mode', type=str, default='lying', help='Mode of operation: "longitudinal" or "exercise"')
     args = parser.parse_args()
 
     data_folder = args.data_folder
@@ -402,7 +402,7 @@ if __name__ == "__main__":
         
         # Create a custom dataset class or modify groups to load 1-week data
         # We'll create the groups with '1week' suffix
-        eval_groups = [g + '_1202' for g in groups]
+        eval_groups = [g + '_lying' for g in groups]
 
         if mode == 'exercise':  # exercise mode
             # Evaluate on exercise data after 1 week
@@ -521,16 +521,16 @@ if __name__ == "__main__":
                     print(f"\nEvaluating on 1-week data...")
                     
                     # OLD EVALUATION (commented out - uses traditional metrics)
-                    # eval_loss, avg_sim, avg_soi, avg_cos, med_sim, med_soi, med_cos = evaluate_model(
-                    #     model, eval_dataloader, criterion, device, eval_save_folder, 
-                    #     epoch=epoch + 1, subject=identifier, fold=fold, phase=mode
-                    # )
+                    eval_loss, avg_sim, avg_soi, avg_cos, med_sim, med_soi, med_cos = evaluate_model(
+                        model, eval_dataloader, criterion, device, eval_save_folder, 
+                        epoch=epoch + 1, subject=identifier, fold=fold, phase=mode
+                    )
                     
                     # NEW EVALUATION (offset-robust metrics)
-                    eval_loss, avg_cross_corr, avg_envelope_corr, avg_ssim, med_cross_corr, med_envelope_corr, med_ssim, all_metrics = evaluate_model_with_offset_robust_metrics(
-                        model, eval_dataloader, criterion, device, eval_save_folder, 
-                        epoch=epoch + 1, subject=identifier, fold=fold, phase=mode, fs=target_fs
-                    )
+                    # eval_loss, avg_cross_corr, avg_envelope_corr, avg_ssim, med_cross_corr, med_envelope_corr, med_ssim, all_metrics = evaluate_model_with_offset_robust_metrics(
+                    #     model, eval_dataloader, criterion, device, eval_save_folder, 
+                    #     epoch=epoch + 1, subject=identifier, fold=fold, phase=mode, fs=target_fs
+                    # )
                     
                     # Step the scheduler
                     model_scheduler.step(eval_loss)
@@ -551,17 +551,17 @@ if __name__ == "__main__":
                     # crossfold_cos[str(fold+1)][str(epoch+1)]['med'] = med_cos
                     
                     # NEW CODE - offset-robust metrics
-                    crossfold_sim[str(fold+1)][str(epoch+1)]['avg'] = avg_cross_corr
-                    crossfold_sim[str(fold+1)][str(epoch+1)]['med'] = med_cross_corr
-                    crossfold_soi[str(fold+1)][str(epoch+1)]['avg'] = avg_envelope_corr
-                    crossfold_soi[str(fold+1)][str(epoch+1)]['med'] = med_envelope_corr
-                    crossfold_cos[str(fold+1)][str(epoch+1)]['avg'] = avg_ssim
-                    crossfold_cos[str(fold+1)][str(epoch+1)]['med'] = med_ssim
+                    crossfold_sim[str(fold+1)][str(epoch+1)]['avg'] = avg_sim
+                    crossfold_sim[str(fold+1)][str(epoch+1)]['med'] = med_sim
+                    crossfold_soi[str(fold+1)][str(epoch+1)]['avg'] = avg_soi
+                    crossfold_soi[str(fold+1)][str(epoch+1)]['med'] = med_soi
+                    crossfold_cos[str(fold+1)][str(epoch+1)]['avg'] = avg_cos
+                    crossfold_cos[str(fold+1)][str(epoch+1)]['med'] = med_cos
                     
                     # Check if this is the best epoch
                     # OLD: current_sum = float(avg_sim) + float(avg_soi)
                     # NEW: Using cross_corr + envelope_corr (both range 0-1, higher is better)
-                    current_sum = float(avg_cross_corr) + float(avg_envelope_corr)
+                    current_sum = float(avg_sim) + float(avg_soi)
                     epoch_eval = epoch + 1
                     prefixes_current = [f"input_{fold+1}_{epoch_eval}_", f"groundtruth_{fold+1}_{epoch_eval}_", f"prediction_{fold+1}_{epoch_eval}_"]
                     graph_prefix_current = f"comparison_{fold+1}_epoch_{epoch_eval}_"

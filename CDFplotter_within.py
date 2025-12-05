@@ -25,7 +25,7 @@ detail_save_folder = "graphs/CDF/fiducial"
 os.makedirs(save_folder, exist_ok=True)
 os.makedirs(detail_save_folder, exist_ok=True)
 
-signal_types = ['gcg']
+signal_types = ['scg']
 devices = ['spk_earphones']
 
 def manual_scg_spk(user_folder, signal_type, device, gt_seg, pred_seg, gt_AO, pred_AO, gt_MC, pred_MC, gt_IM, pred_IM, gt_MA, pred_MA, gt_RE, pred_RE):

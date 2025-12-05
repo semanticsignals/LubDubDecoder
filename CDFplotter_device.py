@@ -3,6 +3,7 @@ import os
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.signal import find_peaks, argrelextrema
+from scipy import stats
 
 # Output folder for CDF plots
 save_folder = "graphs/CDF/device"
@@ -15,6 +16,9 @@ signal_type = 'scg'
 identifiers = ['yuxing', 'jiangyifei', 'xiwen']
 parent_folder = f'eval/device/{signal_type}'
 devices = ['mic_wired', 'mic_wireless', 'spk_headphones', 'spk_bone_conduction']
+
+# Per-device timing errors collector
+timing_errors_by_device = {d: {'AO': [], 'MC': [], 'IM': [], 'MA': [], 'RE': []} for d in devices}
 
 def RE_search(signal, start_idx, end_idx):
     search = signal[start_idx:end_idx]
@@ -164,12 +168,26 @@ for identifier in identifiers:
                 if i == 0:  # Only show legend for first subplot
                     ax.legend(fontsize=6)
                 
-                # Timing errors
-                timing_errors_AO.append(abs(gt_AO - pred_AO))
-                timing_errors_MC.append(abs(gt_MC - pred_MC))
-                timing_errors_IM.append(abs(gt_IM - pred_IM))
-                timing_errors_MA.append(abs(gt_MA - pred_MA))
-                timing_errors_RE.append(abs(gt_RE - pred_RE))
+                # Timing errors (sample units)
+                err_AO = abs(gt_AO - pred_AO)
+                err_MC = abs(gt_MC - pred_MC)
+                err_IM = abs(gt_IM - pred_IM)
+                err_MA = abs(gt_MA - pred_MA)
+                err_RE = abs(gt_RE - pred_RE)
+
+                timing_errors_AO.append(err_AO)
+                timing_errors_MC.append(err_MC)
+                timing_errors_IM.append(err_IM)
+                timing_errors_MA.append(err_MA)
+                timing_errors_RE.append(err_RE)
+
+                # also collect per-device (for significance testing)
+                if device in timing_errors_by_device:
+                    timing_errors_by_device[device]['AO'].append(err_AO)
+                    timing_errors_by_device[device]['MC'].append(err_MC)
+                    timing_errors_by_device[device]['IM'].append(err_IM)
+                    timing_errors_by_device[device]['MA'].append(err_MA)
+                    timing_errors_by_device[device]['RE'].append(err_RE)
             
             # Save the figure for this batch
             name = os.path.basename(gt_file).split(".")[0]
@@ -195,6 +213,99 @@ percentage_errors_MC = (timing_errors_MC / cycle_length_ms) * 100
 percentage_errors_IM = (timing_errors_IM / cycle_length_ms) * 100
 percentage_errors_MA = (timing_errors_MA / cycle_length_ms) * 100
 percentage_errors_RE = (timing_errors_RE / cycle_length_ms) * 100
+
+
+# --- Statistical summaries (bootstrap 95% CI) and significance tests across devices ---
+def bootstrap_ci(data, statistic_func=np.median, n_bootstrap=10000, ci=95):
+    """Compute bootstrap CI for a statistic (returns lower, upper).
+    If data is empty, returns (np.nan, np.nan).
+    """
+    data = np.array(data)
+    if data.size == 0:
+        return (np.nan, np.nan)
+    rng = np.random.default_rng()
+    stats_boot = []
+    for _ in range(n_bootstrap):
+        sample = rng.choice(data, size=data.size, replace=True)
+        stats_boot.append(statistic_func(sample))
+    lower = np.percentile(stats_boot, (100 - ci) / 2)
+    upper = np.percentile(stats_boot, 100 - (100 - ci) / 2)
+    return lower, upper
+
+
+all_errors = {
+    'AO': timing_errors_AO,
+    'MC': timing_errors_MC,
+    'IM': timing_errors_IM,
+    'MA': timing_errors_MA,
+    'RE': timing_errors_RE,
+}
+
+print('\nSTATISTICAL SUMMARY (device aggregate)')
+for fid, arr in all_errors.items():
+    arr_clean = arr[~np.isnan(arr)] if isinstance(arr, np.ndarray) else np.array(arr)
+    if arr_clean.size == 0:
+        print(f"{fid}: no samples")
+        continue
+    median = np.median(arr_clean)
+    median_lo, median_hi = bootstrap_ci(arr_clean, np.median)
+    p95 = np.percentile(arr_clean, 95)
+    p95_lo, p95_hi = bootstrap_ci(arr_clean, lambda x: np.percentile(x, 95))
+    print(f"{fid}: median={median:.1f} ms (95% CI [{median_lo:.1f}, {median_hi:.1f}]) | 95th={p95:.1f} ms (95% CI [{p95_lo:.1f}, {p95_hi:.1f}])")
+
+
+# Pairwise significance tests across devices
+# Use Wilcoxon signed-rank (paired) if same number of samples, else Mann-Whitney U (unpaired)
+print('\nPAIRWISE SIGNIFICANCE TESTS BETWEEN DEVICES')
+device_list = list(timing_errors_by_device.keys())
+for fid in ['AO', 'MC', 'IM', 'MA', 'RE']:
+    print(f"\nFiducial: {fid}")
+    for i in range(len(device_list)):
+        for j in range(i+1, len(device_list)):
+            d1 = device_list[i]
+            d2 = device_list[j]
+            a = np.array(timing_errors_by_device[d1][fid]) / 500 * 1000  # to ms
+            b = np.array(timing_errors_by_device[d2][fid]) / 500 * 1000
+            if a.size == 0 or b.size == 0:
+                print(f"  {d1} vs {d2}: insufficient samples")
+                continue
+            
+            # Use paired test if same sample count (same segments measured by different devices)
+            # Otherwise use unpaired test
+            try:
+                if a.size == b.size:
+                    # Wilcoxon signed-rank test (paired) - comparing same segments across devices
+                    stat, p = stats.wilcoxon(a, b)
+                    test_name = "Wilcoxon"
+                else:
+                    # Mann-Whitney U test (unpaired) - different segments
+                    stat, p = stats.mannwhitneyu(a, b, alternative='two-sided')
+                    test_name = "Mann-Whitney"
+            except Exception as e:
+                print(f"  {d1} vs {d2}: test error: {e}")
+                continue
+            
+            # significance mark
+            sig = 'ns'
+            if p == 0.0:
+                # extremely small p-value (underflow to 0) -> mark as highly significant
+                sig = '***'
+            else:
+                if p < 0.001:
+                    sig = '***'
+                elif p < 0.01:
+                    sig = '**'
+                elif p < 0.05:
+                    sig = '*'
+
+            # format p-value in scientific notation; if p is exactly 0, show as '<1e-300'
+            if p == 0.0:
+                p_str = '<1e-300'
+            else:
+                p_str = f"{p:.3f}"
+
+            print(f"  {test_name}: {d1} vs {d2}: p={p_str} {sig} (n={a.size},{b.size})")
+
 
 # Plot CDFs
 fig, ax1 = plt.subplots(figsize=(7,5))

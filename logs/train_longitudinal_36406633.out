@@ -1,0 +1,553 @@
+DEVICE: cuda
+
+================================================================================
+Processing subject: seungjoo
+Mode: longitudinal
+================================================================================
+
+Save path: /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones
+
+Loading baseline (training) dataset...
+
+Processing seungjoo spk_earphones (chunk-based, inter-beat learning)...
+Target fs: 500, Chunk duration: 3.0s
+In-ear has 2 channels, taking RIGHT channel.
+Valid signal length: 110740 samples, 221.48 seconds
+Extracted 146 chunks with sliding window (stride=1.5s)
+Processed seungjoo_spk_earphones: 730 augmented chunks (with BPM stretching)
+
+Total dataset size: 730 samples
+Loading 1-week (evaluation) dataset...
+
+Processing seungjoo spk_earphones_1week (chunk-based, inter-beat learning)...
+Target fs: 500, Chunk duration: 3.0s
+In-ear has 2 channels, taking RIGHT channel.
+Valid signal length: 120005 samples, 240.01 seconds
+Extracted 159 chunks with sliding window (stride=1.5s)
+Processed seungjoo_spk_earphones_1week: 159 augmented chunks (with BPM stretching)
+
+Total dataset size: 159 samples
+Training samples: 730
+1-week evaluation samples: 159
+
+============================================================
+Starting Fold 1/5
+============================================================
+
+Fold 1, Epoch [1/40], Training Loss: 0.5591
+Fold 1, Epoch [2/40], Training Loss: 0.3237
+Fold 1, Epoch [3/40], Training Loss: 0.2660
+Fold 1, Epoch [4/40], Training Loss: 0.2337
+Fold 1, Epoch [5/40], Training Loss: 0.2128
+Fold 1, Epoch [6/40], Training Loss: 0.2001
+Fold 1, Epoch [7/40], Training Loss: 0.1824
+Fold 1, Epoch [8/40], Training Loss: 0.1729
+Fold 1, Epoch [9/40], Training Loss: 0.1667
+Fold 1, Epoch [10/40], Training Loss: 0.1572
+Fold 1, Epoch [11/40], Training Loss: 0.1510
+Fold 1, Epoch [12/40], Training Loss: 0.1451
+Fold 1, Epoch [13/40], Training Loss: 0.1378
+Fold 1, Epoch [14/40], Training Loss: 0.1332
+Fold 1, Epoch [15/40], Training Loss: 0.1274
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0387, Median Similarity Score: 0.0420
+Average Spectral Overlap Index (SOI): 0.8206, Median SOI: 0.8172
+Average Cosine Similarity: 0.0387, Median Cosine Similarity: 0.0422
+Evaluation Loss: 1.6993
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_15_batch_0.png
+New best (fold 1, epoch 15) with cross_corr+envelope_corr = 0.8593 -> keeping files and removing previous ones
+Best model saved at fold 1, epoch 15
+
+Fold 1, Epoch [16/40], Training Loss: 0.1231
+Fold 1, Epoch [17/40], Training Loss: 0.1166
+Fold 1, Epoch [18/40], Training Loss: 0.1150
+Fold 1, Epoch [19/40], Training Loss: 0.1083
+Fold 1, Epoch [20/40], Training Loss: 0.1046
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0650, Median Similarity Score: 0.0653
+Average Spectral Overlap Index (SOI): 0.8353, Median SOI: 0.8331
+Average Cosine Similarity: 0.0650, Median Cosine Similarity: 0.0654
+Evaluation Loss: 1.6535
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_20_batch_0.png
+New best (fold 1, epoch 20) with cross_corr+envelope_corr = 0.9003 -> keeping files and removing previous ones
+Best model saved at fold 1, epoch 20
+
+Fold 1, Epoch [21/40], Training Loss: 0.1017
+Fold 1, Epoch [22/40], Training Loss: 0.0961
+Fold 1, Epoch [23/40], Training Loss: 0.0929
+Fold 1, Epoch [24/40], Training Loss: 0.0912
+Fold 1, Epoch [25/40], Training Loss: 0.0880
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0557, Median Similarity Score: 0.0545
+Average Spectral Overlap Index (SOI): 0.7015, Median SOI: 0.6984
+Average Cosine Similarity: 0.0556, Median Cosine Similarity: 0.0548
+Evaluation Loss: 1.5513
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_25_batch_0.png
+Not better than best 0.9003, removing files for fold 1 epoch 25
+
+Fold 1, Epoch [26/40], Training Loss: 0.0851
+Fold 1, Epoch [27/40], Training Loss: 0.0806
+Fold 1, Epoch [28/40], Training Loss: 0.0781
+Fold 1, Epoch [29/40], Training Loss: 0.0769
+Fold 1, Epoch [30/40], Training Loss: 0.0750
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0665, Median Similarity Score: 0.0680
+Average Spectral Overlap Index (SOI): 0.7514, Median SOI: 0.7486
+Average Cosine Similarity: 0.0665, Median Cosine Similarity: 0.0679
+Evaluation Loss: 1.6032
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_30_batch_0.png
+Not better than best 0.9003, removing files for fold 1 epoch 30
+
+Fold 1, Epoch [31/40], Training Loss: 0.0720
+Fold 1, Epoch [32/40], Training Loss: 0.0693
+Fold 1, Epoch [33/40], Training Loss: 0.0661
+Fold 1, Epoch [34/40], Training Loss: 0.0633
+Fold 1, Epoch [35/40], Training Loss: 0.0628
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0693, Median Similarity Score: 0.0696
+Average Spectral Overlap Index (SOI): 0.7346, Median SOI: 0.7316
+Average Cosine Similarity: 0.0693, Median Cosine Similarity: 0.0697
+Evaluation Loss: 1.5882
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_35_batch_0.png
+Not better than best 0.9003, removing files for fold 1 epoch 35
+
+Fold 1, Epoch [36/40], Training Loss: 0.0605
+Fold 1, Epoch [37/40], Training Loss: 0.0600
+Fold 1, Epoch [38/40], Training Loss: 0.0589
+Fold 1, Epoch [39/40], Training Loss: 0.0552
+Fold 1, Epoch [40/40], Training Loss: 0.0545
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0757, Median Similarity Score: 0.0786
+Average Spectral Overlap Index (SOI): 0.7289, Median SOI: 0.7251
+Average Cosine Similarity: 0.0757, Median Cosine Similarity: 0.0786
+Evaluation Loss: 1.5636
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_1_epoch_40_batch_0.png
+Not better than best 0.9003, removing files for fold 1 epoch 40
+
+
+============================================================
+Starting Fold 2/5
+============================================================
+
+Fold 2, Epoch [1/40], Training Loss: 0.4883
+Fold 2, Epoch [2/40], Training Loss: 0.3018
+Fold 2, Epoch [3/40], Training Loss: 0.2448
+Fold 2, Epoch [4/40], Training Loss: 0.2213
+Fold 2, Epoch [5/40], Training Loss: 0.2008
+Fold 2, Epoch [6/40], Training Loss: 0.1944
+Fold 2, Epoch [7/40], Training Loss: 0.1802
+Fold 2, Epoch [8/40], Training Loss: 0.1698
+Fold 2, Epoch [9/40], Training Loss: 0.1598
+Fold 2, Epoch [10/40], Training Loss: 0.1530
+Fold 2, Epoch [11/40], Training Loss: 0.1452
+Fold 2, Epoch [12/40], Training Loss: 0.1401
+Fold 2, Epoch [13/40], Training Loss: 0.1335
+Fold 2, Epoch [14/40], Training Loss: 0.1296
+Fold 2, Epoch [15/40], Training Loss: 0.1234
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0479, Median Similarity Score: 0.0516
+Average Spectral Overlap Index (SOI): 0.7955, Median SOI: 0.7934
+Average Cosine Similarity: 0.0479, Median Cosine Similarity: 0.0516
+Evaluation Loss: 1.6870
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_15_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 15
+
+Fold 2, Epoch [16/40], Training Loss: 0.1201
+Fold 2, Epoch [17/40], Training Loss: 0.1152
+Fold 2, Epoch [18/40], Training Loss: 0.1102
+Fold 2, Epoch [19/40], Training Loss: 0.1058
+Fold 2, Epoch [20/40], Training Loss: 0.1034
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0324, Median Similarity Score: 0.0346
+Average Spectral Overlap Index (SOI): 0.7551, Median SOI: 0.7553
+Average Cosine Similarity: 0.0324, Median Cosine Similarity: 0.0344
+Evaluation Loss: 1.6924
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_20_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 20
+
+Fold 2, Epoch [21/40], Training Loss: 0.0983
+Fold 2, Epoch [22/40], Training Loss: 0.0949
+Fold 2, Epoch [23/40], Training Loss: 0.0915
+Fold 2, Epoch [24/40], Training Loss: 0.0891
+Fold 2, Epoch [25/40], Training Loss: 0.0844
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0972, Median Similarity Score: 0.0976
+Average Spectral Overlap Index (SOI): 0.7690, Median SOI: 0.7608
+Average Cosine Similarity: 0.0972, Median Cosine Similarity: 0.0977
+Evaluation Loss: 1.5565
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_25_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 25
+
+Fold 2, Epoch [26/40], Training Loss: 0.0826
+Fold 2, Epoch [27/40], Training Loss: 0.0788
+Fold 2, Epoch [28/40], Training Loss: 0.0761
+Fold 2, Epoch [29/40], Training Loss: 0.0749
+Fold 2, Epoch [30/40], Training Loss: 0.0723
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0860, Median Similarity Score: 0.0883
+Average Spectral Overlap Index (SOI): 0.7170, Median SOI: 0.7094
+Average Cosine Similarity: 0.0859, Median Cosine Similarity: 0.0885
+Evaluation Loss: 1.5395
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_30_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 30
+
+Fold 2, Epoch [31/40], Training Loss: 0.0697
+Fold 2, Epoch [32/40], Training Loss: 0.0672
+Fold 2, Epoch [33/40], Training Loss: 0.0649
+Fold 2, Epoch [34/40], Training Loss: 0.0634
+Fold 2, Epoch [35/40], Training Loss: 0.0606
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0557, Median Similarity Score: 0.0524
+Average Spectral Overlap Index (SOI): 0.7042, Median SOI: 0.6985
+Average Cosine Similarity: 0.0557, Median Cosine Similarity: 0.0531
+Evaluation Loss: 1.6130
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_35_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 35
+
+Fold 2, Epoch [36/40], Training Loss: 0.0594
+Fold 2, Epoch [37/40], Training Loss: 0.0579
+Fold 2, Epoch [38/40], Training Loss: 0.0562
+Fold 2, Epoch [39/40], Training Loss: 0.0556
+Fold 2, Epoch [40/40], Training Loss: 0.0534
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0640, Median Similarity Score: 0.0663
+Average Spectral Overlap Index (SOI): 0.7110, Median SOI: 0.7017
+Average Cosine Similarity: 0.0640, Median Cosine Similarity: 0.0663
+Evaluation Loss: 1.5658
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_2_epoch_40_batch_0.png
+Not better than best 0.9003, removing files for fold 2 epoch 40
+
+
+============================================================
+Starting Fold 3/5
+============================================================
+
+Fold 3, Epoch [1/40], Training Loss: 0.5190
+Fold 3, Epoch [2/40], Training Loss: 0.3066
+Fold 3, Epoch [3/40], Training Loss: 0.2526
+Fold 3, Epoch [4/40], Training Loss: 0.2210
+Fold 3, Epoch [5/40], Training Loss: 0.2024
+Fold 3, Epoch [6/40], Training Loss: 0.1905
+Fold 3, Epoch [7/40], Training Loss: 0.1783
+Fold 3, Epoch [8/40], Training Loss: 0.1728
+Fold 3, Epoch [9/40], Training Loss: 0.1639
+Fold 3, Epoch [10/40], Training Loss: 0.1514
+Fold 3, Epoch [11/40], Training Loss: 0.1476
+Fold 3, Epoch [12/40], Training Loss: 0.1387
+Fold 3, Epoch [13/40], Training Loss: 0.1323
+Fold 3, Epoch [14/40], Training Loss: 0.1282
+Fold 3, Epoch [15/40], Training Loss: 0.1230
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0635, Median Similarity Score: 0.0660
+Average Spectral Overlap Index (SOI): 0.7264, Median SOI: 0.7207
+Average Cosine Similarity: 0.0635, Median Cosine Similarity: 0.0660
+Evaluation Loss: 1.6046
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_15_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 15
+
+Fold 3, Epoch [16/40], Training Loss: 0.1188
+Fold 3, Epoch [17/40], Training Loss: 0.1143
+Fold 3, Epoch [18/40], Training Loss: 0.1097
+Fold 3, Epoch [19/40], Training Loss: 0.1052
+Fold 3, Epoch [20/40], Training Loss: 0.1011
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0721, Median Similarity Score: 0.0721
+Average Spectral Overlap Index (SOI): 0.7227, Median SOI: 0.7141
+Average Cosine Similarity: 0.0721, Median Cosine Similarity: 0.0721
+Evaluation Loss: 1.6093
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_20_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 20
+
+Fold 3, Epoch [21/40], Training Loss: 0.0967
+Fold 3, Epoch [22/40], Training Loss: 0.0923
+Fold 3, Epoch [23/40], Training Loss: 0.0908
+Fold 3, Epoch [24/40], Training Loss: 0.0865
+Fold 3, Epoch [25/40], Training Loss: 0.0847
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0584, Median Similarity Score: 0.0613
+Average Spectral Overlap Index (SOI): 0.7551, Median SOI: 0.7494
+Average Cosine Similarity: 0.0584, Median Cosine Similarity: 0.0615
+Evaluation Loss: 1.6594
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_25_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 25
+
+Fold 3, Epoch [26/40], Training Loss: 0.0803
+Fold 3, Epoch [27/40], Training Loss: 0.0782
+Fold 3, Epoch [28/40], Training Loss: 0.0764
+Fold 3, Epoch [29/40], Training Loss: 0.0727
+Fold 3, Epoch [30/40], Training Loss: 0.0700
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0621, Median Similarity Score: 0.0627
+Average Spectral Overlap Index (SOI): 0.6715, Median SOI: 0.6603
+Average Cosine Similarity: 0.0621, Median Cosine Similarity: 0.0629
+Evaluation Loss: 1.5350
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_30_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 30
+
+Fold 3, Epoch [31/40], Training Loss: 0.0690
+Fold 3, Epoch [32/40], Training Loss: 0.0654
+Fold 3, Epoch [33/40], Training Loss: 0.0632
+Fold 3, Epoch [34/40], Training Loss: 0.0619
+Fold 3, Epoch [35/40], Training Loss: 0.0595
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0872, Median Similarity Score: 0.0892
+Average Spectral Overlap Index (SOI): 0.7423, Median SOI: 0.7361
+Average Cosine Similarity: 0.0871, Median Cosine Similarity: 0.0886
+Evaluation Loss: 1.5722
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_35_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 35
+
+Fold 3, Epoch [36/40], Training Loss: 0.0596
+Fold 3, Epoch [37/40], Training Loss: 0.0586
+Fold 3, Epoch [38/40], Training Loss: 0.0547
+Fold 3, Epoch [39/40], Training Loss: 0.0541
+Fold 3, Epoch [40/40], Training Loss: 0.0527
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0367, Median Similarity Score: 0.0315
+Average Spectral Overlap Index (SOI): 0.7506, Median SOI: 0.7427
+Average Cosine Similarity: 0.0367, Median Cosine Similarity: 0.0314
+Evaluation Loss: 1.6744
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_3_epoch_40_batch_0.png
+Not better than best 0.9003, removing files for fold 3 epoch 40
+
+
+============================================================
+Starting Fold 4/5
+============================================================
+
+Fold 4, Epoch [1/40], Training Loss: 0.4909
+Fold 4, Epoch [2/40], Training Loss: 0.2976
+Fold 4, Epoch [3/40], Training Loss: 0.2568
+Fold 4, Epoch [4/40], Training Loss: 0.2292
+Fold 4, Epoch [5/40], Training Loss: 0.2076
+Fold 4, Epoch [6/40], Training Loss: 0.1905
+Fold 4, Epoch [7/40], Training Loss: 0.1807
+Fold 4, Epoch [8/40], Training Loss: 0.1732
+Fold 4, Epoch [9/40], Training Loss: 0.1654
+Fold 4, Epoch [10/40], Training Loss: 0.1564
+Fold 4, Epoch [11/40], Training Loss: 0.1499
+Fold 4, Epoch [12/40], Training Loss: 0.1423
+Fold 4, Epoch [13/40], Training Loss: 0.1378
+Fold 4, Epoch [14/40], Training Loss: 0.1336
+Fold 4, Epoch [15/40], Training Loss: 0.1258
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0654, Median Similarity Score: 0.0703
+Average Spectral Overlap Index (SOI): 0.8387, Median SOI: 0.8387
+Average Cosine Similarity: 0.0654, Median Cosine Similarity: 0.0702
+Evaluation Loss: 1.6918
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_15_batch_0.png
+New best (fold 4, epoch 15) with cross_corr+envelope_corr = 0.9041 -> keeping files and removing previous ones
+Best model saved at fold 4, epoch 15
+
+Fold 4, Epoch [16/40], Training Loss: 0.1203
+Fold 4, Epoch [17/40], Training Loss: 0.1163
+Fold 4, Epoch [18/40], Training Loss: 0.1112
+Fold 4, Epoch [19/40], Training Loss: 0.1072
+Fold 4, Epoch [20/40], Training Loss: 0.1064
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0661, Median Similarity Score: 0.0676
+Average Spectral Overlap Index (SOI): 0.7691, Median SOI: 0.7695
+Average Cosine Similarity: 0.0661, Median Cosine Similarity: 0.0676
+Evaluation Loss: 1.6416
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_20_batch_0.png
+Not better than best 0.9041, removing files for fold 4 epoch 20
+
+Fold 4, Epoch [21/40], Training Loss: 0.1002
+Fold 4, Epoch [22/40], Training Loss: 0.0949
+Fold 4, Epoch [23/40], Training Loss: 0.0923
+Fold 4, Epoch [24/40], Training Loss: 0.0886
+Fold 4, Epoch [25/40], Training Loss: 0.0855
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0506, Median Similarity Score: 0.0520
+Average Spectral Overlap Index (SOI): 0.6628, Median SOI: 0.6564
+Average Cosine Similarity: 0.0506, Median Cosine Similarity: 0.0519
+Evaluation Loss: 1.5918
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_25_batch_0.png
+Not better than best 0.9041, removing files for fold 4 epoch 25
+
+Fold 4, Epoch [26/40], Training Loss: 0.0835
+Fold 4, Epoch [27/40], Training Loss: 0.0861
+Fold 4, Epoch [28/40], Training Loss: 0.0809
+Fold 4, Epoch [29/40], Training Loss: 0.0749
+Fold 4, Epoch [30/40], Training Loss: 0.0719
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0753, Median Similarity Score: 0.0766
+Average Spectral Overlap Index (SOI): 0.6208, Median SOI: 0.6192
+Average Cosine Similarity: 0.0753, Median Cosine Similarity: 0.0769
+Evaluation Loss: 1.4759
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_30_batch_0.png
+Not better than best 0.9041, removing files for fold 4 epoch 30
+
+Fold 4, Epoch [31/40], Training Loss: 0.0705
+Fold 4, Epoch [32/40], Training Loss: 0.0688
+Fold 4, Epoch [33/40], Training Loss: 0.0667
+Fold 4, Epoch [34/40], Training Loss: 0.0644
+Fold 4, Epoch [35/40], Training Loss: 0.0620
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0342, Median Similarity Score: 0.0382
+Average Spectral Overlap Index (SOI): 0.6282, Median SOI: 0.6169
+Average Cosine Similarity: 0.0342, Median Cosine Similarity: 0.0382
+Evaluation Loss: 1.5567
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_35_batch_0.png
+Not better than best 0.9041, removing files for fold 4 epoch 35
+
+Fold 4, Epoch [36/40], Training Loss: 0.0608
+Fold 4, Epoch [37/40], Training Loss: 0.0616
+Fold 4, Epoch [38/40], Training Loss: 0.0580
+Fold 4, Epoch [39/40], Training Loss: 0.0556
+Fold 4, Epoch [40/40], Training Loss: 0.0544
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0387, Median Similarity Score: 0.0473
+Average Spectral Overlap Index (SOI): 0.6396, Median SOI: 0.6304
+Average Cosine Similarity: 0.0387, Median Cosine Similarity: 0.0473
+Evaluation Loss: 1.5825
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_4_epoch_40_batch_0.png
+Not better than best 0.9041, removing files for fold 4 epoch 40
+
+
+============================================================
+Starting Fold 5/5
+============================================================
+
+Fold 5, Epoch [1/40], Training Loss: 0.5134
+Fold 5, Epoch [2/40], Training Loss: 0.3098
+Fold 5, Epoch [3/40], Training Loss: 0.2534
+Fold 5, Epoch [4/40], Training Loss: 0.2231
+Fold 5, Epoch [5/40], Training Loss: 0.2093
+Fold 5, Epoch [6/40], Training Loss: 0.1944
+Fold 5, Epoch [7/40], Training Loss: 0.1810
+Fold 5, Epoch [8/40], Training Loss: 0.1714
+Fold 5, Epoch [9/40], Training Loss: 0.1610
+Fold 5, Epoch [10/40], Training Loss: 0.1561
+Fold 5, Epoch [11/40], Training Loss: 0.1492
+Fold 5, Epoch [12/40], Training Loss: 0.1403
+Fold 5, Epoch [13/40], Training Loss: 0.1378
+Fold 5, Epoch [14/40], Training Loss: 0.1300
+Fold 5, Epoch [15/40], Training Loss: 0.1228
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0188, Median Similarity Score: 0.0242
+Average Spectral Overlap Index (SOI): 0.7802, Median SOI: 0.7772
+Average Cosine Similarity: 0.0188, Median Cosine Similarity: 0.0240
+Evaluation Loss: 1.6948
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_15_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 15
+
+Fold 5, Epoch [16/40], Training Loss: 0.1190
+Fold 5, Epoch [17/40], Training Loss: 0.1178
+Fold 5, Epoch [18/40], Training Loss: 0.1120
+Fold 5, Epoch [19/40], Training Loss: 0.1056
+Fold 5, Epoch [20/40], Training Loss: 0.1021
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0386, Median Similarity Score: 0.0425
+Average Spectral Overlap Index (SOI): 0.8048, Median SOI: 0.8062
+Average Cosine Similarity: 0.0386, Median Cosine Similarity: 0.0426
+Evaluation Loss: 1.7058
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_20_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 20
+
+Fold 5, Epoch [21/40], Training Loss: 0.0992
+Fold 5, Epoch [22/40], Training Loss: 0.0944
+Fold 5, Epoch [23/40], Training Loss: 0.0917
+Fold 5, Epoch [24/40], Training Loss: 0.0871
+Fold 5, Epoch [25/40], Training Loss: 0.0879
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0652, Median Similarity Score: 0.0652
+Average Spectral Overlap Index (SOI): 0.6883, Median SOI: 0.6853
+Average Cosine Similarity: 0.0651, Median Cosine Similarity: 0.0651
+Evaluation Loss: 1.5396
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_25_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 25
+
+Fold 5, Epoch [26/40], Training Loss: 0.0823
+Fold 5, Epoch [27/40], Training Loss: 0.0795
+Fold 5, Epoch [28/40], Training Loss: 0.0765
+Fold 5, Epoch [29/40], Training Loss: 0.0756
+Fold 5, Epoch [30/40], Training Loss: 0.0709
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0422, Median Similarity Score: 0.0430
+Average Spectral Overlap Index (SOI): 0.7297, Median SOI: 0.7224
+Average Cosine Similarity: 0.0422, Median Cosine Similarity: 0.0432
+Evaluation Loss: 1.6248
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_30_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 30
+
+Fold 5, Epoch [31/40], Training Loss: 0.0688
+Fold 5, Epoch [32/40], Training Loss: 0.0670
+Fold 5, Epoch [33/40], Training Loss: 0.0651
+Fold 5, Epoch [34/40], Training Loss: 0.0630
+Fold 5, Epoch [35/40], Training Loss: 0.0611
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0836, Median Similarity Score: 0.0855
+Average Spectral Overlap Index (SOI): 0.6854, Median SOI: 0.6842
+Average Cosine Similarity: 0.0835, Median Cosine Similarity: 0.0852
+Evaluation Loss: 1.5281
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_35_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 35
+
+Fold 5, Epoch [36/40], Training Loss: 0.0610
+Fold 5, Epoch [37/40], Training Loss: 0.0590
+Fold 5, Epoch [38/40], Training Loss: 0.0570
+Fold 5, Epoch [39/40], Training Loss: 0.0557
+Fold 5, Epoch [40/40], Training Loss: 0.0539
+
+Evaluating on 1-week data...
+Average Similarity Score: 0.0338, Median Similarity Score: 0.0281
+Average Spectral Overlap Index (SOI): 0.6354, Median SOI: 0.6325
+Average Cosine Similarity: 0.0338, Median Cosine Similarity: 0.0282
+Evaluation Loss: 1.5485
+Plot saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/comparison_5_epoch_40_batch_0.png
+Not better than best 0.9041, removing files for fold 5 epoch 40
+
+
+ . . . Results saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/seungjoo_longitudinal_number.csv 
+
+Fold 1: Med CrossCorr = 0.0653, Avg CrossCorr = 0.0650 ; Avg EnvCorr = 0.8353, Med EnvCorr = 0.8331 ; Avg SSIM = 0.0650, Med SSIM = 0.0654
+Fold 2: Med CrossCorr = 0.0516, Avg CrossCorr = 0.0479 ; Avg EnvCorr = 0.7955, Med EnvCorr = 0.7934 ; Avg SSIM = 0.0479, Med SSIM = 0.0516
+Fold 3: Med CrossCorr = 0.0613, Avg CrossCorr = 0.0584 ; Avg EnvCorr = 0.7551, Med EnvCorr = 0.7494 ; Avg SSIM = 0.0584, Med SSIM = 0.0615
+Fold 4: Med CrossCorr = 0.0703, Avg CrossCorr = 0.0654 ; Avg EnvCorr = 0.8387, Med EnvCorr = 0.8387 ; Avg SSIM = 0.0654, Med SSIM = 0.0702
+Fold 5: Med CrossCorr = 0.0425, Avg CrossCorr = 0.0386 ; Avg EnvCorr = 0.8048, Med EnvCorr = 0.8062 ; Avg SSIM = 0.0386, Med SSIM = 0.0426
+scg spk_earphones seungjoo
+Average of Avg Cross-Correlation across all folds: 0.0550 ± 0.0116
+Average of Med Cross-Correlation across all folds: 0.0582 ± 0.0111
+Average of Avg Envelope Correlation across all folds: 0.8059 ± 0.0340
+Average of Med Envelope Correlation across all folds: 0.8042 ± 0.0359
+Average of Avg SSIM across all folds: 0.0550 ± 0.0116
+Average of Med SSIM across all folds: 0.0583 ± 0.0111
+Detailed summary saved to /ocean/projects/cis250008p/szhang22/lubdub/eval/longitudinal/scg/spk_earphones/scg_seungjoo_spk_earphones/seungjoo_longitudinal_summary.txt
+
+Completed processing for seungjoo
+
+
+================================================================================
+Total time used: 4.48 minutes
+================================================================================
+
