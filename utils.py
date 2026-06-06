@@ -10,28 +10,11 @@ from sklearn.metrics import mean_squared_error
 # from dtaidistance import dtw
 # from skimage.metrics import structural_similarity as ssim
 
-def custom_collate_fn(batch):
-    inearpcg_signals, pcg_signals, scg_signals, gcg_signals, ecg_signals, bcg_signals = zip(*batch)
-    inearpcg_signals = pad_sequence(inearpcg_signals, batch_first=True, padding_value=0)
-    pcg_signals = pad_sequence(pcg_signals, batch_first=True, padding_value=0)
-    scg_signals = pad_sequence(scg_signals, batch_first=True, padding_value=0)
-    gcg_signals = pad_sequence(gcg_signals, batch_first=True, padding_value=0)
-    ecg_signals = pad_sequence(ecg_signals, batch_first=True, padding_value=0)
-    bcg_signals = pad_sequence(bcg_signals, batch_first=True, padding_value=0)
-    return inearpcg_signals, pcg_signals, scg_signals, gcg_signals, ecg_signals, bcg_signals
-
 def collate_fn_processed(batch):
     inearpcg_signals, target_signals, info = zip(*batch)
     inearpcg_signals = pad_sequence(inearpcg_signals, batch_first=True, padding_value=0)
     target_signals = pad_sequence(target_signals, batch_first=True, padding_value=0)
     return inearpcg_signals, target_signals, info
-
-def collate_fn_physionet(batch):
-    inearpcg_signals, scg_signals, ecg_signals, _ = zip(*batch)
-    inearpcg_signals = pad_sequence(inearpcg_signals, batch_first=True, padding_value=0)
-    scg_signals = pad_sequence(scg_signals, batch_first=True, padding_value=0)
-    ecg_signals = pad_sequence(ecg_signals, batch_first=True, padding_value=0)
-    return inearpcg_signals, scg_signals, ecg_signals, _
 
 def collate_fn_info(batch):
     inearpcg, scg, info = zip(*batch)

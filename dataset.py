@@ -284,7 +284,6 @@ class MultiSignalAugmentDataset(Dataset):
                 else:
                     raise ValueError("signal_type must be 'scg' or 'gcg'")
                 wav_path = os.path.join(data_path, identifier, f"{identifier}_{group}.wav")
-                # ecg_path = os.path.join(data_path, identifier, f"{identifier}_{group}_ecg.csv")
                 if not (os.path.exists(target_path) and os.path.exists(wav_path)):
                     print(f"Missing data for {identifier} {group}")
                     continue
@@ -528,11 +527,6 @@ class MultiSignalSegmentDataset(Dataset):
                     print(f"Missing data for {identifier} {group}")
                     continue
 
-                # ECG
-                # ecg_df = pd.read_csv(ecg_path)
-                # ecg = ecg_df['ecg'].values
-                # print(f"Duration of ECG signal: {len(ecg) / fs_ecg} seconds")
-                # SCG/GCG
                 if signal_type == 'scg':
                     target_signal = np.loadtxt(target_path, delimiter=',')[:, 3]
                 elif signal_type == 'gcg':
@@ -552,20 +546,17 @@ class MultiSignalSegmentDataset(Dataset):
                 # 重采样
                 target_signal = resample(target_signal, int(len(target_signal) * fs_target / fs_scg))
                 inearpcg_channels = resample(inearpcg_channels, int(len(inearpcg_channels) * fs_target / fs_inearpcg))
-                # ecg = resample(ecg, int(len(ecg) * fs_target / fs_ecg))
 
                 # 截取最短长度
                 min_len = min(len(target_signal), len(inearpcg_channels))
                 if signal_type == 'scg':
                     target_signal = target_signal[cutoff_points['scg']:min_len]
-                # ecg = ecg[cutoff_points['ecg']:min_len]
                 elif signal_type == 'gcg':
                     target_signal = target_signal[cutoff_points['gcg']:min_len]
                 inearpcg_channels = inearpcg_channels[cutoff_points['left']:min_len]
 
                 min_len = min(len(target_signal), len(inearpcg_channels))
                 target_signal = target_signal[:min_len]
-                # ecg = ecg[:min_len]
                 inearpcg_channels = inearpcg_channels[:min_len]
 
                 # 有效区间掩码
@@ -575,13 +566,10 @@ class MultiSignalSegmentDataset(Dataset):
                 target_signal = bandpass_filter(target_signal, 5, 45, fs_target)
                 inearpcg_channels = bandpass_filter(inearpcg_channels, 5, 45, fs_target)
                 target_signal = target_signal[valid_mask]
-                # ecg = ecg[valid_mask]
                 inearpcg_channels = inearpcg_channels[valid_mask]
-                # print(f"Length after filtering: {len(target_signal)} samples, {len(target_signal) / fs_target / 60:.2f} minutes")
 
                 # 归一化
                 target_signal = normalize(target_signal)
-                # ecg = normalize(ecg)
                 inearpcg_channels = normalize(inearpcg_channels)
 
                 # 3. 读取label

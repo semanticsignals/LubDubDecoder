@@ -2,3 +2,7 @@ eval/
 data/
 data_label/
 pth/
+__pycache__/
+*.pyc
+.cursor/
+.DS_Store

@@ -4,7 +4,7 @@ import torch.nn as nn
 # Here's why:
 # Your task involves cross-modality conversion (acoustic to mechanical)
 # You need to preserve temporal relationships
-# The frequency characteristics of SCG are different from PCG
+# The frequency characteristics of SCG are different from in-ear phonocardiogram
 
 class DualPathBlock(nn.Module):
     '''
