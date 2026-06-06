@@ -67,6 +67,24 @@ python dataplot.py
 
 Open `babyface_pro_live_stream.m`, set `deviceName` to your audio device, and run the script.
 
-## License
+## Citation
 
-See repository license terms from [Semantic Signals](https://github.com/semanticsignals/LubDubDecoder).
+```BibTeX
+@inproceedings{10.1145/3772318.3790445,
+author = {Zhang, Siqi and Zhang, Xiyuxing and Nguyen Tien Vu, Duc and Qiang, Tao and Palacios, Clara and Zhu, Jiangyifei and Wang, Yuntao and Goel, Mayank and Chan, Justin},
+title = {LubDubDecoder: Bringing Micro-Mechanical Cardiac Monitoring to Hearables},
+year = {2026},
+isbn = {9798400722783},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3772318.3790445},
+doi = {10.1145/3772318.3790445},
+booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+articleno = {145},
+numpages = {25},
+keywords = {Earables, Cardiovascular health, Wearable health monitoring, Well-being, Seismocardiography},
+location = {
+},
+series = {CHI '26}
+}
+```
